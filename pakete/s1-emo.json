@@ -1,0 +1,320 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "s1-emo",
+ "title": "S1.4 Emotion",
+ "bereich": "S1 Allgemeine Psychologie",
+ "niveau": "grundlegend",
+ "default": false,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "e-grund",
+   "title": "Komponenten und Funktionen",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "match",
+     "q": "Ordne die Komponenten einer Emotion zu.",
+     "pairs": [
+      [
+       "subjektiv",
+       "Gefühlserleben: „Ich habe Angst.“"
+      ],
+      [
+       "physiologisch",
+       "Herzrasen, Schwitzen"
+      ],
+      [
+       "expressiv",
+       "Gesichtsausdruck, Stimme"
+      ],
+      [
+       "kognitiv",
+       "Bewertung: „Das ist gefährlich.“"
+      ],
+      [
+       "motivational",
+       "Handlungsimpuls: weglaufen"
+      ]
+     ],
+     "e": "",
+     "id": "egr1"
+    },
+    {
+     "t": "mc",
+     "q": "Welche Emotionen gelten nach Ekman als Basisemotionen?",
+     "fig": "ekman",
+     "o": [
+      "Freude, Trauer, Ärger, Angst, Ekel, Überraschung",
+      "Scham, Stolz, Schuld",
+      "Liebe, Hass, Neid",
+      "Langeweile, Neugier, Eifersucht"
+     ],
+     "a": 0,
+     "e": "Sekundäre Emotionen wie Scham, Stolz oder Schuld setzen ein Selbstbewusstsein und soziale Normen voraus.",
+     "id": "egr2"
+    },
+    {
+     "t": "sort",
+     "q": "Primäre oder sekundäre Emotion?",
+     "cats": [
+      "primär (Basisemotion)",
+      "sekundär (komplex)"
+     ],
+     "items": [
+      [
+       "Angst",
+       0
+      ],
+      [
+       "Scham",
+       1
+      ],
+      [
+       "Ekel",
+       0
+      ],
+      [
+       "Stolz",
+       1
+      ],
+      [
+       "Ärger",
+       0
+      ],
+      [
+       "Schuld",
+       1
+      ],
+      [
+       "Eifersucht",
+       1
+      ]
+     ],
+     "e": "",
+     "id": "egr3"
+    },
+    {
+     "t": "mc",
+     "q": "Welche Funktion haben Emotionen?",
+     "o": [
+      "Sie bewerten Situationen schnell, bereiten Handeln vor und dienen der Kommunikation",
+      "Sie stören nur das Denken",
+      "Sie haben keine Funktion",
+      "Sie sind nur bei Tieren nützlich"
+     ],
+     "a": 0,
+     "e": "Angst schützt, Ekel vermeidet Gifte, Gesichtsausdrücke informieren andere.",
+     "id": "egr4"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigte Ekmans Forschung bei den Fore in Papua-Neuguinea?",
+     "o": [
+      "Basisemotionen werden kulturübergreifend am Gesicht erkannt",
+      "Emotionen sind rein kulturell gelernt",
+      "Die Fore zeigten keine Emotionen",
+      "Nur Freude wurde erkannt"
+     ],
+     "a": 0,
+     "e": "Hinweis auf eine biologische, universelle Basis – kulturelle Darbietungsregeln („display rules“) bestimmen aber, wann man Gefühle zeigt.",
+     "id": "egr5"
+    },
+    {
+     "t": "tf",
+     "q": "Kulturen unterscheiden sich darin, wann es angemessen ist, ein Gefühl offen zu zeigen.",
+     "a": true,
+     "e": "Ekman nannte das „display rules“.",
+     "id": "egr6"
+    }
+   ]
+  },
+  {
+   "id": "e-theo",
+   "title": "Emotionstheorien",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "label",
+     "q": "Ordne den Abläufen die Theorie zu.",
+     "fig": "emo3",
+     "pins": [
+      "jl",
+      "cb",
+      "ss",
+      "laz"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "eth1"
+    },
+    {
+     "t": "mc",
+     "q": "„Wir weinen nicht, weil wir traurig sind, sondern wir sind traurig, weil wir weinen.“ Welche Theorie?",
+     "o": [
+      "James-Lange-Theorie",
+      "Cannon-Bard-Theorie",
+      "Zwei-Faktoren-Theorie",
+      "Lazarus’ Bewertungstheorie"
+     ],
+     "a": 0,
+     "e": "Körperreaktion zuerst, das Gefühl ist die Wahrnehmung dieser Körperveränderung.",
+     "id": "eth2"
+    },
+    {
+     "t": "mc",
+     "q": "Welche Gruppe übernahm im Adrenalin-Experiment die Stimmung des Komplizen am wenigsten?",
+     "fig": "schachter",
+     "o": [
+      "die informierte Gruppe",
+      "die uninformierte Gruppe",
+      "die falsch informierte Gruppe",
+      "alle gleich"
+     ],
+     "a": 0,
+     "e": "Wer seine Erregung auf die Spritze zurückführen konnte, brauchte keine andere Erklärung.",
+     "id": "eth3"
+    },
+    {
+     "t": "mc",
+     "q": "Was sind die zwei Faktoren bei Schachter & Singer?",
+     "o": [
+      "physiologische Erregung und kognitive Interpretation (Etikettierung)",
+      "Gene und Umwelt",
+      "Reiz und Reaktion",
+      "Gesicht und Stimme"
+     ],
+     "a": 0,
+     "e": "Die Erregung bestimmt die Stärke, die Deutung die Qualität der Emotion.",
+     "id": "eth4"
+    },
+    {
+     "t": "mc",
+     "q": "Wie erklärt die Zwei-Faktoren-Theorie das Brücken-Experiment?",
+     "fig": "dutton",
+     "o": [
+      "Die Erregung durch die Brücke wird fälschlich der Frau zugeschrieben",
+      "Die Männer hatten Höhenangst",
+      "Die feste Brücke war unangenehm",
+      "Die Interviewerin war auf der Hängebrücke freundlicher"
+     ],
+     "a": 0,
+     "e": "Fehlattribution von Erregung (Dutton & Aron, 1974).",
+     "id": "eth5"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist bei Lazarus die primäre Bewertung?",
+     "o": [
+      "Ist die Situation für mich bedeutsam – positiv oder bedrohlich?",
+      "Habe ich genug Ressourcen?",
+      "Welches Gefühl ist es?",
+      "Wie reagiert mein Körper?"
+     ],
+     "a": 0,
+     "e": "Die sekundäre Bewertung prüft Bewältigungsmöglichkeiten. Zusammen bestimmen sie die Emotion.",
+     "id": "eth6"
+    },
+    {
+     "t": "sort",
+     "q": "Welche Theorie passt?",
+     "cats": [
+      "James-Lange",
+      "Schachter & Singer",
+      "Lazarus"
+     ],
+     "items": [
+      [
+       "Gefühl = Wahrnehmung der Körperreaktion",
+       0
+      ],
+      [
+       "Erregung + Suche nach einer Erklärung",
+       1
+      ],
+      [
+       "Dieselbe Situation löst je nach Bewertung Angst oder Vorfreude aus.",
+       2
+      ],
+      [
+       "Fehlattribution von Erregung",
+       1
+      ],
+      [
+       "Ohne Körperreaktion kein Gefühl",
+       0
+      ],
+      [
+       "primäre und sekundäre Bewertung",
+       2
+      ]
+     ],
+     "e": "",
+     "id": "eth7"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist ein Hauptkritikpunkt an der James-Lange-Theorie (Cannon)?",
+     "o": [
+      "Verschiedene Emotionen haben sehr ähnliche Körperreaktionen, und diese sind oft zu langsam",
+      "Sie berücksichtigt den Körper nicht",
+      "Sie ist zu neu",
+      "Sie gilt nur für Tiere"
+     ],
+     "a": 0,
+     "e": "Angst und Wut gehen beide mit Herzrasen einher – das Gefühl kann nicht nur aus dem Körper stammen.",
+     "id": "eth8"
+    }
+   ]
+  },
+  {
+   "id": "e-ea",
+   "title": "Cannon-Bard & stimmungskongruentes Erinnern (eA)",
+   "level": "vertief",
+   "requires": [
+    "e-theo"
+   ],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was besagt die Cannon-Bard-Theorie?",
+     "o": [
+      "Der Thalamus löst Gefühl und Körperreaktion gleichzeitig und unabhängig aus",
+      "Erst kommt die Körperreaktion, dann das Gefühl",
+      "Erst die Bewertung, dann das Gefühl",
+      "Gefühle entstehen nur durch Erregung"
+     ],
+     "a": 0,
+     "e": "Cannon & Bard (1920er): Gehirnzentren statt Körperwahrnehmung.",
+     "id": "eea1"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigte Bower (1981) zur stimmungskongruenten Verarbeitung?",
+     "o": [
+      "Inhalte, die zur aktuellen Stimmung passen, werden besser gelernt und erinnert",
+      "Gute Stimmung verbessert jedes Gedächtnis",
+      "Stimmung hat keinen Einfluss",
+      "Traurige Menschen erinnern sich besser an Fröhliches"
+     ],
+     "a": 0,
+     "e": "Bower nutzte u. a. Hypnose zur Stimmungsinduktion – stimmungskongruentes Erinnern, verwandt mit zustandsabhängigem Lernen.",
+     "id": "eea2"
+    },
+    {
+     "t": "tf",
+     "q": "Bei Depression kann stimmungskongruentes Erinnern einen Teufelskreis verstärken.",
+     "a": true,
+     "e": "Traurige Stimmung → mehr negative Erinnerungen → noch traurigere Stimmung.",
+     "id": "eea3"
+    }
+   ]
+  }
+ ]
+}

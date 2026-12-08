@@ -1,0 +1,292 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "g-klass",
+ "title": "Experimente-Detektiv: klassische Studien",
+ "bereich": "Grundlagen & Methoden",
+ "niveau": "grundlegend",
+ "default": true,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "k-detektiv",
+   "title": "UV, AV und Gruppen erkennen",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Loftus & Palmer (1974): Versuchspersonen sahen einen Autounfall. Dann wurde gefragt, wie schnell die Autos waren, als sie sich „berührten“, „trafen“ oder „zerschmetterten“. Was war die UV?",
+     "o": [
+      "Das Verb in der Frage",
+      "Die geschätzte Geschwindigkeit",
+      "Der Film",
+      "Das Alter der Versuchspersonen"
+     ],
+     "a": 0,
+     "e": "AV: geschätzte Geschwindigkeit. Ergebnis: „zerschmetterten“ → ca. 41 mph, „berührten“ → ca. 32 mph.",
+     "id": "kde1"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigt Loftus & Palmers zweites Experiment?",
+     "fig": "loftus",
+     "o": [
+      "Eine Frage kann die Erinnerung nachträglich verändern – manche „sahen“ nicht vorhandene Scherben",
+      "Augenzeugen sind immer zuverlässig",
+      "Geschwindigkeit wird immer überschätzt",
+      "Die Wortwahl verändert nur die Antwort, nie die Erinnerung"
+     ],
+     "a": 0,
+     "e": "Rekonstruktives Gedächtnis: Nachträgliche Informationen werden in die Erinnerung eingebaut (Fehlinformationseffekt).",
+     "id": "kde2"
+    },
+    {
+     "t": "mc",
+     "q": "Bandura (1961): Kinder sahen ein aggressives oder ein ruhiges Modell oder kein Modell. Was war die AV?",
+     "o": [
+      "Die Anzahl nachgeahmter aggressiver Handlungen gegenüber der Bobo-Puppe",
+      "Das Verhalten des Modells",
+      "Das Geschlecht des Modells",
+      "Die Spielsachen im Raum"
+     ],
+     "a": 0,
+     "e": "UV: Verhalten des Modells (aggressiv / nicht aggressiv) – außerdem Geschlecht von Modell und Kind.",
+     "id": "kde3"
+    },
+    {
+     "t": "sort",
+     "q": "Darley & Latané (1968): Was gehört wozu?",
+     "cats": [
+      "UV",
+      "AV",
+      "konstant gehalten"
+     ],
+     "items": [
+      [
+       "Anzahl der vermeintlichen Mithörenden",
+       0
+      ],
+      [
+       "Ob und wie schnell Hilfe geholt wird",
+       1
+      ],
+      [
+       "Der vom Band gespielte Anfall",
+       2
+      ],
+      [
+       "Ablauf der Gegensprechanlage",
+       2
+      ],
+      [
+       "Reaktionszeit in Sekunden",
+       1
+      ]
+     ],
+     "e": "",
+     "id": "kde4"
+    },
+    {
+     "t": "mc",
+     "q": "Godden & Baddeley (1975): Taucher lernten Wörter an Land oder unter Wasser und erinnerten sie an Land oder unter Wasser. Wie viele Bedingungen gab es?",
+     "o": [
+      "Vier (2 × 2-Design)",
+      "Zwei",
+      "Eine",
+      "Acht"
+     ],
+     "a": 0,
+     "e": "Zwei UVs mit je zwei Stufen: Lernort × Abrufort. Bester Abruf, wenn beide gleich waren.",
+     "id": "kde5"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist das wichtigste Ergebnis?",
+     "fig": "godden",
+     "o": [
+      "Gleicher Kontext beim Lernen und Abrufen verbessert die Erinnerung",
+      "Unter Wasser lernt man immer schlechter",
+      "An Land erinnert man immer besser",
+      "Der Kontext spielt keine Rolle"
+     ],
+     "a": 0,
+     "e": "Kontextabhängiges Erinnern: Der Kontext wird mit abgespeichert und dient beim Abruf als Hinweisreiz.",
+     "id": "kde6"
+    },
+    {
+     "t": "mc",
+     "q": "Festinger & Carlsmith (1959): Warum gab es eine Kontrollgruppe, die nicht log?",
+     "o": [
+      "Um zu wissen, wie langweilig die Aufgabe ohne Lügen beurteilt wurde",
+      "Weil zu viele Versuchspersonen da waren",
+      "Um Geld zu sparen",
+      "Damit die Versuchsleitung blind war"
+     ],
+     "a": 0,
+     "e": "Erst der Vergleich zeigt: Die 1-$-Gruppe fand die Aufgabe interessanter als Kontrolle und 20-$-Gruppe.",
+     "id": "kde7"
+    },
+    {
+     "t": "mc",
+     "q": "Rosenthal & Jacobson (1968): Lehrkräfte erfuhren, einige Kinder seien „Aufblüher“. Wie wurden diese Kinder ausgewählt?",
+     "o": [
+      "Zufällig",
+      "Nach ihren IQ-Werten",
+      "Nach den Noten",
+      "Von den Lehrkräften"
+     ],
+     "a": 0,
+     "e": "Gerade die zufällige Auswahl macht den Schluss möglich: Nur die Erwartung der Lehrkräfte unterschied die Gruppen.",
+     "id": "kde8"
+    },
+    {
+     "t": "mc",
+     "q": "Warum ist Milgrams Grundversuch streng genommen kein Experiment?",
+     "o": [
+      "Es gab keine Kontrollgruppe und keine variierte UV – erst die späteren Varianten verglichen Bedingungen",
+      "Weil keine Stromstöße gegeben wurden",
+      "Weil nur Frauen teilnahmen",
+      "Weil es im Feld stattfand"
+     ],
+     "a": 0,
+     "e": "Der Grundversuch ist eher eine kontrollierte Beobachtung; die Variationen (Nähe, Autorität, Ort) machen daraus ein Forschungsprogramm.",
+     "id": "kde9"
+    },
+    {
+     "t": "mc",
+     "q": "Simons & Chabris (1999): Was war die AV?",
+     "o": [
+      "Ob die Person den Gorilla bemerkte",
+      "Die Anzahl der Pässe",
+      "Die Farbe der T-Shirts",
+      "Die Länge des Videos"
+     ],
+     "a": 0,
+     "e": "UV war u. a. die Schwierigkeit der Zählaufgabe und welches Team gezählt wurde.",
+     "id": "kde10"
+    },
+    {
+     "t": "mc",
+     "q": "Glanzer & Cunitz (1966): Eine Gruppe erinnerte die Liste sofort, eine nach 30 s Rückwärtszählen. Welcher Effekt verschwand in der zweiten Gruppe?",
+     "o": [
+      "Der Recency-Effekt",
+      "Der Primacy-Effekt",
+      "Beide",
+      "Keiner"
+     ],
+     "a": 0,
+     "e": "Beleg für das Mehrspeichermodell: Die letzten Wörter liegen noch im Kurzzeitgedächtnis und werden durch das Zählen verdrängt.",
+     "id": "kde11"
+    },
+    {
+     "t": "mc",
+     "q": "Lepper, Greene & Nisbett (1973) hatten drei Gruppen. Was war die Besonderheit der Gruppe „unerwartete Belohnung“?",
+     "o": [
+      "Die Kinder bekamen die Urkunde überraschend nach dem Malen",
+      "Die Kinder bekamen nichts",
+      "Die Kinder malten nicht",
+      "Die Kinder wählten die Belohnung selbst"
+     ],
+     "a": 0,
+     "e": "Nur die erwartete Belohnung senkte das spätere freiwillige Malen – sie machte aus Spiel „Arbeit für Lohn“.",
+     "id": "kde12"
+    }
+   ]
+  },
+  {
+   "id": "k-kritik",
+   "title": "Studien kritisch bewerten",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "sort",
+     "q": "Welche Kritik passt zu welcher Studie?",
+     "cats": [
+      "Ethik",
+      "Stichprobe",
+      "Replikation",
+      "Methodik"
+     ],
+     "items": [
+      [
+       "Little Albert: Angst wurde nie gelöscht.",
+       0
+      ],
+      [
+       "Milgram: nur Männer aus New Haven (Grundversuch)",
+       1
+      ],
+      [
+       "Bargh (1996): Senioren-Priming ließ sich nicht wiederholen.",
+       2
+      ],
+      [
+       "Stanford-Prison: Wärter wurden von der Leitung zu Härte ermutigt.",
+       3
+      ],
+      [
+       "Seligman: Hunde erhielten unvermeidbare Stromstöße.",
+       0
+      ],
+      [
+       "Rosenhan: Unterlagen deuten auf Ungenauigkeiten hin.",
+       3
+      ]
+     ],
+     "e": "",
+     "id": "kkr1"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist ökologische Validität?",
+     "o": [
+      "Wie gut Ergebnisse auf natürliche Alltagssituationen übertragbar sind",
+      "Ob die Studie umweltfreundlich ist",
+      "Ob das Messinstrument genau ist",
+      "Ob die Stichprobe groß genug ist"
+     ],
+     "a": 0,
+     "e": "Laborexperimente wie Aschs Linienschätzung haben oft eine geringe ökologische Validität.",
+     "id": "kkr2"
+    },
+    {
+     "t": "mc",
+     "q": "Das Stanford-Prison-Experiment (1971) gilt heute als methodisch fragwürdig. Warum?",
+     "o": [
+      "Die Wärter wurden instruiert und ermutigt, hart zu sein; es gab keine Kontrollgruppe",
+      "Weil zu viele Teilnehmende dabei waren",
+      "Weil es zu kurz war",
+      "Weil Frauen teilnahmen"
+     ],
+     "a": 0,
+     "e": "Analysen von Archivmaterial (z. B. Le Texier, 2019) zeigen starke Einflussnahme der Versuchsleitung. Die BBC-Studie (2002) kam zu anderen Ergebnissen.",
+     "id": "kkr3"
+    },
+    {
+     "t": "tf",
+     "q": "Wenn eine Studie mit großer Stichprobe nicht repliziert werden kann, ist die Originalstudie automatisch gefälscht.",
+     "a": false,
+     "e": "Gründe können kleine Stichproben, Zufallsbefunde, flexible Auswertung oder andere Bedingungen sein.",
+     "id": "kkr4"
+    },
+    {
+     "t": "mc",
+     "q": "Welche Maßnahme macht Forschung vertrauenswürdiger?",
+     "o": [
+      "Präregistrierung: Hypothesen und Auswertung werden vor der Studie festgelegt",
+      "Nur positive Ergebnisse veröffentlichen",
+      "Kleinere Stichproben",
+      "Rohdaten geheim halten"
+     ],
+     "a": 0,
+     "e": "Gegen „p-Hacking“ und den „Publication Bias“ (nur Erfolge werden veröffentlicht).",
+     "id": "kkr5"
+    }
+   ]
+  }
+ ]
+}

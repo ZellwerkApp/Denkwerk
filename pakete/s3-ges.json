@@ -1,0 +1,327 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "s3-ges",
+ "title": "S3.2 Gesundheitspsychologie: Stress",
+ "bereich": "S3 Diagnostik & Intervention",
+ "niveau": "grundlegend",
+ "default": false,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "h-stress",
+   "title": "Stressoren und Stressmodelle",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "sort",
+     "q": "Welche Art von Stressor?",
+     "cats": [
+      "kritisches Lebensereignis",
+      "Alltagsärgernis (daily hassle)",
+      "chronischer Stressor"
+     ],
+     "items": [
+      [
+       "Tod eines Elternteils",
+       0
+      ],
+      [
+       "verpasster Bus",
+       1
+      ],
+      [
+       "dauerhafte Geldsorgen",
+       2
+      ],
+      [
+       "Scheidung der Eltern",
+       0
+      ],
+      [
+       "Streit um die Fernbedienung",
+       1
+      ],
+      [
+       "Pflege eines kranken Angehörigen über Jahre",
+       2
+      ]
+     ],
+     "e": "",
+     "id": "hst1"
+    },
+    {
+     "t": "match",
+     "q": "Ordne die Begriffe zu.",
+     "pairs": [
+      [
+       "Eustress",
+       "positiv erlebter, aktivierender Stress"
+      ],
+      [
+       "Distress",
+       "negativ erlebter, belastender Stress"
+      ],
+      [
+       "Stressor",
+       "Reiz, der Stress auslöst"
+      ],
+      [
+       "Coping",
+       "Bewältigung von Stress"
+      ]
+     ],
+     "e": "",
+     "id": "hst2"
+    },
+    {
+     "t": "mc",
+     "q": "Was beschrieb Cannon als Stressreaktion?",
+     "o": [
+      "Kampf-oder-Flucht-Reaktion (fight or flight)",
+      "Allgemeines Adaptationssyndrom",
+      "primäre Bewertung",
+      "Kohärenzgefühl"
+     ],
+     "a": 0,
+     "e": "Sympathikus aktiviert: Adrenalin, Herzrasen, Energiebereitstellung.",
+     "id": "hst3"
+    },
+    {
+     "t": "label",
+     "q": "Beschrifte das Allgemeine Adaptationssyndrom.",
+     "fig": "selye",
+     "pins": [
+      "alarm",
+      "wid",
+      "ersch"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "hst4"
+    },
+    {
+     "t": "mc",
+     "q": "Warum macht Dauerstress nach Selye krank?",
+     "o": [
+      "In der Erschöpfungsphase sind die Ressourcen aufgebraucht, das Immunsystem wird geschwächt",
+      "Weil Adrenalin giftig ist",
+      "Weil die Alarmreaktion fehlt",
+      "Stress macht nicht krank"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "hst5"
+    },
+    {
+     "t": "label",
+     "q": "Beschrifte das transaktionale Stressmodell.",
+     "fig": "lazarus",
+     "pins": [
+      "stressor",
+      "prim",
+      "sek",
+      "cop",
+      "neu"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "hst6"
+    },
+    {
+     "t": "mc",
+     "q": "Warum heißt das Modell von Lazarus „transaktional“?",
+     "o": [
+      "Stress entsteht im Wechselspiel zwischen Person und Umwelt – durch Bewertung",
+      "Weil Stress übertragen wird",
+      "Weil es um Geld geht",
+      "Weil es mehrere Phasen hat"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "hst7"
+    },
+    {
+     "t": "sort",
+     "q": "Problem- oder emotionsorientiertes Coping?",
+     "cats": [
+      "problemorientiert",
+      "emotionsorientiert"
+     ],
+     "items": [
+      [
+       "einen Lernplan für die Klausur machen",
+       0
+      ],
+      [
+       "sich mit Freunden ablenken",
+       1
+      ],
+      [
+       "beim Lehrer nachfragen",
+       0
+      ],
+      [
+       "Entspannungsübungen",
+       1
+      ],
+      [
+       "das Problem herunterspielen",
+       1
+      ],
+      [
+       "Nachhilfe organisieren",
+       0
+      ]
+     ],
+     "e": "",
+     "id": "hst8"
+    },
+    {
+     "t": "mc",
+     "q": "Kiecolt-Glaser u. a. (1995): Bei pflegenden Angehörigen heilten kleine Wunden …",
+     "o": [
+      "etwa 9 Tage langsamer als in der Vergleichsgruppe",
+      "schneller als in der Vergleichsgruppe",
+      "gar nicht",
+      "gleich schnell"
+     ],
+     "a": 0,
+     "e": "Chronischer Stress schwächt das Immunsystem (Psychoneuroimmunologie).",
+     "id": "hst9"
+    },
+    {
+     "t": "mc",
+     "q": "Welcher Messwert eignet sich, um Stress psychophysiologisch zu erfassen?",
+     "o": [
+      "Cortisol im Speichel",
+      "IQ",
+      "Körpergröße",
+      "Augenfarbe"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "hst10"
+    }
+   ]
+  },
+  {
+   "id": "h-salut",
+   "title": "Salutogenese und Stressbewältigung",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "label",
+     "q": "Beschrifte die Komponenten des Kohärenzgefühls.",
+     "fig": "salut",
+     "pins": [
+      "verst",
+      "hand",
+      "bed"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "hsa1"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist die Leitfrage der Salutogenese?",
+     "o": [
+      "Was hält Menschen trotz Belastungen gesund?",
+      "Was macht Menschen krank?",
+      "Wie entsteht Stress?",
+      "Wie lernen Menschen?"
+     ],
+     "a": 0,
+     "e": "Antonovsky untersuchte u. a. Frauen, die trotz extremer Belastungen gesund geblieben waren.",
+     "id": "hsa2"
+    },
+    {
+     "t": "tf",
+     "q": "In der Salutogenese ist man entweder gesund oder krank.",
+     "a": false,
+     "e": "Gesundheit und Krankheit sind Pole eines Kontinuums.",
+     "id": "hsa3"
+    },
+    {
+     "t": "mc",
+     "q": "Was sind die Phasen des Stressimpfungstrainings nach Meichenbaum?",
+     "o": [
+      "Informationsphase, Lern- und Übungsphase, Anwendungs- und Posttrainingsphase",
+      "Alarm, Widerstand, Erschöpfung",
+      "Abwägen, Planen, Handeln, Bewerten",
+      "Kampf und Flucht"
+     ],
+     "a": 0,
+     "e": "Ähnlich einer Impfung: Man übt den Umgang mit kleinen Dosen Stress.",
+     "id": "hsa4"
+    },
+    {
+     "t": "match",
+     "q": "Kaluzas drei Säulen der Stresskompetenz – ordne zu.",
+     "pairs": [
+      [
+       "instrumentell",
+       "Stressoren verändern (z. B. Zeitplanung)"
+      ],
+      [
+       "mental",
+       "stressverschärfende Gedanken verändern"
+      ],
+      [
+       "regenerativ",
+       "Erholung und Entspannung (z. B. Sport, Schlaf)"
+      ]
+     ],
+     "e": "",
+     "id": "hsa5"
+    },
+    {
+     "t": "mc",
+     "q": "Welche Ressource wirkt besonders schützend gegen Stress?",
+     "o": [
+      "soziale Unterstützung",
+      "Perfektionismus",
+      "Grübeln",
+      "Vermeidung"
+     ],
+     "a": 0,
+     "e": "Soziale Unterstützung puffert die Wirkung von Stressoren.",
+     "id": "hsa6"
+    },
+    {
+     "t": "sim",
+     "q": "Bei welcher Erregung ist die Leistung in einer schweren Klausur am besten?",
+     "sim": "yerkes",
+     "o": [
+      "bei mittlerer, eher niedriger Erregung",
+      "bei maximaler Erregung",
+      "bei gar keiner Erregung",
+      "die Erregung spielt keine Rolle"
+     ],
+     "a": 0,
+     "init": {
+      "task": "hard"
+     },
+     "e": "Yerkes-Dodson: Mittleres Erregungsniveau ist optimal, bei schweren Aufgaben liegt es tiefer.",
+     "id": "hsa7"
+    },
+    {
+     "t": "sim",
+     "q": "Stelle für eine schwere Aufgabe die optimale Erregung ein (Leistung ≥ 90 %).",
+     "sim": "yerkes",
+     "goal": {
+      "task": "hard"
+     },
+     "init": {},
+     "e": "Bei schweren Aufgaben stört hohe Aufregung schneller – eine Erklärung für „Blackouts“ in Prüfungen.",
+     "id": "hsa8"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,292 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "s2-bind",
+ "title": "S2.2 Bindung",
+ "bereich": "S2 Entwicklung & Persönlichkeit",
+ "niveau": "grundlegend",
+ "default": false,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "b-grund",
+   "title": "Bindungstheorie (Bowlby)",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was ist Bindung nach Bowlby?",
+     "o": [
+      "Ein angeborenes Bedürfnis nach einer engen emotionalen Beziehung zu einer Bezugsperson, die Schutz bietet",
+      "Die Abhängigkeit von Nahrung",
+      "Ein Lernprozess durch Belohnung",
+      "Die Beziehung zu Gleichaltrigen"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "bgr1"
+    },
+    {
+     "t": "mc",
+     "q": "Was widerlegte Harlows Experiment?",
+     "fig": "harlow",
+     "o": [
+      "Dass Bindung nur durch Nahrung („Futterliebe“) entsteht",
+      "Dass Affen Bindungen eingehen",
+      "Dass Kontakt wichtig ist",
+      "Dass Draht weich ist"
+     ],
+     "a": 0,
+     "e": "Sekundärtriebtheorie: Bindung als gelernte Folge des Gefüttertwerdens – durch Harlow (1958) widerlegt. Ethisch heute nicht vertretbar.",
+     "id": "bgr2"
+    },
+    {
+     "t": "order",
+     "q": "Ordne Bowlbys Bindungsphasen.",
+     "o": [
+      "Vorphase: Signale an alle (0–6 Wochen)",
+      "entstehende Bindung: Vorliebe für Vertraute (bis ca. 6 Monate)",
+      "ausgeprägte Bindung: Fremdeln, Trennungsangst (bis ca. 2 Jahre)",
+      "zielkorrigierte Partnerschaft (ab ca. 2–3 Jahre)"
+     ],
+     "e": "",
+     "id": "bgr3"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist ein inneres Arbeitsmodell?",
+     "o": [
+      "Eine verinnerlichte Vorstellung von sich und Bezugspersonen, die spätere Beziehungen prägt",
+      "Ein Lernplan",
+      "Eine Therapieform",
+      "Ein Gedächtnismodell"
+     ],
+     "a": 0,
+     "e": "„Bin ich liebenswert? Sind andere verlässlich?“",
+     "id": "bgr4"
+    },
+    {
+     "t": "mc",
+     "q": "Was meint „sichere Basis“?",
+     "o": [
+      "Die Bezugsperson, von der aus das Kind die Umwelt erkundet und zu der es bei Gefahr zurückkehrt",
+      "Ein sicherer Spielplatz",
+      "Eine stabile Familie ohne Konflikte",
+      "Das Kinderbett"
+     ],
+     "a": 0,
+     "e": "Bindungs- und Erkundungssystem stehen im Wechselspiel.",
+     "id": "bgr5"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist Feinfühligkeit nach Ainsworth?",
+     "o": [
+      "Signale des Kindes wahrnehmen, richtig deuten, prompt und angemessen reagieren",
+      "Das Kind möglichst oft loben",
+      "Das Kind nie allein lassen",
+      "Strenge und klare Regeln"
+     ],
+     "a": 0,
+     "e": "Feinfühligkeit gilt als wichtiger Faktor für sichere Bindung.",
+     "id": "bgr6"
+    },
+    {
+     "t": "tf",
+     "q": "Bindung entsteht nur zur leiblichen Mutter.",
+     "a": false,
+     "e": "Bindung kann zu jeder verlässlichen Bezugsperson entstehen – auch Vater, Großeltern, Pflegeeltern; meist gibt es eine Bindungshierarchie.",
+     "id": "bgr7"
+    }
+   ]
+  },
+  {
+   "id": "b-typen",
+   "title": "Fremde Situation und Bindungstypen (Ainsworth)",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Welche Episoden sind in der Fremden Situation besonders aufschlussreich?",
+     "fig": "fs",
+     "o": [
+      "die Wiedervereinigungen mit der Mutter",
+      "der Spielbeginn",
+      "die Begrüßung durch die Versuchsleitung",
+      "das Auftauchen der Fremden"
+     ],
+     "a": 0,
+     "e": "Entscheidend ist, wie das Kind bei der Rückkehr Nähe sucht und sich beruhigen lässt.",
+     "id": "bty1"
+    },
+    {
+     "t": "sort",
+     "q": "Welcher Bindungstyp?",
+     "cats": [
+      "sicher (B)",
+      "unsicher-vermeidend (A)",
+      "unsicher-ambivalent (C)",
+      "desorganisiert (D)"
+     ],
+     "items": [
+      [
+       "weint bei Trennung, lässt sich bei Rückkehr schnell trösten",
+       0
+      ],
+      [
+       "zeigt kaum Trennungsstress, ignoriert die Mutter bei Rückkehr",
+       1
+      ],
+      [
+       "stark gestresst, bei Rückkehr wütend und klammernd zugleich",
+       2
+      ],
+      [
+       "erstarrt plötzlich, läuft auf die Mutter zu und wendet sich wieder ab",
+       3
+      ],
+      [
+       "spielt danach wieder entspannt weiter",
+       0
+      ],
+      [
+       "scheinbar unbeeindruckt, aber erhöhte Herzfrequenz",
+       1
+      ]
+     ],
+     "e": "",
+     "id": "bty2"
+    },
+    {
+     "t": "mc",
+     "q": "Welcher Bindungstyp war in Ainsworths Stichprobe am häufigsten?",
+     "fig": "bindungstypen",
+     "o": [
+      "sicher (B)",
+      "unsicher-vermeidend (A)",
+      "unsicher-ambivalent (C)",
+      "desorganisiert (D)"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "bty3"
+    },
+    {
+     "t": "mc",
+     "q": "Mit welchem Verhalten der Bezugsperson hängt eine unsicher-vermeidende Bindung oft zusammen?",
+     "o": [
+      "Zurückweisung von Nähewünschen",
+      "feinfühliges Eingehen",
+      "widersprüchlichem, mal zugewandtem, mal abweisendem Verhalten",
+      "Misshandlung"
+     ],
+     "a": 0,
+     "e": "Das Kind lernt, Bindungsbedürfnisse nicht zu zeigen.",
+     "id": "bty4"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist ein methodischer Kritikpunkt an der Fremden Situation?",
+     "o": [
+      "In Kulturen mit anderer Erziehung (z. B. viel Fremdbetreuung) bedeutet das Verhalten evtl. etwas anderes",
+      "Sie ist zu lang",
+      "Sie misst nur Intelligenz",
+      "Sie verwendet Fragebögen"
+     ],
+     "a": 0,
+     "e": "In Studien aus Norddeutschland (Grossmann u. a.) zeigten sich z. B. mehr vermeidende Kinder – vermutlich durch kulturelle Erziehungsideale.",
+     "id": "bty5"
+    },
+    {
+     "t": "tf",
+     "q": "Die Fremde Situation ist eine standardisierte Beobachtung im Labor.",
+     "a": true,
+     "e": "",
+     "id": "bty6"
+    },
+    {
+     "t": "mc",
+     "q": "Welche Langzeitfolgen werden mit sicherer Bindung in Verbindung gebracht?",
+     "o": [
+      "eher bessere soziale Kompetenz und Emotionsregulation",
+      "garantiert keine psychischen Probleme",
+      "höhere Intelligenz in jedem Fall",
+      "keine Unterschiede"
+     ],
+     "a": 0,
+     "e": "Es sind Wahrscheinlichkeiten, keine Gewissheiten – auch spätere Beziehungen können Arbeitsmodelle verändern.",
+     "id": "bty7"
+    }
+   ]
+  },
+  {
+   "id": "b-ea",
+   "title": "Bindungsstörungen (eA)",
+   "level": "vertief",
+   "requires": [
+    "b-typen"
+   ],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was unterscheidet eine Bindungsstörung von einem unsicheren Bindungsmuster?",
+     "o": [
+      "Bindungsstörungen sind klinische Diagnosen nach schwerer Vernachlässigung; unsichere Muster sind Varianten des Normalen",
+      "Es gibt keinen Unterschied",
+      "Bindungsstörungen sind häufiger",
+      "Unsichere Bindung ist eine Krankheit"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "bea1"
+    },
+    {
+     "t": "sort",
+     "q": "Welche Form der Bindungsstörung (nach DSM-5 / ICD)?",
+     "cats": [
+      "reaktive Bindungsstörung (gehemmt)",
+      "Störung mit enthemmtem Sozialverhalten"
+     ],
+     "items": [
+      [
+       "sucht kaum Trost, zieht sich zurück",
+       0
+      ],
+      [
+       "geht distanzlos mit Fremden mit",
+       1
+      ],
+      [
+       "wenig positive Gefühle, emotional verschlossen",
+       0
+      ],
+      [
+       "kaum Unterschied zwischen Vertrauten und Fremden",
+       1
+      ]
+     ],
+     "e": "",
+     "id": "bea2"
+    },
+    {
+     "t": "mc",
+     "q": "Welche Studien zeigten die Folgen extremer Deprivation?",
+     "o": [
+      "Untersuchungen rumänischer Heimkinder nach 1989",
+      "Harlows Rhesusaffen allein",
+      "Die Fremde Situation",
+      "Milgram"
+     ],
+     "a": 0,
+     "e": "Die English and Romanian Adoptees Study (Rutter u. a.): Je später die Adoption, desto häufiger bleibende Probleme.",
+     "id": "bea3"
+    }
+   ]
+  }
+ ]
+}

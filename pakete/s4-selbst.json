@@ -1,0 +1,222 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "s4-selbst",
+ "title": "S4.3 Selbst und Identität",
+ "bereich": "S4 Sozialpsychologie",
+ "niveau": "grundlegend",
+ "default": false,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "i-selbst",
+   "title": "Selbstkonzept, Selbstaufmerksamkeit, Selbstregulation",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "match",
+     "q": "Ordne William James’ Unterscheidung zu.",
+     "pairs": [
+      [
+       "I (Ich)",
+       "das erkennende Subjekt, das wahrnimmt und handelt"
+      ],
+      [
+       "Me (Mich)",
+       "das erkannte Objekt: Wissen über sich selbst"
+      ]
+     ],
+     "e": "",
+     "id": "ise1"
+    },
+    {
+     "t": "sort",
+     "q": "Quelle des Selbstwissens?",
+     "cats": [
+      "Introspektion",
+      "Selbstwahrnehmung (Verhalten)",
+      "sozialer Vergleich",
+      "Rückmeldung anderer"
+     ],
+     "items": [
+      [
+       "„Ich frage mich, was ich fühle.“",
+       0
+      ],
+      [
+       "„Ich gehe oft wandern – ich bin wohl naturverbunden.“",
+       1
+      ],
+      [
+       "„In Mathe bin ich besser als die meisten in der Klasse.“",
+       2
+      ],
+      [
+       "„Meine Freundin sagt, ich sei hilfsbereit.“",
+       3
+      ]
+     ],
+     "e": "",
+     "id": "ise2"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist ein Selbstschema?",
+     "o": [
+      "Eine Wissensstruktur über die eigene Person in einem bestimmten Bereich",
+      "Ein Foto von sich selbst",
+      "eine Persönlichkeitsstörung",
+      "eine Lernstrategie"
+     ],
+     "a": 0,
+     "e": "Wer ein Selbstschema „sportlich“ hat, verarbeitet Sportinformationen schneller und erinnert sie besser (Markus, 1977).",
+     "id": "ise3"
+    },
+    {
+     "t": "mc",
+     "q": "Was besagt die Theorie der objektiven Selbstaufmerksamkeit (Duval & Wicklund)?",
+     "o": [
+      "Richtet sich die Aufmerksamkeit auf das Selbst, vergleicht man sich mit eigenen Standards",
+      "Wir sind immer auf uns selbst konzentriert",
+      "Selbstaufmerksamkeit verhindert Leistung",
+      "Spiegel machen eitel"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "ise4"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigt das Spiegel-Experiment?",
+     "fig": "mirror",
+     "o": [
+      "Selbstaufmerksamkeit fördert normgerechtes Verhalten",
+      "Spiegel lenken nur ab",
+      "Studierende schummeln immer",
+      "Schummeln hängt nur von der Zeit ab"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "ise5"
+    },
+    {
+     "t": "label",
+     "q": "Beschrifte die TOTE-Einheit.",
+     "fig": "tote",
+     "pins": [
+      "test",
+      "op",
+      "exit"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "ise6"
+    },
+    {
+     "t": "order",
+     "q": "Ordne den Regelkreis der Selbstregulation (Carver & Scheier).",
+     "o": [
+      "Selbstaufmerksamkeit wird ausgelöst",
+      "Ist-Zustand wird mit Standard verglichen (Test)",
+      "bei Abweichung: Verhalten anpassen (Operate)",
+      "erneuter Vergleich (Test)",
+      "bei Übereinstimmung: Ende (Exit)"
+     ],
+     "e": "",
+     "id": "ise7"
+    },
+    {
+     "t": "mc",
+     "q": "Was passiert nach Carver & Scheier, wenn die Erwartung, die Abweichung beheben zu können, gering ist?",
+     "o": [
+      "Man zieht sich zurück und gibt das Ziel auf",
+      "Man strengt sich noch mehr an",
+      "Der Standard steigt",
+      "Nichts"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "ise8"
+    }
+   ]
+  },
+  {
+   "id": "i-ea",
+   "title": "Soziale Identität und autobiografisches Gedächtnis (eA)",
+   "level": "vertief",
+   "requires": [
+    "i-selbst"
+   ],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was zeigt das Minimalgruppen-Paradigma?",
+     "fig": "tajfel",
+     "o": [
+      "Schon zufällige Gruppeneinteilung führt zur Bevorzugung der eigenen Gruppe",
+      "Menschen sind fair zu allen",
+      "Nur echte Konflikte erzeugen Gruppenbevorzugung",
+      "Kunstgeschmack bestimmt das Verhalten"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "iea1"
+    },
+    {
+     "t": "order",
+     "q": "Ordne die Prozesse der Theorie der sozialen Identität (Tajfel & Turner).",
+     "o": [
+      "soziale Kategorisierung",
+      "soziale Identifikation",
+      "sozialer Vergleich",
+      "Streben nach positiver Distinktheit"
+     ],
+     "e": "",
+     "id": "iea2"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist das autobiografische Gedächtnis?",
+     "o": [
+      "das Gedächtnis für die eigene Lebensgeschichte, das Identität stiftet",
+      "das Gedächtnis für Fakten",
+      "das prozedurale Gedächtnis",
+      "das Gedächtnis für Gesichter"
+     ],
+     "a": 0,
+     "e": "Es verbindet episodische Erinnerungen mit semantischem Wissen über sich selbst.",
+     "id": "iea3"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist der „Reminiscence Bump“?",
+     "o": [
+      "Erlebnisse aus Jugend und frühem Erwachsenenalter werden besonders gut erinnert",
+      "Man erinnert sich an nichts aus der Kindheit",
+      "Ältere Menschen erinnern nur die letzten Jahre",
+      "eine Gedächtnisstörung"
+     ],
+     "a": 0,
+     "e": "Vermutlich, weil in dieser Phase viele identitätsbildende Ersterfahrungen stattfinden.",
+     "id": "iea4"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist infantile Amnesie?",
+     "o": [
+      "Kaum Erinnerungen an die ersten etwa drei Lebensjahre",
+      "Vergessen in der Pubertät",
+      "Gedächtnisverlust nach Unfall",
+      "Vergessen von Vokabeln"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "iea5"
+    }
+   ]
+  }
+ ]
+}

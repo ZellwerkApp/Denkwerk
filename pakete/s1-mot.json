@@ -1,0 +1,406 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "s1-mot",
+ "title": "S1.3 Motivation",
+ "bereich": "S1 Allgemeine Psychologie",
+ "niveau": "grundlegend",
+ "default": false,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "mo-grund",
+   "title": "Motive und Motivation",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was unterscheidet Motiv und Motivation?",
+     "o": [
+      "Motiv = überdauernde Vorliebe; Motivation = aktuelle Bereitschaft in einer Situation",
+      "Beides ist dasselbe",
+      "Motiv ist kurzfristig, Motivation dauerhaft",
+      "Motivation ist angeboren, Motive gelernt"
+     ],
+     "a": 0,
+     "e": "Motivation entsteht aus Motiv × Anreiz der Situation.",
+     "id": "mog1"
+    },
+    {
+     "t": "match",
+     "q": "Ordne McClellands Basismotive zu.",
+     "pairs": [
+      [
+       "Leistungsmotiv",
+       "Herausforderungen meistern, besser werden"
+      ],
+      [
+       "Machtmotiv",
+       "andere beeinflussen, Kontrolle"
+      ],
+      [
+       "Anschlussmotiv",
+       "Kontakt, Zugehörigkeit, Freundschaft"
+      ]
+     ],
+     "e": "",
+     "id": "mog2"
+    },
+    {
+     "t": "sort",
+     "q": "Annäherung oder Vermeidung?",
+     "cats": [
+      "Annäherungsmotivation",
+      "Vermeidungsmotivation"
+     ],
+     "items": [
+      [
+       "Hoffnung auf Erfolg",
+       0
+      ],
+      [
+       "Furcht vor Misserfolg",
+       1
+      ],
+      [
+       "„Ich will eine Eins!“",
+       0
+      ],
+      [
+       "„Bloß nicht durchfallen!“",
+       1
+      ],
+      [
+       "Neugier auf ein neues Hobby",
+       0
+      ],
+      [
+       "Ein Referat absagen, um nicht zu blamieren",
+       1
+      ]
+     ],
+     "e": "",
+     "id": "mog3"
+    },
+    {
+     "t": "mc",
+     "q": "Wie misst McClelland Motive?",
+     "o": [
+      "Mit dem Thematischen Apperzeptionstest (TAT): Geschichten zu mehrdeutigen Bildern",
+      "Mit Reaktionszeiten",
+      "Mit einem Gehirnscan",
+      "Durch Beobachtung von Tieren"
+     ],
+     "a": 0,
+     "e": "Die Geschichten werden auf Motivthemen ausgewertet – ein projektives Verfahren.",
+     "id": "mog4"
+    },
+    {
+     "t": "sort",
+     "q": "Intrinsisch oder extrinsisch motiviert?",
+     "cats": [
+      "intrinsisch",
+      "extrinsisch"
+     ],
+     "items": [
+      [
+       "Gitarre üben, weil es Spaß macht",
+       0
+      ],
+      [
+       "Lernen für eine gute Note",
+       1
+      ],
+      [
+       "Joggen, um später Geld vom Sponsor zu bekommen",
+       1
+      ],
+      [
+       "Ein Buch lesen, weil es spannend ist",
+       0
+      ],
+      [
+       "Zimmer aufräumen für Taschengeld",
+       1
+      ],
+      [
+       "Programmieren aus Neugier",
+       0
+      ]
+     ],
+     "e": "",
+     "id": "mog5"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigt der Korrumpierungseffekt?",
+     "fig": "lepper",
+     "o": [
+      "Erwartete Belohnungen können intrinsische Motivation untergraben",
+      "Belohnungen erhöhen immer die Motivation",
+      "Kinder malen nie freiwillig",
+      "Unerwartete Belohnungen schaden am meisten"
+     ],
+     "a": 0,
+     "e": "Overjustification: Die Tätigkeit wird nun als Mittel zum Zweck gesehen.",
+     "id": "mog6"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist Flow?",
+     "o": [
+      "Völliges Aufgehen in einer Tätigkeit, wenn Anforderung und Fähigkeit passen",
+      "Ein Zustand der Langeweile",
+      "Motivation durch Strafe",
+      "Ein Gefühl der Überforderung"
+     ],
+     "a": 0,
+     "e": "Csikszentmihalyi: Zu leicht → Langeweile, zu schwer → Angst.",
+     "id": "mog7"
+    }
+   ]
+  },
+  {
+   "id": "mo-theo",
+   "title": "Theorien: Weiner, Heckhausen, Deci & Ryan",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "label",
+     "q": "Beschrifte die vier Ursachen nach Weiner.",
+     "fig": "weiner",
+     "pins": [
+      "faeh",
+      "anst",
+      "aufg",
+      "zuf"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "mot1"
+    },
+    {
+     "t": "sort",
+     "q": "Wie wird attribuiert? Lokation und Stabilität",
+     "cats": [
+      "internal-stabil",
+      "internal-variabel",
+      "external-stabil",
+      "external-variabel"
+     ],
+     "items": [
+      [
+       "„Ich bin einfach unsportlich.“",
+       0
+      ],
+      [
+       "„Ich habe diesmal zu wenig geübt.“",
+       1
+      ],
+      [
+       "„Die Lehrerin stellt immer unfaire Tests.“",
+       2
+      ],
+      [
+       "„Ich hatte heute einfach Pech.“",
+       3
+      ],
+      [
+       "„Ich war krank an dem Tag.“",
+       1
+      ],
+      [
+       "„Ich bin ein Mathegenie.“",
+       0
+      ]
+     ],
+     "e": "",
+     "id": "mot2"
+    },
+    {
+     "t": "mc",
+     "q": "Welche Attribution nach Misserfolg ist am günstigsten für die Motivation?",
+     "o": [
+      "internal-variabel (z. B. Anstrengung)",
+      "internal-stabil (z. B. Begabung)",
+      "external-stabil (z. B. Aufgabe immer schwer)",
+      "gar keine"
+     ],
+     "a": 0,
+     "e": "Anstrengung ist veränderbar und kontrollierbar – das erhält die Hoffnung auf Erfolg.",
+     "id": "mot3"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist ein ungünstiges Attributionsmuster bei Misserfolgsorientierten?",
+     "o": [
+      "Erfolg wird auf Glück, Misserfolg auf mangelnde Begabung zurückgeführt",
+      "Erfolg wird auf Begabung zurückgeführt",
+      "Misserfolg auf Pech",
+      "Erfolg auf Anstrengung"
+     ],
+     "a": 0,
+     "e": "Dieses Muster senkt Stolz nach Erfolg und verstärkt Scham nach Misserfolg.",
+     "id": "mot4"
+    },
+    {
+     "t": "label",
+     "q": "Beschrifte das Rubikon-Modell.",
+     "fig": "rubikon",
+     "pins": [
+      "abw",
+      "rub",
+      "plan",
+      "hand",
+      "bew"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "mot5"
+    },
+    {
+     "t": "order",
+     "q": "Bringe die Phasen des Rubikon-Modells in die richtige Reihenfolge.",
+     "o": [
+      "Abwägen (prädezisional)",
+      "Entscheidung: Rubikon überschreiten",
+      "Planen (präaktional)",
+      "Handeln (aktional)",
+      "Bewerten (postaktional)"
+     ],
+     "e": "Motivationale Phasen (abwägen, bewerten) rahmen die volitionalen (planen, handeln) ein.",
+     "id": "mot6"
+    },
+    {
+     "t": "mc",
+     "q": "Was meint „Volition“ im Rubikon-Modell?",
+     "o": [
+      "Die willentliche Umsetzung einer gefassten Absicht",
+      "Das Abwägen von Wünschen",
+      "Die Bewertung nach der Handlung",
+      "Eine unbewusste Motivation"
+     ],
+     "a": 0,
+     "e": "Hilfreich: Vorsätze nach dem Muster „Wenn Situation X, dann tue ich Y“ (Implementation Intentions, Gollwitzer).",
+     "id": "mot7"
+    },
+    {
+     "t": "mc",
+     "q": "Welche drei Grundbedürfnisse nennt die Selbstbestimmungstheorie?",
+     "fig": "sdt",
+     "o": [
+      "Autonomie, Kompetenz, soziale Eingebundenheit",
+      "Macht, Leistung, Anschluss",
+      "Sicherheit, Nahrung, Schlaf",
+      "Lob, Geld, Ruhm"
+     ],
+     "a": 0,
+     "e": "Werden sie erfüllt, wird Motivation selbstbestimmter – bis hin zur intrinsischen Motivation.",
+     "id": "mot8"
+    },
+    {
+     "t": "order",
+     "q": "Ordne die Regulationsstufen von fremd- zu selbstbestimmt.",
+     "o": [
+      "Amotivation",
+      "externale Regulation",
+      "introjizierte Regulation",
+      "identifizierte Regulation",
+      "integrierte Regulation",
+      "intrinsische Motivation"
+     ],
+     "e": "",
+     "id": "mot9"
+    },
+    {
+     "t": "match",
+     "q": "Welche Regulation zeigt sich?",
+     "pairs": [
+      [
+       "„Ich lerne, weil sonst Ärger droht.“",
+       "external"
+      ],
+      [
+       "„Ich lerne, sonst hätte ich ein schlechtes Gewissen.“",
+       "introjiziert"
+      ],
+      [
+       "„Ich lerne, weil es mir für mein Ziel wichtig ist.“",
+       "identifiziert"
+      ],
+      [
+       "„Ich lerne, weil es zu mir passt und mich ausmacht.“",
+       "integriert"
+      ]
+     ],
+     "e": "",
+     "id": "mot10"
+    }
+   ]
+  },
+  {
+   "id": "mo-ea",
+   "title": "Risikowahl-Modell & Selbstbewertung (eA)",
+   "level": "vertief",
+   "requires": [
+    "mo-theo"
+   ],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was sagt Atkinsons Risikowahl-Modell über Erfolgsorientierte voraus?",
+     "o": [
+      "Sie bevorzugen Aufgaben mittlerer Schwierigkeit",
+      "Sie wählen sehr leichte Aufgaben",
+      "Sie wählen sehr schwere Aufgaben",
+      "Sie vermeiden alle Aufgaben"
+     ],
+     "a": 0,
+     "e": "Bei mittlerer Schwierigkeit ist das Produkt aus Erfolgswahrscheinlichkeit und Anreiz am größten.",
+     "id": "moe1"
+    },
+    {
+     "t": "mc",
+     "q": "Welche Aufgaben wählen Misserfolgsängstliche oft?",
+     "o": [
+      "sehr leichte oder sehr schwere",
+      "mittelschwere",
+      "gar keine Aufgaben",
+      "nur Gruppenaufgaben"
+     ],
+     "a": 0,
+     "e": "Leicht: Erfolg sicher. Schwer: Misserfolg ist entschuldbar.",
+     "id": "moe2"
+    },
+    {
+     "t": "gap",
+     "q": "Ergänze die Formel.",
+     "text": "Nach Atkinson ist die Motivation = Motiv × {Erfolgswahrscheinlichkeit} × {Anreiz}. Dabei gilt: Anreiz = 1 − {Erfolgswahrscheinlichkeit}.",
+     "extra": [
+      "Anstrengung"
+     ],
+     "e": "",
+     "id": "moe3"
+    },
+    {
+     "t": "mc",
+     "q": "Heckhausens Selbstbewertungsmodell beschreibt …",
+     "o": [
+      "wie Zielsetzung, Attribution und Selbstbewertung sich gegenseitig verstärken",
+      "die Phasen einer Handlung",
+      "die Bindungstypen",
+      "die Entstehung von Stress"
+     ],
+     "a": 0,
+     "e": "Erfolgsorientierte: realistische Ziele, günstige Attribution, positive Selbstbewertung – ein sich selbst stabilisierendes System.",
+     "id": "moe4"
+    }
+   ]
+  }
+ ]
+}

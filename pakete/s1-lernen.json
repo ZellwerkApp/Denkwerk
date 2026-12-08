@@ -1,0 +1,566 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "s1-lernen",
+ "title": "S1.1 Lernen: Konditionierung",
+ "bereich": "S1 Allgemeine Psychologie",
+ "niveau": "grundlegend",
+ "default": true,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "l-kk",
+   "title": "Klassische Konditionierung (Pawlow, Watson)",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "label",
+     "q": "Beschrifte die Reize und Reaktionen.",
+     "fig": "kk",
+     "pins": [
+      "ns",
+      "ucs",
+      "ucr",
+      "cs",
+      "cr"
+     ],
+     "extra": [],
+     "e": "Aus dem neutralen Reiz wird durch Kopplung ein bedingter Reiz.",
+     "id": "lkk1"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist ein unbedingter Reiz (UCS)?",
+     "o": [
+      "Ein Reiz, der ohne Lernen eine angeborene Reaktion auslöst",
+      "Ein Reiz, der erst gelernt werden muss",
+      "Ein Reiz ohne jede Wirkung",
+      "Eine Belohnung für Verhalten"
+     ],
+     "a": 0,
+     "e": "Futter löst angeboren Speichelfluss aus.",
+     "id": "lkk2"
+    },
+    {
+     "t": "sim",
+     "q": "Konditioniere den Hund, bis die Glocke allein eine starke Reaktion auslöst (mindestens 70 %).",
+     "sim": "pawlow",
+     "goal": {
+      "cr": 0.7
+     },
+     "init": {},
+     "e": "Mehrfache Kopplung von Glocke (CS) und Futter (UCS) baut die Verbindung auf – Akquisition.",
+     "id": "lkk3"
+    },
+    {
+     "t": "sim",
+     "q": "Lösche die gelernte Reaktion: erst konditionieren, dann so lange nur die Glocke zeigen, bis kaum noch Speichel fließt.",
+     "sim": "pawlow",
+     "goal": {
+      "ext": true
+     },
+     "init": {},
+     "e": "Extinktion: Der CS wird ohne UCS dargeboten. Die Verbindung wird nicht vergessen, sondern gehemmt.",
+     "id": "lkk4"
+    },
+    {
+     "t": "sim",
+     "q": "Zeige die Spontanerholung: nach der Löschung einen Tag Pause, dann wieder nur die Glocke.",
+     "sim": "pawlow",
+     "goal": {
+      "spont": true
+     },
+     "init": {},
+     "e": "Nach einer Pause tritt die CR kurz wieder auf – ein Beleg, dass Extinktion neues Lernen (Hemmung) ist.",
+     "id": "lkk5"
+    },
+    {
+     "t": "sim",
+     "q": "Zeige Reizgeneralisierung: Nach der Konditionierung reagiert der Hund auch auf einen ähnlichen Ton.",
+     "sim": "pawlow",
+     "goal": {
+      "gen": true
+     },
+     "init": {},
+     "e": "Generalisierung: Ähnliche Reize lösen die CR ebenfalls aus – schwächer, je unähnlicher sie sind.",
+     "id": "lkk6"
+    },
+    {
+     "t": "mc",
+     "q": "Was bedeutet Kontiguität?",
+     "o": [
+      "Der neutrale Reiz und der UCS treten zeitlich eng zusammen auf",
+      "Der Reiz wird oft wiederholt",
+      "Die Reaktion wird belohnt",
+      "Zwei Reaktionen treten gleichzeitig auf"
+     ],
+     "a": 0,
+     "e": "Am wirksamsten: CS kurz (ca. 0,5 s) vor dem UCS.",
+     "id": "lkk7"
+    },
+    {
+     "t": "mc",
+     "q": "Wie heißt die Phase, in der die Kurve nach der Pause kurz wieder ansteigt?",
+     "fig": "kk-kurve",
+     "o": [
+      "Spontanerholung",
+      "Akquisition",
+      "Extinktion",
+      "Generalisierung"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "lkk8"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist eine Konditionierung zweiter Ordnung?",
+     "o": [
+      "Ein gelernter CS dient als „UCS“ für einen neuen neutralen Reiz",
+      "Eine Konditionierung, die zweimal durchgeführt wird",
+      "Die Löschung einer Reaktion",
+      "Eine operante Konditionierung"
+     ],
+     "a": 0,
+     "e": "Beispiel: Glocke (CS1) wurde mit Futter gekoppelt; nun wird ein Licht mit der Glocke gekoppelt → Licht löst ebenfalls Speichel aus.",
+     "id": "lkk9"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigt die Studie zu „Little Albert“?",
+     "fig": "albert",
+     "o": [
+      "Angst kann klassisch konditioniert werden und auf ähnliche Reize generalisieren",
+      "Kinder haben angeborene Angst vor Ratten",
+      "Lärm macht Kinder neugierig",
+      "Angst lässt sich nicht lernen"
+     ],
+     "a": 0,
+     "e": "Watson & Rayner (1920): UCS = lauter Schlag, UCR = Angst, CS = Ratte, CR = Angst vor der Ratte.",
+     "id": "lkk10"
+    },
+    {
+     "t": "match",
+     "q": "Little Albert: Ordne zu.",
+     "pairs": [
+      [
+       "weiße Ratte (vorher)",
+       "neutraler Reiz"
+      ],
+      [
+       "lauter Schlag auf Stahlstange",
+       "unbedingter Reiz"
+      ],
+      [
+       "Erschrecken und Weinen beim Lärm",
+       "unbedingte Reaktion"
+      ],
+      [
+       "weiße Ratte (nachher)",
+       "bedingter Reiz"
+      ],
+      [
+       "Angst vor der Ratte",
+       "bedingte Reaktion"
+      ],
+      [
+       "Angst vor dem Kaninchen",
+       "Reizgeneralisierung"
+      ]
+     ],
+     "e": "",
+     "id": "lkk11"
+    },
+    {
+     "t": "mc",
+     "q": "Wie wird eine konditionierte Angst durch Gegenkonditionierung abgebaut?",
+     "o": [
+      "Der angstauslösende Reiz wird mit einer unvereinbaren angenehmen Reaktion gekoppelt",
+      "Der Reiz wird nie wieder gezeigt",
+      "Die Angst wird bestraft",
+      "Man verstärkt die Angst positiv"
+     ],
+     "a": 0,
+     "e": "Mary Cover Jones (1924): „Little Peter“ bekam seine Lieblingsspeise, während ein Kaninchen schrittweise näher kam.",
+     "id": "lkk12"
+    },
+    {
+     "t": "sort",
+     "q": "Klassisch konditioniert? Was ist der CS?",
+     "cats": [
+      "CS",
+      "UCS",
+      "CR"
+     ],
+     "items": [
+      [
+       "Zahnarztbohrer-Geräusch",
+       0
+      ],
+      [
+       "Schmerz beim Bohren",
+       1
+      ],
+      [
+       "Herzklopfen beim Bohrergeräusch",
+       2
+      ],
+      [
+       "Melodie des Eiswagens",
+       0
+      ],
+      [
+       "Eis essen",
+       1
+      ],
+      [
+       "Vorfreude beim Hören der Melodie",
+       2
+      ]
+     ],
+     "e": "",
+     "id": "lkk13"
+    },
+    {
+     "t": "tf",
+     "q": "Bei der Extinktion wird die gelernte Verbindung vollständig gelöscht.",
+     "a": false,
+     "e": "Sie wird gehemmt. Belege: Spontanerholung und schnelle Wiedererlernung.",
+     "id": "lkk14"
+    },
+    {
+     "t": "gap",
+     "q": "Ergänze die Lücken.",
+     "text": "Werbung koppelt ein Produkt ({neutraler Reiz}) mit einem attraktiven Bild ({unbedingter Reiz}), das gute Gefühle auslöst. Später weckt das Produkt allein diese Gefühle ({bedingte Reaktion}).",
+     "extra": [
+      "operante Verstärkung",
+      "Generalisierung"
+     ],
+     "e": "Evaluative Konditionierung in der Werbung.",
+     "id": "lkk15"
+    }
+   ]
+  },
+  {
+   "id": "l-kk-ea",
+   "title": "Reizdiskrimination (eA)",
+   "level": "vertief",
+   "requires": [
+    "l-kk"
+   ],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was ist Reizdiskrimination?",
+     "o": [
+      "Das Lebewesen lernt, nur auf den konditionierten Reiz zu reagieren und nicht auf ähnliche",
+      "Die Reaktion wird gelöscht",
+      "Die Reaktion wird auf ähnliche Reize übertragen",
+      "Die Reaktion wird verstärkt"
+     ],
+     "a": 0,
+     "e": "Wird ein ähnlicher Ton nie mit Futter gekoppelt, der CS aber schon, lernt der Hund zu unterscheiden.",
+     "id": "lke1"
+    },
+    {
+     "t": "tf",
+     "q": "Generalisierung und Diskrimination sind entgegengesetzte Prozesse.",
+     "a": true,
+     "e": "Generalisierung verbreitert, Diskrimination verengt die Reaktion.",
+     "id": "lke2"
+    },
+    {
+     "t": "mc",
+     "q": "Ein Kind fürchtet sich nach einem Biss vor allen Hunden, aber nicht vor dem eigenen Familienhund. Was zeigt sich am Familienhund?",
+     "o": [
+      "Reizdiskrimination",
+      "Reizgeneralisierung",
+      "Spontanerholung",
+      "Konditionierung zweiter Ordnung"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "lke3"
+    }
+   ]
+  },
+  {
+   "id": "l-op",
+   "title": "Operante Konditionierung (Skinner)",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "label",
+     "q": "Beschrifte die vier Konsequenzen.",
+     "fig": "op4",
+     "pins": [
+      "pv",
+      "nv",
+      "pb",
+      "nb"
+     ],
+     "extra": [],
+     "e": "Verstärkung erhöht, Bestrafung senkt die Auftretenswahrscheinlichkeit.",
+     "id": "lop1"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist der Kern der operanten Konditionierung?",
+     "o": [
+      "Verhalten wird durch seine Konsequenzen häufiger oder seltener",
+      "Ein Reiz löst eine angeborene Reaktion aus",
+      "Lernen durch Beobachtung",
+      "Lernen durch Einsicht"
+     ],
+     "a": 0,
+     "e": "Skinner: Lernen am Erfolg. Das Verhalten wird zuerst spontan gezeigt (operant), dann folgen Konsequenzen.",
+     "id": "lop2"
+    },
+    {
+     "t": "sort",
+     "q": "Welche Konsequenz liegt vor?",
+     "cats": [
+      "positive Verstärkung",
+      "negative Verstärkung",
+      "positive Bestrafung",
+      "negative Bestrafung"
+     ],
+     "items": [
+      [
+       "Lob für eine gute Antwort",
+       0
+      ],
+      [
+       "Kopfschmerz verschwindet nach einer Tablette",
+       1
+      ],
+      [
+       "Nachsitzen nach Stören",
+       2
+      ],
+      [
+       "Handyverbot nach zu spätem Heimkommen",
+       3
+      ],
+      [
+       "Taschengeld für Hilfe im Haushalt",
+       0
+      ],
+      [
+       "Der Gurt-Warnton hört auf, wenn man sich anschnallt",
+       1
+      ],
+      [
+       "Strafzettel fürs Falschparken",
+       2
+      ],
+      [
+       "Ausschluss vom Spiel nach Foul",
+       3
+      ]
+     ],
+     "e": "Positiv = Reiz wird hinzugefügt, negativ = Reiz wird entfernt. Verstärkung ↑, Bestrafung ↓.",
+     "id": "lop3"
+    },
+    {
+     "t": "tf",
+     "q": "Negative Verstärkung ist dasselbe wie Bestrafung.",
+     "a": false,
+     "e": "Negative Verstärkung erhöht Verhalten, indem etwas Unangenehmes wegfällt.",
+     "id": "lop4"
+    },
+    {
+     "t": "mc",
+     "q": "Welcher Plan erzeugt typischerweise „Bögen“ (wenig Reaktionen direkt nach dem Verstärker)?",
+     "fig": "plaene",
+     "o": [
+      "fester Intervallplan (FI)",
+      "variabler Quotenplan (VR)",
+      "kontinuierliche Verstärkung",
+      "variabler Intervallplan (VI)"
+     ],
+     "a": 0,
+     "e": "Beispiel: Lernen erst kurz vor der angekündigten Klausur.",
+     "id": "lop5"
+    },
+    {
+     "t": "sim",
+     "q": "Trainiere mit dem Plan, der die höchste Löschungsresistenz erzeugt, und starte danach die Löschung.",
+     "sim": "skinner",
+     "goal": {
+      "res": "max"
+     },
+     "init": {},
+     "e": "Variable Quotenpläne (wie bei Glücksspielautomaten) sind am löschungsresistentesten: Man weiß nie, ob der nächste Versuch belohnt wird.",
+     "id": "lop6"
+    },
+    {
+     "t": "sim",
+     "q": "Trainiere mit kontinuierlicher Verstärkung und starte die Löschung. Wie schnell hört das Verhalten auf?",
+     "sim": "skinner",
+     "goal": {
+      "res": "min"
+     },
+     "init": {},
+     "e": "Bei kontinuierlicher Verstärkung fällt das Ausbleiben sofort auf – schnelle Löschung.",
+     "id": "lop7"
+    },
+    {
+     "t": "match",
+     "q": "Ordne die Verstärkungspläne Beispielen zu.",
+     "pairs": [
+      [
+       "kontinuierliche Verstärkung",
+       "jedes Mal Lob beim Erlernen einer neuen Regel"
+      ],
+      [
+       "fester Quotenplan",
+       "Stempelkarte: jeder 10. Kaffee gratis"
+      ],
+      [
+       "variabler Quotenplan",
+       "Glücksspielautomat"
+      ],
+      [
+       "fester Intervallplan",
+       "Gehalt am Monatsende"
+      ],
+      [
+       "variabler Intervallplan",
+       "Nachrichten checken: Irgendwann ist etwas Neues da"
+      ]
+     ],
+     "e": "",
+     "id": "lop8"
+    },
+    {
+     "t": "mc",
+     "q": "Was sind primäre und sekundäre Verstärker?",
+     "o": [
+      "Primär: befriedigen Grundbedürfnisse (Essen); sekundär: erlangen Wert durch Lernen (Geld)",
+      "Primär: wichtig; sekundär: unwichtig",
+      "Primär: Bestrafung; sekundär: Belohnung",
+      "Primär: einmalig; sekundär: wiederholt"
+     ],
+     "a": 0,
+     "e": "Sekundäre Verstärker wie Geld oder Punkte (Token) sind selbst gelernt.",
+     "id": "lop9"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist Shaping (Verhaltensformung)?",
+     "o": [
+      "Schrittweise Verstärkung von Annäherungen an das Zielverhalten",
+      "Bestrafung von unerwünschtem Verhalten",
+      "Lernen durch Beobachtung",
+      "Löschung durch Nichtbeachtung"
+     ],
+     "a": 0,
+     "e": "So brachte Skinner Tauben Tischtennis bei.",
+     "id": "lop10"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist Vermeidungslernen?",
+     "o": [
+      "Ein Verhalten wird gelernt, weil es einen unangenehmen Reiz gar nicht erst auftreten lässt",
+      "Ein Verhalten wird durch Lob gelernt",
+      "Ein Verhalten wird gelöscht",
+      "Ein Reiz wird gemieden, weil er neutral ist"
+     ],
+     "a": 0,
+     "e": "Wird durch negative Verstärkung aufrechterhalten – wichtig für die Erklärung von Ängsten (Mowrer).",
+     "id": "lop11"
+    },
+    {
+     "t": "mc",
+     "q": "Warum ist Bestrafung als Erziehungsmittel oft problematisch?",
+     "o": [
+      "Sie zeigt nicht, was man stattdessen tun soll, und kann Angst und Vermeidung erzeugen",
+      "Sie wirkt nie",
+      "Sie erhöht das bestrafte Verhalten",
+      "Sie ist dasselbe wie negative Verstärkung"
+     ],
+     "a": 0,
+     "e": "Wirksamer: erwünschtes Alternativverhalten positiv verstärken.",
+     "id": "lop12"
+    },
+    {
+     "t": "mc",
+     "q": "Thorndikes Katzen im Problemkäfig zeigten …",
+     "o": [
+      "Lernen durch Versuch und Irrtum: erfolgreiche Handlungen wurden immer schneller ausgeführt",
+      "Lernen durch plötzliche Einsicht",
+      "klassische Konditionierung",
+      "Lernen am Modell"
+     ],
+     "a": 0,
+     "e": "Thorndikes Gesetz des Effekts (1898/1911) ist ein Vorläufer der operanten Konditionierung.",
+     "id": "lop13"
+    }
+   ]
+  },
+  {
+   "id": "l-op-ea",
+   "title": "Instrumentelles Lernen, diskriminative Reize & Premack (eA)",
+   "level": "vertief",
+   "requires": [
+    "l-op"
+   ],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was besagt Thorndikes „Gesetz des Effekts“?",
+     "o": [
+      "Verhalten mit befriedigenden Folgen wird mit größerer Wahrscheinlichkeit wiederholt",
+      "Verhalten ist angeboren",
+      "Reize werden gekoppelt",
+      "Bestrafung wirkt stärker als Belohnung"
+     ],
+     "a": 0,
+     "e": "Instrumentelles Lernen: Das Verhalten ist das „Instrument“, um eine Folge zu erreichen.",
+     "id": "loe1"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist ein diskriminativer Reiz (Sᴰ)?",
+     "o": [
+      "Ein Signal, das anzeigt, dass ein Verhalten jetzt verstärkt wird",
+      "Ein Reiz, der bestraft",
+      "Ein unbedingter Reiz",
+      "Ein Störreiz im Experiment"
+     ],
+     "a": 0,
+     "e": "Beispiel: Das grüne Licht in der Skinner-Box zeigt an, dass Hebeldrücken jetzt Futter bringt. Oder: Die Lehrkraft ist im Raum → Melden wird verstärkt.",
+     "id": "loe2"
+    },
+    {
+     "t": "mc",
+     "q": "Was besagt das Premack-Prinzip?",
+     "o": [
+      "Eine häufig gezeigte, beliebte Tätigkeit kann eine seltenere verstärken",
+      "Primäre Verstärker sind wirksamer als sekundäre",
+      "Bestrafung ist immer wirksam",
+      "Verhalten wird nur durch Futter verstärkt"
+     ],
+     "a": 0,
+     "e": "„Erst Hausaufgaben, dann Zocken“: Die beliebte Aktivität dient als Verstärker.",
+     "id": "loe3"
+    },
+    {
+     "t": "tf",
+     "q": "„Wenn du dein Zimmer aufräumst, darfst du danach raus zum Fußball“ ist eine Anwendung des Premack-Prinzips.",
+     "a": true,
+     "e": "",
+     "id": "loe4"
+    }
+   ]
+  }
+ ]
+}

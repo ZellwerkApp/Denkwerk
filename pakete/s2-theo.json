@@ -1,0 +1,559 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "s2-theo",
+ "title": "S2.1 Freud, Bandura, Erikson & Rogers",
+ "bereich": "S2 Entwicklung & Persönlichkeit",
+ "niveau": "grundlegend",
+ "default": false,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "p-begriffe",
+   "title": "Entwicklung und Persönlichkeit: Grundbegriffe",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was versteht man unter Entwicklung in der Psychologie?",
+     "o": [
+      "Relativ dauerhafte Veränderungen des Erlebens und Verhaltens über die Lebensspanne",
+      "Nur das körperliche Wachstum",
+      "Nur die Kindheit",
+      "Kurzfristige Stimmungsschwankungen"
+     ],
+     "a": 0,
+     "e": "Heute: Entwicklung über die gesamte Lebensspanne (Life-Span-Perspektive).",
+     "id": "pbe1"
+    },
+    {
+     "t": "mc",
+     "q": "Was versteht man unter Persönlichkeit?",
+     "o": [
+      "Die einzigartige, relativ stabile Gesamtheit von Merkmalen eines Menschen",
+      "Das aktuelle Verhalten in einer Situation",
+      "Die Intelligenz",
+      "Das äußere Erscheinungsbild"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "pbe2"
+    },
+    {
+     "t": "sort",
+     "q": "Anlage oder Umwelt?",
+     "cats": [
+      "Anlage (Gene, Reifung)",
+      "Umwelt (Erfahrung, Lernen)"
+     ],
+     "items": [
+      [
+       "Laufenlernen zu einem ähnlichen Zeitpunkt bei fast allen Kindern",
+       0
+      ],
+      [
+       "Muttersprache",
+       1
+      ],
+      [
+       "Temperament im Säuglingsalter",
+       0
+      ],
+      [
+       "Erziehungsstil der Eltern",
+       1
+      ],
+      [
+       "Pubertät",
+       0
+      ],
+      [
+       "Freundeskreis",
+       1
+      ]
+     ],
+     "e": "Heute: Anlage und Umwelt wirken zusammen (Wechselwirkung, Epigenetik).",
+     "id": "pbe3"
+    }
+   ]
+  },
+  {
+   "id": "p-freud",
+   "title": "Freuds Psychoanalyse",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "label",
+     "q": "Beschrifte Freuds Modell.",
+     "fig": "freud",
+     "pins": [
+      "es",
+      "ich",
+      "ueber",
+      "bew",
+      "vorbew",
+      "unbew"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "pfr1"
+    },
+    {
+     "t": "match",
+     "q": "Ordne die Instanzen zu.",
+     "pairs": [
+      [
+       "Es",
+       "Lustprinzip: sofortige Triebbefriedigung"
+      ],
+      [
+       "Ich",
+       "Realitätsprinzip: vermittelt"
+      ],
+      [
+       "Über-Ich",
+       "Moral und Gewissen, verinnerlichte Normen"
+      ]
+     ],
+     "e": "",
+     "id": "pfr2"
+    },
+    {
+     "t": "mc",
+     "q": "Welche Instanz ist von Geburt an vorhanden?",
+     "o": [
+      "das Es",
+      "das Ich",
+      "das Über-Ich",
+      "alle drei"
+     ],
+     "a": 0,
+     "e": "Das Ich entwickelt sich im Kontakt mit der Realität, das Über-Ich um das 5. Lebensjahr (Ödipus-Konflikt).",
+     "id": "pfr3"
+    },
+    {
+     "t": "match",
+     "q": "Ordne die Triebe nach Freud zu.",
+     "pairs": [
+      [
+       "Eros / Libido",
+       "Lebens- und Sexualtrieb"
+      ],
+      [
+       "Thanatos",
+       "Todes- bzw. Aggressionstrieb"
+      ]
+     ],
+     "e": "",
+     "id": "pfr4"
+    },
+    {
+     "t": "label",
+     "q": "Beschrifte die psychosexuellen Phasen.",
+     "fig": "phasen",
+     "pins": [
+      "oral",
+      "anal",
+      "phall",
+      "lat",
+      "gen"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "pfr5"
+    },
+    {
+     "t": "order",
+     "q": "Ordne die ersten drei psychosexuellen Phasen.",
+     "o": [
+      "orale Phase",
+      "anale Phase",
+      "phallische Phase"
+     ],
+     "e": "",
+     "id": "pfr6"
+    },
+    {
+     "t": "sort",
+     "q": "Welche Phase ist gemeint?",
+     "cats": [
+      "oral",
+      "anal",
+      "phallisch"
+     ],
+     "items": [
+      [
+       "Lust durch Saugen und Lutschen",
+       0
+      ],
+      [
+       "Konflikt um Sauberkeitserziehung",
+       1
+      ],
+      [
+       "Ödipus-Konflikt",
+       2
+      ],
+      [
+       "Fixierung: übertriebener Ordnungssinn, Geiz",
+       1
+      ],
+      [
+       "Fixierung: Rauchen, Nägelkauen",
+       0
+      ],
+      [
+       "Identifikation mit dem gleichgeschlechtlichen Elternteil",
+       2
+      ]
+     ],
+     "e": "",
+     "id": "pfr7"
+    },
+    {
+     "t": "mc",
+     "q": "Was bedeutet Fixierung bei Freud?",
+     "o": [
+      "Ein Steckenbleiben in einer Phase durch zu viel oder zu wenig Befriedigung",
+      "Die Lösung eines Konflikts",
+      "Das Auswendiglernen",
+      "Eine Abwehr gegen Angst"
+     ],
+     "a": 0,
+     "e": "Fixierungen sollen sich im Erwachsenenalter in Charakterzügen zeigen.",
+     "id": "pfr8"
+    },
+    {
+     "t": "match",
+     "q": "Ordne die Abwehrmechanismen zu.",
+     "pairs": [
+      [
+       "Verdrängung",
+       "Bedrohliches wird aus dem Bewusstsein ferngehalten."
+      ],
+      [
+       "Projektion",
+       "Eigene unerwünschte Gefühle werden anderen zugeschrieben."
+      ],
+      [
+       "Rationalisierung",
+       "Vernünftig klingende Gründe für eigentlich andere Motive"
+      ],
+      [
+       "Verschiebung",
+       "Ärger wird an einem harmloseren Ziel ausgelassen."
+      ],
+      [
+       "Regression",
+       "Rückfall in kindliche Verhaltensweisen"
+      ],
+      [
+       "Sublimierung",
+       "Triebenergie wird in gesellschaftlich Anerkanntes umgelenkt."
+      ]
+     ],
+     "e": "",
+     "id": "pfr9"
+    },
+    {
+     "t": "sort",
+     "q": "Welcher Abwehrmechanismus?",
+     "cats": [
+      "Projektion",
+      "Rationalisierung",
+      "Verschiebung",
+      "Reaktionsbildung"
+     ],
+     "items": [
+      [
+       "Wer selbst eifersüchtig ist, wirft dem Partner Eifersucht vor.",
+       0
+      ],
+      [
+       "„Die Trauben sind mir eh zu sauer.“",
+       1
+      ],
+      [
+       "Nach Ärger mit der Chefin den Hund anschreien",
+       2
+      ],
+      [
+       "Übertriebene Freundlichkeit gegenüber einer Person, die man nicht mag",
+       3
+      ]
+     ],
+     "e": "",
+     "id": "pfr10"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist die Hauptkritik an Freuds Theorie?",
+     "o": [
+      "Viele Annahmen sind kaum empirisch überprüfbar oder falsifizierbar",
+      "Sie berücksichtigt das Unbewusste nicht",
+      "Sie beruht auf großen Experimenten",
+      "Sie ist zu einfach"
+     ],
+     "a": 0,
+     "e": "Freud stützte sich auf Fallstudien (z. B. „kleiner Hans“) – Stärke: betonte als Erster unbewusste Prozesse und frühe Erfahrungen.",
+     "id": "pfr11"
+    }
+   ]
+  },
+  {
+   "id": "p-bandura",
+   "title": "Banduras sozial-kognitive Theorie",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "label",
+     "q": "Beschrifte die Teilprozesse des Modelllernens.",
+     "fig": "bandura",
+     "pins": [
+      "aufm",
+      "beh",
+      "rep",
+      "mot"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "pba1"
+    },
+    {
+     "t": "mc",
+     "q": "Was unterscheidet Aneignung und Ausführung beim Modelllernen?",
+     "o": [
+      "Gelernt (angeeignet) wird auch ohne Verstärkung; gezeigt (ausgeführt) wird abhängig von erwarteten Konsequenzen",
+      "Es gibt keinen Unterschied",
+      "Aneignung braucht Belohnung, Ausführung nicht",
+      "Nur Erwachsene können Verhalten aneignen"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "pba2"
+    },
+    {
+     "t": "mc",
+     "q": "Welcher Befund belegt die Unterscheidung von Aneignung und Ausführung?",
+     "fig": "bobo",
+     "o": [
+      "Mit Belohnung fürs Nachmachen zeigten alle Gruppen ähnlich viel Aggression",
+      "Die bestrafte Gruppe hatte nichts gelernt",
+      "Belohnte Kinder waren immer aggressiver",
+      "Nur Jungen ahmten nach"
+     ],
+     "a": 0,
+     "e": "Bandura (1965): Auch die Kinder, die die Bestrafung des Modells gesehen hatten, konnten das Verhalten – sie zeigten es nur nicht spontan.",
+     "id": "pba3"
+    },
+    {
+     "t": "match",
+     "q": "Ordne die Arten der Verstärkung zu.",
+     "pairs": [
+      [
+       "direkte Verstärkung",
+       "Das Kind selbst wird gelobt."
+      ],
+      [
+       "stellvertretende Verstärkung",
+       "Das Kind sieht, wie das Modell gelobt wird."
+      ],
+      [
+       "Selbstverstärkung",
+       "Das Kind ist stolz auf sich."
+      ]
+     ],
+     "e": "",
+     "id": "pba4"
+    },
+    {
+     "t": "mc",
+     "q": "Welche Modelle werden eher nachgeahmt?",
+     "o": [
+      "Modelle mit hohem Status, Ähnlichkeit zum Beobachter und Erfolg",
+      "Unbekannte, erfolglose Modelle",
+      "Nur die Eltern",
+      "Modelle, die bestraft werden"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "pba5"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist Selbstwirksamkeit (self-efficacy)?",
+     "o": [
+      "Die Überzeugung, eine Handlung erfolgreich ausführen zu können",
+      "Das tatsächliche Können",
+      "Die Wirkung von Lob",
+      "Die Fähigkeit, andere zu beeinflussen"
+     ],
+     "a": 0,
+     "e": "Quellen: eigene Erfolge, stellvertretende Erfahrung, Zuspruch, körperlicher Zustand.",
+     "id": "pba6"
+    },
+    {
+     "t": "sort",
+     "q": "Welche Quelle der Selbstwirksamkeit (Bandura)?",
+     "cats": [
+      "eigene Erfolgserlebnisse",
+      "stellvertretende Erfahrung",
+      "verbale Überzeugung",
+      "physiologischer Zustand"
+     ],
+     "items": [
+      [
+       "„Ich habe die letzte Klausur gut geschafft.“",
+       0
+      ],
+      [
+       "„Meine Freundin hat es auch geschafft, und sie ist wie ich.“",
+       1
+      ],
+      [
+       "„Du kannst das!“, sagt der Trainer.",
+       2
+      ],
+      [
+       "„Mein Herz rast – ich bin wohl nicht bereit.“",
+       3
+      ]
+     ],
+     "e": "",
+     "id": "pba7"
+    },
+    {
+     "t": "mc",
+     "q": "Was meint reziproker Determinismus?",
+     "o": [
+      "Person, Verhalten und Umwelt beeinflussen sich gegenseitig",
+      "Die Umwelt bestimmt allein das Verhalten",
+      "Gene bestimmen das Verhalten",
+      "Das Verhalten ist zufällig"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "pba8"
+    },
+    {
+     "t": "tf",
+     "q": "Bandura erweiterte den Behaviorismus um kognitive Prozesse wie Aufmerksamkeit und Erwartungen.",
+     "a": true,
+     "e": "",
+     "id": "pba9"
+    }
+   ]
+  },
+  {
+   "id": "p-ea",
+   "title": "Erikson oder Rogers (eA)",
+   "level": "vertief",
+   "requires": [
+    "p-freud",
+    "p-bandura"
+   ],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Welche Krise prägt nach Erikson das Jugendalter?",
+     "fig": "erikson",
+     "o": [
+      "Identität vs. Identitätsdiffusion",
+      "Urvertrauen vs. Misstrauen",
+      "Intimität vs. Isolierung",
+      "Werksinn vs. Minderwertigkeit"
+     ],
+     "a": 0,
+     "e": "Jugendliche erproben Rollen, um herauszufinden, wer sie sind.",
+     "id": "pea1"
+    },
+    {
+     "t": "order",
+     "q": "Ordne Eriksons erste fünf Stufen.",
+     "o": [
+      "Urvertrauen vs. Misstrauen",
+      "Autonomie vs. Scham und Zweifel",
+      "Initiative vs. Schuldgefühl",
+      "Werksinn vs. Minderwertigkeit",
+      "Identität vs. Identitätsdiffusion"
+     ],
+     "e": "",
+     "id": "pea2"
+    },
+    {
+     "t": "mc",
+     "q": "Wie unterscheidet sich Erikson von Freud?",
+     "o": [
+      "Er betont soziale Einflüsse und Entwicklung über die gesamte Lebensspanne",
+      "Er lehnt das Unbewusste ab",
+      "Er untersucht nur Tiere",
+      "Er betont ausschließlich Sexualität"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "pea3"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist nach Rogers Inkongruenz?",
+     "o": [
+      "Eine Diskrepanz zwischen Selbstkonzept und tatsächlichem Erleben",
+      "Übereinstimmung von Ideal und Realität",
+      "Eine Störung des Gedächtnisses",
+      "Ein Abwehrmechanismus nach Freud"
+     ],
+     "a": 0,
+     "e": "Inkongruenz erzeugt Angst; Ziel der Therapie ist Kongruenz.",
+     "id": "pea4"
+    },
+    {
+     "t": "match",
+     "q": "Ordne Rogers’ therapeutische Grundhaltungen zu.",
+     "pairs": [
+      [
+       "Empathie",
+       "einfühlendes Verstehen"
+      ],
+      [
+       "Wertschätzung",
+       "bedingungsloses Akzeptieren der Person"
+      ],
+      [
+       "Echtheit",
+       "Kongruenz: die Therapeutin ist authentisch"
+      ]
+     ],
+     "e": "",
+     "id": "pea5"
+    },
+    {
+     "t": "mc",
+     "q": "Was sind „Bedingungen der Wertschätzung“ (Rogers)?",
+     "o": [
+      "Ein Kind wird nur geliebt, wenn es bestimmte Erwartungen erfüllt",
+      "Regeln in der Therapie",
+      "Kriterien für Intelligenz",
+      "Belohnungen beim Konditionieren"
+     ],
+     "a": 0,
+     "e": "Das Kind übernimmt fremde Werte ins Selbstkonzept – Inkongruenz entsteht.",
+     "id": "pea6"
+    },
+    {
+     "t": "tf",
+     "q": "Rogers hatte ein eher pessimistisches Menschenbild mit starken destruktiven Trieben.",
+     "a": false,
+     "e": "Rogers (Humanismus): Der Mensch strebt von Natur aus nach Wachstum (Aktualisierungstendenz).",
+     "id": "pea7"
+    }
+   ]
+  }
+ ]
+}

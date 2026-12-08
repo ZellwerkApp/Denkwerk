@@ -1,0 +1,132 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "s4-wahr",
+ "title": "S4.2 Soziale Wahrnehmung",
+ "bereich": "S4 Sozialpsychologie",
+ "niveau": "grundlegend",
+ "default": false,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "s-wahr",
+   "title": "Einflüsse auf Wahrnehmung, Stereotype Threat",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was ist Stereotype Threat (Bedrohung durch Stereotype)?",
+     "o": [
+      "Die Sorge, ein negatives Stereotyp über die eigene Gruppe zu bestätigen, verschlechtert die Leistung",
+      "Ein Vorurteil gegenüber anderen Gruppen",
+      "Die Angst vor Gewalt",
+      "Ein Wahrnehmungsfehler beim Sehen"
+     ],
+     "a": 0,
+     "e": "Steele & Aronson (1995): Schwarze Studierende schnitten schlechter ab, wenn der Test als Intelligenztest angekündigt wurde.",
+     "id": "swa1"
+    },
+    {
+     "t": "mc",
+     "q": "Was war die UV im Experiment zu Stereotype Threat?",
+     "fig": "stereothreat",
+     "o": [
+      "die Ankündigung des Tests (Intelligenztest vs. Übung)",
+      "die Hautfarbe allein",
+      "die Schwierigkeit der Aufgaben",
+      "die Uhrzeit"
+     ],
+     "a": 0,
+     "e": "Die Gruppenzugehörigkeit war ein Quasi-Faktor; experimentell variiert wurde die Ankündigung.",
+     "id": "swa2"
+    },
+    {
+     "t": "mc",
+     "q": "Wie lässt sich Stereotype Threat verringern?",
+     "o": [
+      "Test nicht als diagnostisch ankündigen, Gegenbeispiele zeigen, Wissen über den Effekt vermitteln",
+      "Das Stereotyp öfter erwähnen",
+      "Gruppen trennen",
+      "Leistung stärker bewerten"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "swa3"
+    },
+    {
+     "t": "match",
+     "q": "Ordne die Begriffe zu.",
+     "pairs": [
+      [
+       "Stereotyp",
+       "verallgemeinerte Annahme über eine Gruppe (kognitiv)"
+      ],
+      [
+       "Vorurteil",
+       "negative Einstellung gegenüber einer Gruppe (affektiv)"
+      ],
+      [
+       "Diskriminierung",
+       "benachteiligendes Verhalten"
+      ]
+     ],
+     "e": "",
+     "id": "swa4"
+    },
+    {
+     "t": "mc",
+     "q": "Was sind implizite Gedächtniseffekte in der sozialen Wahrnehmung?",
+     "o": [
+      "Unbewusst gespeicherte Assoziationen beeinflussen Urteile, ohne dass man es merkt",
+      "Bewusste Erinnerungen an Personen",
+      "Lernen am Modell",
+      "Ein Gedächtnisverlust"
+     ],
+     "a": 0,
+     "e": "Beispiel: „Falscher Ruhm“-Effekt – bekannt wirkende Namen werden für berühmt gehalten (Jacoby u. a., 1989).",
+     "id": "swa5"
+    },
+    {
+     "t": "sort",
+     "q": "Welche Form des Primings?",
+     "cats": [
+      "semantisches Priming",
+      "affektives Priming",
+      "Wiederholungspriming"
+     ],
+     "items": [
+      [
+       "„Brot“ macht „Butter“ schneller erkennbar.",
+       0
+      ],
+      [
+       "Ein lächelndes Gesicht vor einem Wort macht positive Wörter schneller bewertbar.",
+       1
+      ],
+      [
+       "Ein schon einmal gesehenes Wort wird schneller erkannt.",
+       2
+      ]
+     ],
+     "e": "",
+     "id": "swa6"
+    },
+    {
+     "t": "mc",
+     "q": "Wie misst der Implizite Assoziationstest (IAT) Einstellungen?",
+     "o": [
+      "über Reaktionszeiten beim Zuordnen von Begriffen zu Kategorien",
+      "mit einem Fragebogen",
+      "durch Beobachtung",
+      "durch ein Interview"
+     ],
+     "a": 0,
+     "e": "Der IAT ist umstritten: Die Vorhersage von Verhalten ist schwach, die Retest-Reliabilität mäßig.",
+     "id": "swa7"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,466 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "g-wiss",
+ "title": "Psychologie als Wissenschaft & Paradigmen",
+ "bereich": "Grundlagen & Methoden",
+ "niveau": "grundlegend",
+ "default": true,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "g-alltag",
+   "title": "Alltagspsychologie vs. wissenschaftliche Psychologie",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Womit beschäftigt sich die Psychologie?",
+     "o": [
+      "Mit dem Erleben und Verhalten des Menschen",
+      "Nur mit psychischen Krankheiten",
+      "Mit der Deutung von Träumen und Horoskopen",
+      "Nur mit dem Gehirn"
+     ],
+     "a": 0,
+     "e": "Gegenstand der Psychologie sind Erleben (innere Vorgänge wie Gefühle, Gedanken) und Verhalten (beobachtbare Handlungen).",
+     "id": "gal1"
+    },
+    {
+     "t": "mc",
+     "q": "Was kennzeichnet Alltagspsychologie?",
+     "o": [
+      "Sie beruht auf persönlicher Erfahrung und wird nicht systematisch überprüft",
+      "Sie wird mit Experimenten überprüft",
+      "Sie ist immer falsch",
+      "Sie nutzt standardisierte Tests"
+     ],
+     "a": 0,
+     "e": "Alltagstheorien („Gegensätze ziehen sich an“) sind oft widersprüchlich und werden selten systematisch geprüft.",
+     "id": "gal2"
+    },
+    {
+     "t": "sort",
+     "q": "Alltagspsychologie oder wissenschaftliche Psychologie?",
+     "cats": [
+      "Alltagspsychologie",
+      "wissenschaftliche Psychologie"
+     ],
+     "items": [
+      [
+       "„Das weiß doch jeder!“",
+       0
+      ],
+      [
+       "überprüfbare Hypothesen",
+       1
+      ],
+      [
+       "Einzelfälle aus dem Bekanntenkreis",
+       0
+      ],
+      [
+       "Stichprobe und Statistik",
+       1
+      ],
+      [
+       "Sprichwörter wie „Gleich und gleich gesellt sich gern“",
+       0
+      ],
+      [
+       "kontrollierte Experimente",
+       1
+      ],
+      [
+       "Bestätigungsfehler: Man sieht, was man erwartet",
+       0
+      ],
+      [
+       "Veröffentlichung und Kritik durch andere Forschende",
+       1
+      ]
+     ],
+     "e": "Wissenschaftliche Aussagen müssen offengelegt, überprüfbar und widerlegbar sein.",
+     "id": "gal3"
+    },
+    {
+     "t": "tf",
+     "q": "Alltagsweisheiten widersprechen sich manchmal gegenseitig.",
+     "a": true,
+     "e": "„Gleich und gleich gesellt sich gern“ vs. „Gegensätze ziehen sich an“ – erst Forschung klärt, unter welchen Bedingungen was gilt (meist: Ähnlichkeit).",
+     "id": "gal4"
+    },
+    {
+     "t": "mc",
+     "q": "Was bedeutet „Falsifizierbarkeit“ (Popper)?",
+     "o": [
+      "Eine Aussage muss so formuliert sein, dass sie durch Beobachtungen widerlegt werden könnte",
+      "Eine Aussage muss bewiesen sein",
+      "Eine Aussage muss von vielen geglaubt werden",
+      "Eine Aussage darf nicht überprüft werden"
+     ],
+     "a": 0,
+     "e": "„Alle Menschen sind manchmal unbewusst motiviert“ ist kaum falsifizierbar – ein Kritikpunkt an Freud.",
+     "id": "gal5"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist der Bestätigungsfehler (confirmation bias)?",
+     "o": [
+      "Man sucht und beachtet vor allem Informationen, die die eigene Meinung bestätigen",
+      "Man vergisst unangenehme Informationen",
+      "Man bestätigt immer die Meinung anderer",
+      "Man überprüft seine Hypothese besonders kritisch"
+     ],
+     "a": 0,
+     "e": "Gegenmittel der Wissenschaft: Hypothesen vorher festlegen und gezielt nach widersprechenden Daten suchen.",
+     "id": "gal6"
+    },
+    {
+     "t": "order",
+     "q": "Bringe die Schritte des wissenschaftlichen Vorgehens in eine sinnvolle Reihenfolge.",
+     "o": [
+      "Beobachtung und Fragestellung",
+      "Theorie und Hypothese formulieren",
+      "Untersuchung planen (Operationalisierung)",
+      "Daten erheben",
+      "Daten auswerten",
+      "Ergebnisse interpretieren und veröffentlichen"
+     ],
+     "e": "Danach beginnt der Kreislauf oft neu – z. B. mit einer Replikation.",
+     "id": "gal7"
+    },
+    {
+     "t": "match",
+     "q": "Ordne die Ziele der Psychologie zu.",
+     "pairs": [
+      [
+       "Beschreiben",
+       "Was geschieht? (z. B. Häufigkeit von Prüfungsangst)"
+      ],
+      [
+       "Erklären",
+       "Warum geschieht es? (Ursachen)"
+      ],
+      [
+       "Vorhersagen",
+       "Was wird geschehen? (Prognose)"
+      ],
+      [
+       "Verändern",
+       "Wie kann man eingreifen? (z. B. Therapie)"
+      ]
+     ],
+     "e": "Diese vier Ziele bauen aufeinander auf.",
+     "id": "gal8"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist eine Theorie in der Psychologie?",
+     "o": [
+      "Ein System von Aussagen, das Beobachtungen erklärt und überprüfbare Vorhersagen erlaubt",
+      "Eine bloße Vermutung ohne Belege",
+      "Eine bewiesene, unumstößliche Wahrheit",
+      "Eine einzelne Beobachtung"
+     ],
+     "a": 0,
+     "e": "Theorien sind vorläufig: Sie gelten, solange sie sich bewähren.",
+     "id": "gal9"
+    }
+   ]
+  },
+  {
+   "id": "g-para",
+   "title": "Paradigmen der Psychologie",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "label",
+     "q": "Beschrifte die sechs Paradigmen.",
+     "fig": "paradigmen",
+     "pins": [
+      "beh",
+      "kog",
+      "psy",
+      "hum",
+      "bio",
+      "sys"
+     ],
+     "extra": [],
+     "e": "Jedes Paradigma hat ein eigenes Menschenbild und eigene Methoden.",
+     "id": "gpa1"
+    },
+    {
+     "t": "match",
+     "q": "Ordne jedem Paradigma sein Menschenbild zu.",
+     "pairs": [
+      [
+       "Behaviorismus",
+       "Verhalten ist durch Umwelt und Lernen geformt"
+      ],
+      [
+       "Psychodynamik",
+       "Unbewusste Triebe und Konflikte bestimmen das Verhalten"
+      ],
+      [
+       "Humanismus",
+       "Der Mensch strebt nach Selbstverwirklichung und ist frei"
+      ],
+      [
+       "Kognitivismus",
+       "Der Mensch verarbeitet Informationen wie ein Computer"
+      ],
+      [
+       "Biologische Psychologie",
+       "Erleben beruht auf Gehirn, Nerven, Hormonen und Genen"
+      ],
+      [
+       "Systemische Psychologie",
+       "Verhalten entsteht aus Wechselwirkungen im sozialen System"
+      ]
+     ],
+     "e": "Paradigmen sind Denkrahmen: Sie bestimmen, welche Fragen und Methoden als sinnvoll gelten (Begriff nach Kuhn).",
+     "id": "gpa2"
+    },
+    {
+     "t": "sort",
+     "q": "Welchem Paradigma gehört die Person an?",
+     "cats": [
+      "Behaviorismus",
+      "Psychodynamik",
+      "Humanismus",
+      "Kognitivismus"
+     ],
+     "items": [
+      [
+       "Iwan Pawlow",
+       0
+      ],
+      [
+       "B. F. Skinner",
+       0
+      ],
+      [
+       "John B. Watson",
+       0
+      ],
+      [
+       "Sigmund Freud",
+       1
+      ],
+      [
+       "Erik Erikson",
+       1
+      ],
+      [
+       "Carl Rogers",
+       2
+      ],
+      [
+       "Abraham Maslow",
+       2
+      ],
+      [
+       "Jean Piaget",
+       3
+      ],
+      [
+       "Ulric Neisser",
+       3
+      ]
+     ],
+     "e": "Erikson baute Freuds Theorie zu einer psychosozialen Theorie aus.",
+     "id": "gpa3"
+    },
+    {
+     "t": "mc",
+     "q": "Welche Methode ist typisch für den Behaviorismus?",
+     "o": [
+      "Beobachtbares Verhalten im kontrollierten Experiment messen",
+      "Traumdeutung",
+      "Introspektion (Selbstbeobachtung)",
+      "Gesprächstherapie"
+     ],
+     "a": 0,
+     "e": "Watson (1913): Psychologie soll nur Beobachtbares untersuchen – das Innere sei eine „Black Box“.",
+     "id": "gpa4"
+    },
+    {
+     "t": "mc",
+     "q": "Was meint „Black Box“ im Behaviorismus?",
+     "o": [
+      "Innere Vorgänge gelten als nicht direkt beobachtbar und werden ausgeklammert",
+      "Das Unbewusste nach Freud",
+      "Ein Gerät im Labor",
+      "Das Gehirn als Computer"
+     ],
+     "a": 0,
+     "e": "Der Kognitivismus öffnete die Black Box wieder: Denken, Gedächtnis, Aufmerksamkeit.",
+     "id": "gpa5"
+    },
+    {
+     "t": "mc",
+     "q": "Welche Methode passt am besten zur Psychodynamik?",
+     "o": [
+      "Freie Assoziation und Deutung in der Psychoanalyse",
+      "Hirnscan im MRT",
+      "Kontrollierte Laborexperimente mit Ratten",
+      "Reaktionszeitmessung"
+     ],
+     "a": 0,
+     "e": "Freud stützte sich auf Fallstudien seiner Patientinnen und Patienten.",
+     "id": "gpa6"
+    },
+    {
+     "t": "mc",
+     "q": "Ein Schüler hat Prüfungsangst. Welche Erklärung ist systemisch?",
+     "o": [
+      "Die Angst hängt mit Erwartungen und Rollen in seiner Familie zusammen",
+      "Er hat die Angst durch Konditionierung gelernt",
+      "Sein Mandelkern ist überaktiv",
+      "Er bewertet die Prüfung als Bedrohung"
+     ],
+     "a": 0,
+     "e": "Systemisch: Das Symptom hat eine Funktion im System (z. B. Familie, Klasse).",
+     "id": "gpa7"
+    },
+    {
+     "t": "sort",
+     "q": "Prüfungsangst – welches Paradigma erklärt so?",
+     "cats": [
+      "behavioristisch",
+      "kognitiv",
+      "biologisch",
+      "humanistisch"
+     ],
+     "items": [
+      [
+       "Nach einer Blamage wurde die Prüfung mit Angst gekoppelt.",
+       0
+      ],
+      [
+       "„Ich schaffe das sowieso nicht“ – negative Gedanken.",
+       1
+      ],
+      [
+       "Stresshormone wie Cortisol steigen stark an.",
+       2
+      ],
+      [
+       "Die Person erlebt sich nur dann wertvoll, wenn sie Leistung bringt.",
+       3
+      ],
+      [
+       "Vermeidung des Lernens wird durch Erleichterung verstärkt.",
+       0
+      ],
+      [
+       "Die Aufmerksamkeit richtet sich nur auf mögliche Fehler.",
+       1
+      ]
+     ],
+     "e": "Ein Phänomen – viele Erklärungen. Paradigmen ergänzen sich oft.",
+     "id": "gpa8"
+    },
+    {
+     "t": "tf",
+     "q": "Paradigmen schließen sich vollständig gegenseitig aus; man muss sich für eines entscheiden.",
+     "a": false,
+     "e": "Heute werden Perspektiven oft kombiniert, z. B. im biopsychosozialen Modell.",
+     "id": "gpa9"
+    },
+    {
+     "t": "mc",
+     "q": "Wer gilt als Begründer der experimentellen Psychologie (1879, Leipzig)?",
+     "o": [
+      "Wilhelm Wundt",
+      "Sigmund Freud",
+      "B. F. Skinner",
+      "Carl Rogers"
+     ],
+     "a": 0,
+     "e": "Wundt untersuchte Bewusstseinsinhalte im Labor, u. a. mit trainierter Selbstbeobachtung (Introspektion).",
+     "id": "gpa10"
+    },
+    {
+     "t": "mc",
+     "q": "Welche Kritik trifft den Humanismus am ehesten?",
+     "o": [
+      "Begriffe wie „Selbstverwirklichung“ sind schwer zu messen",
+      "Er ignoriert den freien Willen",
+      "Er erklärt alles mit Konditionierung",
+      "Er untersucht nur Tiere"
+     ],
+     "a": 0,
+     "e": "Stärke: positives Menschenbild, Grundlage der klientenzentrierten Therapie.",
+     "id": "gpa11"
+    }
+   ]
+  },
+  {
+   "id": "g-diszi",
+   "title": "Teilgebiete der Psychologie",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "match",
+     "q": "Ordne die Teilgebiete zu.",
+     "pairs": [
+      [
+       "Allgemeine Psychologie",
+       "Wahrnehmung, Lernen, Gedächtnis, Emotion"
+      ],
+      [
+       "Entwicklungspsychologie",
+       "Veränderungen über die Lebensspanne"
+      ],
+      [
+       "Differentielle Psychologie",
+       "Unterschiede zwischen Menschen, Persönlichkeit"
+      ],
+      [
+       "Sozialpsychologie",
+       "Einfluss anderer auf Erleben und Verhalten"
+      ],
+      [
+       "Klinische Psychologie",
+       "psychische Störungen und Therapie"
+      ],
+      [
+       "Arbeits- und Organisationspsychologie",
+       "Erleben und Verhalten im Beruf"
+      ]
+     ],
+     "e": "Dein Bildungsplan: S1 Allgemeine, S2 Entwicklung/Persönlichkeit, S3 Anwendungsfächer, S4 Sozialpsychologie.",
+     "id": "gdi1"
+    },
+    {
+     "t": "mc",
+     "q": "Was unterscheidet Psychologie von Psychiatrie?",
+     "o": [
+      "Psychiatrie ist ein medizinisches Fach und darf Medikamente verschreiben",
+      "Psychologie untersucht nur Gesunde",
+      "Psychiatrie beschäftigt sich nicht mit Störungen",
+      "Es gibt keinen Unterschied"
+     ],
+     "a": 0,
+     "e": "Psychologische Psychotherapeutinnen und -therapeuten behandeln mit Gesprächs- und Verhaltensmethoden, nicht mit Medikamenten.",
+     "id": "gdi2"
+    },
+    {
+     "t": "tf",
+     "q": "Die Differentielle Psychologie sucht nach allgemeinen Gesetzen, die für alle Menschen gleich gelten.",
+     "a": false,
+     "e": "Das ist die Allgemeine Psychologie. Die Differentielle Psychologie untersucht Unterschiede zwischen Menschen.",
+     "id": "gdi3"
+    }
+   ]
+  }
+ ]
+}

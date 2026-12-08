@@ -1,0 +1,365 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "s4-einst",
+ "title": "S4.4 Einstellungen und Einstellungsänderung",
+ "bereich": "S4 Sozialpsychologie",
+ "niveau": "grundlegend",
+ "default": false,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "ei-grund",
+   "title": "Einstellungen und ihre Messung",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "label",
+     "q": "Beschrifte das Drei-Komponenten-Modell.",
+     "fig": "dreikomp",
+     "pins": [
+      "kog",
+      "aff",
+      "verh"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "eig1"
+    },
+    {
+     "t": "sort",
+     "q": "Welche Komponente der Einstellung zu Fleisch?",
+     "cats": [
+      "kognitiv",
+      "affektiv",
+      "verhaltensbezogen"
+     ],
+     "items": [
+      [
+       "„Fleisch enthält viel Eiweiß.“",
+       0
+      ],
+      [
+       "„Ich ekle mich vor rohem Fleisch.“",
+       1
+      ],
+      [
+       "„Ich esse fast jeden Tag Fleisch.“",
+       2
+      ],
+      [
+       "„Massentierhaltung schadet dem Klima.“",
+       0
+      ],
+      [
+       "„Ein Steak macht mich glücklich.“",
+       1
+      ]
+     ],
+     "e": "",
+     "id": "eig2"
+    },
+    {
+     "t": "match",
+     "q": "Ordne die Funktionen von Einstellungen zu.",
+     "pairs": [
+      [
+       "Wissensfunktion",
+       "ordnet die Welt, gibt Orientierung"
+      ],
+      [
+       "utilitaristische Funktion",
+       "hilft, Belohnungen zu erreichen und Strafen zu meiden"
+      ],
+      [
+       "soziale Anpassungsfunktion",
+       "zeigt Zugehörigkeit zu Gruppen"
+      ],
+      [
+       "Selbstwert-/Ausdrucksfunktion",
+       "drückt eigene Werte aus, schützt das Selbstwertgefühl"
+      ]
+     ],
+     "e": "",
+     "id": "eig3"
+    },
+    {
+     "t": "sort",
+     "q": "Explizite oder implizite Messung?",
+     "cats": [
+      "explizit",
+      "implizit"
+     ],
+     "items": [
+      [
+       "Likert-Fragebogen",
+       0
+      ],
+      [
+       "Impliziter Assoziationstest (IAT)",
+       1
+      ],
+      [
+       "direkte Frage im Interview",
+       0
+      ],
+      [
+       "affektives Priming mit Reaktionszeiten",
+       1
+      ]
+     ],
+     "e": "",
+     "id": "eig4"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigt LaPieres Studie?",
+     "fig": "lapiere",
+     "o": [
+      "Einstellungen und tatsächliches Verhalten können stark auseinanderfallen",
+      "Einstellungen sagen Verhalten immer voraus",
+      "Fragebögen sind unnötig",
+      "Restaurants waren besonders vorurteilsfrei"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "eig5"
+    },
+    {
+     "t": "label",
+     "q": "Beschrifte das Modell des geplanten Verhaltens.",
+     "fig": "tra",
+     "pins": [
+      "ein",
+      "norm",
+      "kontr",
+      "int",
+      "verh"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "eig6"
+    },
+    {
+     "t": "mc",
+     "q": "Was ergänzt die Theorie des geplanten Verhaltens (Ajzen) gegenüber der Theorie des überlegten Handelns?",
+     "o": [
+      "die wahrgenommene Verhaltenskontrolle",
+      "die subjektive Norm",
+      "die Einstellung",
+      "die Intention"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "eig7"
+    },
+    {
+     "t": "mc",
+     "q": "Wann sagt eine Einstellung Verhalten laut MODE-Modell (Fazio) gut vorher?",
+     "o": [
+      "Bei spontanem Verhalten, wenn die Einstellung leicht zugänglich ist",
+      "Nur bei überlegtem Verhalten",
+      "Nie",
+      "Nur bei Kindern"
+     ],
+     "a": 0,
+     "e": "MODE: Motivation and Opportunity as DEterminants – Motivation und Gelegenheit entscheiden, ob überlegt oder spontan gehandelt wird.",
+     "id": "eig8"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist das Reflektiv-Impulsiv-Modell (RIM, Strack & Deutsch)?",
+     "o": [
+      "Verhalten entsteht aus einem reflektiven und einem impulsiven System, die zusammenwirken",
+      "ein Modell der Konditionierung",
+      "ein Stressmodell",
+      "ein Bindungsmodell"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "eig9"
+    }
+   ]
+  },
+  {
+   "id": "ei-pers",
+   "title": "Persuasion: Elaboration-Likelihood-Modell",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "label",
+     "q": "Beschrifte das ELM.",
+     "fig": "elm",
+     "pins": [
+      "mot",
+      "zentral",
+      "peri"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "eip1"
+    },
+    {
+     "t": "sort",
+     "q": "Zentrale oder periphere Route?",
+     "cats": [
+      "zentral",
+      "peripher"
+     ],
+     "items": [
+      [
+       "Vergleich von Testergebnissen zweier Handys",
+       0
+      ],
+      [
+       "Promi wirbt für ein Parfüm",
+       1
+      ],
+      [
+       "Viele Argumente ohne sie zu prüfen",
+       1
+      ],
+      [
+       "Genaues Lesen des Wahlprogramms",
+       0
+      ],
+      [
+       "Ein Arzt im weißen Kittel empfiehlt die Zahnpasta",
+       1
+      ],
+      [
+       "Abwägen von Pro und Contra vor dem Autokauf",
+       0
+      ]
+     ],
+     "e": "",
+     "id": "eip2"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigten Petty, Cacioppo & Goldman (1981)?",
+     "o": [
+      "Bei hoher persönlicher Relevanz zählte die Argumentqualität, bei niedriger die Expertise der Quelle",
+      "Experten überzeugen immer",
+      "Argumente sind egal",
+      "Relevanz senkt die Überzeugbarkeit"
+     ],
+     "a": 0,
+     "e": "Studierende hörten Argumente für eine Abschlussprüfung – an ihrer Uni bald (hohe Relevanz) oder erst in zehn Jahren (niedrige).",
+     "id": "eip3"
+    },
+    {
+     "t": "tf",
+     "q": "Einstellungsänderungen über die zentrale Route sind stabiler und sagen Verhalten besser voraus.",
+     "a": true,
+     "e": "",
+     "id": "eip4"
+    },
+    {
+     "t": "mc",
+     "q": "Wann wird eher peripher verarbeitet?",
+     "o": [
+      "Bei geringer Motivation oder Fähigkeit, z. B. bei Zeitdruck oder Ablenkung",
+      "Bei großem Interesse",
+      "Bei viel Zeit",
+      "Bei Expertenwissen"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "eip5"
+    }
+   ]
+  },
+  {
+   "id": "ei-ea",
+   "title": "Dissonanz und Reaktanz (eA)",
+   "level": "vertief",
+   "requires": [
+    "ei-pers"
+   ],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Welche Gruppe bewertete die langweilige Aufgabe am positivsten?",
+     "fig": "festinger",
+     "o": [
+      "die 1-Dollar-Gruppe",
+      "die 20-Dollar-Gruppe",
+      "die Kontrollgruppe",
+      "alle gleich"
+     ],
+     "a": 0,
+     "e": "Kleine Belohnung = keine äußere Rechtfertigung → Dissonanz wird durch Einstellungsänderung reduziert.",
+     "id": "eea4"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist kognitive Dissonanz?",
+     "o": [
+      "Ein unangenehmer Spannungszustand durch widersprüchliche Kognitionen",
+      "eine Wahrnehmungstäuschung",
+      "eine Form der Konditionierung",
+      "ein Gedächtnisfehler"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "eea5"
+    },
+    {
+     "t": "sort",
+     "q": "Wie wird Dissonanz reduziert? („Ich rauche, aber Rauchen ist ungesund.“)",
+     "cats": [
+      "Verhalten ändern",
+      "Kognition ändern",
+      "konsonante Kognition hinzufügen"
+     ],
+     "items": [
+      [
+       "aufhören zu rauchen",
+       0
+      ],
+      [
+       "„So schädlich ist es gar nicht.“",
+       1
+      ],
+      [
+       "„Rauchen entspannt mich, das ist auch gesund.“",
+       2
+      ],
+      [
+       "„Opa hat geraucht und wurde 95.“",
+       2
+      ]
+     ],
+     "e": "",
+     "id": "eea6"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist Reaktanz (Brehm)?",
+     "o": [
+      "Widerstand, wenn die eigene Handlungsfreiheit eingeschränkt wird",
+      "Zustimmung zu Autoritäten",
+      "eine Stressreaktion",
+      "Gehorsam"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "eea7"
+    },
+    {
+     "t": "tf",
+     "q": "Ein striktes Verbot kann ein Verhalten attraktiver machen.",
+     "a": true,
+     "e": "„Romeo-und-Julia-Effekt“: Elterliche Einmischung kann die Bindung verstärken – eine Folge von Reaktanz.",
+     "id": "eea8"
+    }
+   ]
+  }
+ ]
+}

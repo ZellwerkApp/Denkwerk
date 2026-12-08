@@ -1,0 +1,206 @@
+{
+ "format": "zellwerk-index",
+ "updated": "2026-12-08",
+ "packs": [
+  {
+   "id": "g-wiss",
+   "file": "g-wiss.json",
+   "title": "Psychologie als Wissenschaft & Paradigmen",
+   "bereich": "Grundlagen & Methoden",
+   "niveau": "grundlegend",
+   "default": true,
+   "topics": 3,
+   "items": 23
+  },
+  {
+   "id": "g-meth",
+   "file": "g-meth.json",
+   "title": "Forschungsmethoden: Experiment & Versuchsgruppen",
+   "bereich": "Grundlagen & Methoden",
+   "niveau": "grundlegend",
+   "default": true,
+   "topics": 5,
+   "items": 49
+  },
+  {
+   "id": "g-klass",
+   "file": "g-klass.json",
+   "title": "Experimente-Detektiv: klassische Studien",
+   "bereich": "Grundlagen & Methoden",
+   "niveau": "grundlegend",
+   "default": true,
+   "topics": 2,
+   "items": 17
+  },
+  {
+   "id": "s1-lernen",
+   "file": "s1-lernen.json",
+   "title": "S1.1 Lernen: Konditionierung",
+   "bereich": "S1 Allgemeine Psychologie",
+   "niveau": "grundlegend",
+   "default": true,
+   "topics": 4,
+   "items": 35
+  },
+  {
+   "id": "s1-wahr",
+   "file": "s1-wahr.json",
+   "title": "S1.2 Wahrnehmung",
+   "bereich": "S1 Allgemeine Psychologie",
+   "niveau": "grundlegend",
+   "default": false,
+   "topics": 4,
+   "items": 24
+  },
+  {
+   "id": "s1-mot",
+   "file": "s1-mot.json",
+   "title": "S1.3 Motivation",
+   "bereich": "S1 Allgemeine Psychologie",
+   "niveau": "grundlegend",
+   "default": false,
+   "topics": 3,
+   "items": 21
+  },
+  {
+   "id": "s1-emo",
+   "file": "s1-emo.json",
+   "title": "S1.4 Emotion",
+   "bereich": "S1 Allgemeine Psychologie",
+   "niveau": "grundlegend",
+   "default": false,
+   "topics": 3,
+   "items": 17
+  },
+  {
+   "id": "s1-ged",
+   "file": "s1-ged.json",
+   "title": "S1.5 Gedächtnis",
+   "bereich": "S1 Allgemeine Psychologie",
+   "niveau": "grundlegend",
+   "default": true,
+   "topics": 5,
+   "items": 34
+  },
+  {
+   "id": "s2-theo",
+   "file": "s2-theo.json",
+   "title": "S2.1 Freud, Bandura, Erikson & Rogers",
+   "bereich": "S2 Entwicklung & Persönlichkeit",
+   "niveau": "grundlegend",
+   "default": false,
+   "topics": 4,
+   "items": 30
+  },
+  {
+   "id": "s2-bind",
+   "file": "s2-bind.json",
+   "title": "S2.2 Bindung",
+   "bereich": "S2 Entwicklung & Persönlichkeit",
+   "niveau": "grundlegend",
+   "default": false,
+   "topics": 3,
+   "items": 17
+  },
+  {
+   "id": "s2-eig",
+   "file": "s2-eig.json",
+   "title": "S2.3 Eigenschaftstheorien",
+   "bereich": "S2 Entwicklung & Persönlichkeit",
+   "niveau": "grundlegend",
+   "default": false,
+   "topics": 2,
+   "items": 17
+  },
+  {
+   "id": "s3-klin",
+   "file": "s3-klin.json",
+   "title": "S3.1 Klinische Psychologie",
+   "bereich": "S3 Diagnostik & Intervention",
+   "niveau": "grundlegend",
+   "default": false,
+   "topics": 4,
+   "items": 26
+  },
+  {
+   "id": "s3-ges",
+   "file": "s3-ges.json",
+   "title": "S3.2 Gesundheitspsychologie: Stress",
+   "bereich": "S3 Diagnostik & Intervention",
+   "niveau": "grundlegend",
+   "default": false,
+   "topics": 2,
+   "items": 18
+  },
+  {
+   "id": "s3-ao",
+   "file": "s3-ao.json",
+   "title": "S3.3 Arbeits- und Organisationspsychologie",
+   "bereich": "S3 Diagnostik & Intervention",
+   "niveau": "grundlegend",
+   "default": false,
+   "topics": 2,
+   "items": 12
+  },
+  {
+   "id": "s4-kog",
+   "file": "s4-kog.json",
+   "title": "S4.1 Soziale Kognition",
+   "bereich": "S4 Sozialpsychologie",
+   "niveau": "grundlegend",
+   "default": false,
+   "topics": 2,
+   "items": 17
+  },
+  {
+   "id": "s4-wahr",
+   "file": "s4-wahr.json",
+   "title": "S4.2 Soziale Wahrnehmung",
+   "bereich": "S4 Sozialpsychologie",
+   "niveau": "grundlegend",
+   "default": false,
+   "topics": 1,
+   "items": 7
+  },
+  {
+   "id": "s4-selbst",
+   "file": "s4-selbst.json",
+   "title": "S4.3 Selbst und Identität",
+   "bereich": "S4 Sozialpsychologie",
+   "niveau": "grundlegend",
+   "default": false,
+   "topics": 2,
+   "items": 13
+  },
+  {
+   "id": "s4-einst",
+   "file": "s4-einst.json",
+   "title": "S4.4 Einstellungen und Einstellungsänderung",
+   "bereich": "S4 Sozialpsychologie",
+   "niveau": "grundlegend",
+   "default": false,
+   "topics": 3,
+   "items": 19
+  },
+  {
+   "id": "s4-agg",
+   "file": "s4-agg.json",
+   "title": "S4.5 Antisoziales Verhalten: Aggression",
+   "bereich": "S4 Sozialpsychologie",
+   "niveau": "grundlegend",
+   "default": false,
+   "topics": 3,
+   "items": 18
+  },
+  {
+   "id": "s4-einfl",
+   "file": "s4-einfl.json",
+   "title": "Sozialer Einfluss: Konformität, Gehorsam, Hilfe",
+   "bereich": "S4 Sozialpsychologie",
+   "niveau": "Zusatz",
+   "default": false,
+   "topics": 3,
+   "items": 19
+  }
+ ]
+}

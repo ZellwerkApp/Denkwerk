@@ -1,0 +1,863 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "g-meth",
+ "title": "Forschungsmethoden: Experiment & Versuchsgruppen",
+ "bereich": "Grundlagen & Methoden",
+ "niveau": "grundlegend",
+ "default": true,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "m-var",
+   "title": "Hypothese, UV und AV",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "label",
+     "q": "Beschrifte den Aufbau des Experiments.",
+     "fig": "experiment",
+     "pins": [
+      "stich",
+      "rand",
+      "vg",
+      "kg",
+      "uv",
+      "av"
+     ],
+     "extra": [],
+     "e": "Nur durch zufällige Zuteilung (Randomisierung) kann man einen Unterschied in der AV auf die UV zurückführen.",
+     "id": "mva1"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist die unabhängige Variable (UV)?",
+     "o": [
+      "Die Variable, die die Versuchsleitung gezielt verändert",
+      "Die Variable, die gemessen wird",
+      "Eine Störvariable",
+      "Das Ergebnis des Experiments"
+     ],
+     "a": 0,
+     "e": "Die UV hat mindestens zwei Stufen (Bedingungen), z. B. Musik an / aus.",
+     "id": "mva2"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist die abhängige Variable (AV)?",
+     "o": [
+      "Die Variable, die gemessen wird und von der UV beeinflusst sein soll",
+      "Die Variable, die die Versuchsleitung verändert",
+      "Das Alter der Versuchspersonen",
+      "Die Hypothese"
+     ],
+     "a": 0,
+     "e": "Merkhilfe: Die AV ist ABHÄNGIG von der UV.",
+     "id": "mva3"
+    },
+    {
+     "t": "sort",
+     "q": "UV oder AV? Studie: „Macht Schlafentzug vergesslich?“",
+     "cats": [
+      "UV",
+      "AV",
+      "Störvariable"
+     ],
+     "items": [
+      [
+       "Schlafdauer: 8 h oder 4 h",
+       0
+      ],
+      [
+       "Anzahl erinnerter Wörter",
+       1
+      ],
+      [
+       "Koffeinkonsum am Morgen",
+       2
+      ],
+      [
+       "Fehler in einem Gedächtnistest",
+       1
+      ],
+      [
+       "Vorwissen der Versuchspersonen",
+       2
+      ]
+     ],
+     "e": "Störvariablen beeinflussen die AV, ohne dass sie untersucht werden sollen.",
+     "id": "mva4"
+    },
+    {
+     "t": "mc",
+     "q": "Welche Hypothese ist gerichtet?",
+     "o": [
+      "Schüler·innen mit Hausaufgabenhilfe erzielen bessere Noten als ohne",
+      "Hausaufgabenhilfe hat einen Einfluss auf Noten",
+      "Es gibt einen Zusammenhang zwischen Hilfe und Noten",
+      "Hausaufgaben sind nervig"
+     ],
+     "a": 0,
+     "e": "Gerichtet = Richtung des Unterschieds wird vorhergesagt („besser als“).",
+     "id": "mva5"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist die Nullhypothese (H₀)?",
+     "o": [
+      "Die Annahme, dass es keinen Unterschied bzw. keinen Zusammenhang gibt",
+      "Die Hypothese, die man beweisen will",
+      "Die Hypothese mit dem größten Effekt",
+      "Eine Hypothese ohne UV"
+     ],
+     "a": 0,
+     "e": "Man prüft statistisch, ob die Daten so unwahrscheinlich unter H₀ sind, dass man sie verwerfen kann.",
+     "id": "mva6"
+    },
+    {
+     "t": "mc",
+     "q": "Was bedeutet Operationalisierung?",
+     "o": [
+      "Festlegen, wie ein Begriff konkret gemessen wird",
+      "Die Durchführung einer Operation",
+      "Das Aufstellen einer Theorie",
+      "Die Auswertung der Daten"
+     ],
+     "a": 0,
+     "e": "„Aggression“ wird z. B. als „Anzahl der Schläge gegen eine Puppe in 10 Minuten“ operationalisiert.",
+     "id": "mva7"
+    },
+    {
+     "t": "match",
+     "q": "Ordne jeder Variable eine Operationalisierung zu.",
+     "pairs": [
+      [
+       "Gedächtnisleistung",
+       "Anzahl richtig erinnerter Wörter nach 10 Minuten"
+      ],
+      [
+       "Stress",
+       "Cortisolwert im Speichel"
+      ],
+      [
+       "Hilfsbereitschaft",
+       "Hilft die Person, heruntergefallene Stifte aufzuheben?"
+      ],
+      [
+       "Prüfungsangst",
+       "Punktwert in einem Angstfragebogen"
+      ],
+      [
+       "Aufmerksamkeit",
+       "Reaktionszeit im Stroop-Test"
+      ]
+     ],
+     "e": "Eine gute Operationalisierung ist objektiv messbar und trifft das Gemeinte (Validität).",
+     "id": "mva8"
+    },
+    {
+     "t": "gap",
+     "q": "Ergänze die Lücken.",
+     "text": "In einem Experiment wird die {unabhängige Variable} gezielt verändert und ihre Wirkung auf die {abhängige Variable} gemessen. Damit nur die UV wirkt, müssen {Störvariablen} kontrolliert werden.",
+     "extra": [
+      "Hypothese",
+      "Stichprobe"
+     ],
+     "e": "Das ist das Grundprinzip jeder experimentellen Kausalprüfung.",
+     "id": "mva9"
+    },
+    {
+     "t": "tf",
+     "q": "Ein Experiment kann mehrere UVs gleichzeitig untersuchen.",
+     "a": true,
+     "e": "Mehrfaktorielle Designs prüfen z. B. Lärm (an/aus) × Aufgabe (leicht/schwer) und deren Wechselwirkung.",
+     "id": "mva10"
+    }
+   ]
+  },
+  {
+   "id": "m-gruppen",
+   "title": "Versuchs- und Kontrollgruppen",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Wozu dient die Kontrollgruppe?",
+     "o": [
+      "Als Vergleich: Sie wird wie die Versuchsgruppe behandelt, nur ohne die Maßnahme",
+      "Sie kontrolliert die Versuchsleitung",
+      "Sie bekommt die stärkste Behandlung",
+      "Sie wertet die Daten aus"
+     ],
+     "a": 0,
+     "e": "Erst der Vergleich zeigt, ob die Veränderung an der Maßnahme liegt – und nicht an Zeit, Übung oder Erwartung.",
+     "id": "mgr1"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist Randomisierung?",
+     "o": [
+      "Die zufällige Zuteilung der Versuchspersonen zu den Bedingungen",
+      "Die zufällige Auswahl der Hypothese",
+      "Das Mischen der Testaufgaben",
+      "Die zufällige Auswahl des Ortes"
+     ],
+     "a": 0,
+     "e": "Randomisierung verteilt bekannte und unbekannte Störvariablen im Mittel gleich auf alle Gruppen.",
+     "id": "mgr2"
+    },
+    {
+     "t": "sim",
+     "q": "Teile die Versuchspersonen so ein, dass die Gruppen fair vergleichbar sind (kein scheinbarer Effekt über 4 Punkte).",
+     "sim": "random",
+     "goal": {
+      "fair": true
+     },
+     "init": {},
+     "e": "Zufall oder Parallelisierung gleichen Störvariablen aus. Tippe bei Bedarf mehrmals.",
+     "id": "mgr3"
+    },
+    {
+     "t": "sim",
+     "q": "Zeige, was bei freiwilliger Gruppenwahl passiert: Erzeuge einen scheinbaren Effekt von mindestens 4 Punkten, obwohl die Methode nicht wirkt.",
+     "sim": "random",
+     "goal": {
+      "bias": true
+     },
+     "init": {},
+     "e": "Selbstselektion: Motivierte wählen die neue Methode – der Unterschied kommt von der Motivation, nicht von der Methode.",
+     "id": "mgr4"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist eine Parallelisierung (Matching)?",
+     "o": [
+      "Personen mit ähnlichen Werten eines Störmerkmals werden paarweise auf die Gruppen verteilt",
+      "Beide Gruppen werden gleichzeitig getestet",
+      "Alle Personen kommen in beide Bedingungen",
+      "Die Gruppen werden nach Namen sortiert"
+     ],
+     "a": 0,
+     "e": "Sinnvoll, wenn ein starkes Störmerkmal bekannt ist (z. B. Vorwissen) und die Stichprobe klein ist.",
+     "id": "mgr5"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist ein Placebo?",
+     "o": [
+      "Eine Scheinbehandlung ohne Wirkstoff, die wie die echte aussieht",
+      "Ein besonders starkes Medikament",
+      "Eine Störvariable",
+      "Eine Versuchsperson ohne Behandlung"
+     ],
+     "a": 0,
+     "e": "Placebo-Gruppen kontrollieren Erwartungseffekte: Schon der Glaube an eine Behandlung kann wirken.",
+     "id": "mgr6"
+    },
+    {
+     "t": "mc",
+     "q": "Was bedeutet „doppelblind“?",
+     "o": [
+      "Weder Versuchspersonen noch Versuchsleitung wissen, wer in welcher Gruppe ist",
+      "Die Versuchspersonen tragen Augenbinden",
+      "Zwei Versuchsleitungen arbeiten unabhängig",
+      "Die Versuchspersonen wissen nicht, dass sie teilnehmen"
+     ],
+     "a": 0,
+     "e": "So können weder die Erwartungen der Teilnehmenden noch die der Versuchsleitung das Ergebnis verzerren.",
+     "id": "mgr7"
+    },
+    {
+     "t": "match",
+     "q": "Ordne die Begriffe zu.",
+     "pairs": [
+      [
+       "Versuchsgruppe",
+       "erhält die Maßnahme (Treatment)"
+      ],
+      [
+       "Kontrollgruppe",
+       "erhält keine Maßnahme oder ein Placebo"
+      ],
+      [
+       "Randomisierung",
+       "zufällige Zuteilung"
+      ],
+      [
+       "einfach blind",
+       "Versuchspersonen kennen ihre Bedingung nicht"
+      ],
+      [
+       "doppelblind",
+       "auch die Versuchsleitung kennt sie nicht"
+      ]
+     ],
+     "e": "",
+     "id": "mgr8"
+    },
+    {
+     "t": "mc",
+     "q": "Between-Subjects-Design bedeutet …",
+     "o": [
+      "Jede Person erlebt nur eine Bedingung; man vergleicht verschiedene Gruppen",
+      "Jede Person durchläuft alle Bedingungen",
+      "Es gibt nur eine Versuchsperson",
+      "Man vergleicht nur innerhalb einer Gruppe über die Zeit"
+     ],
+     "a": 0,
+     "e": "Gegenstück: Within-Subjects-Design (Messwiederholung). Dort drohen Übungs- und Reihenfolgeeffekte.",
+     "id": "mgr9"
+    },
+    {
+     "t": "mc",
+     "q": "Wie kontrolliert man Reihenfolgeeffekte im Within-Subjects-Design?",
+     "o": [
+      "Ausbalancieren: Die Hälfte beginnt mit A, die andere Hälfte mit B",
+      "Man testet nur einmal",
+      "Man lässt die Kontrollgruppe weg",
+      "Man nimmt mehr Versuchspersonen"
+     ],
+     "a": 0,
+     "e": "Ausbalancieren (Counterbalancing) verteilt Übung und Ermüdung gleichmäßig auf beide Bedingungen.",
+     "id": "mgr10"
+    },
+    {
+     "t": "sim",
+     "q": "Plane ein methodisch sauberes Experiment zur Frage „Lernt man mit Musik schlechter?“",
+     "sim": "design",
+     "goal": {
+      "all": true
+     },
+     "init": {
+      "sc": "musik"
+     },
+     "e": "Ein guter Versuchsplan: klare Hypothese, UV/AV, Kontrollgruppe, Randomisierung, Konstanthalten, blinde Auswertung.",
+     "id": "mgr11"
+    },
+    {
+     "t": "sim",
+     "q": "Plane einen Koffein-Versuch mit Placebo und Doppelblind-Design.",
+     "sim": "design",
+     "goal": {
+      "all": true
+     },
+     "init": {
+      "sc": "koffein"
+     },
+     "e": "Placebo und Doppelblind kontrollieren Erwartungseffekte. Dazu kommen Ethikregeln.",
+     "id": "mgr12"
+    }
+   ]
+  },
+  {
+   "id": "m-stoer",
+   "title": "Störvariablen und Kontrolle",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was ist eine Störvariable?",
+     "o": [
+      "Ein Einfluss auf die AV, der nicht untersucht werden soll und das Ergebnis verfälschen kann",
+      "Die Variable, die man verändert",
+      "Eine Person, die den Versuch stört",
+      "Ein Rechenfehler"
+     ],
+     "a": 0,
+     "e": "Beispiele: Tageszeit, Vorwissen, Motivation, Lärm, Versuchsleiterverhalten.",
+     "id": "mst1"
+    },
+    {
+     "t": "sort",
+     "q": "Welche Kontrolltechnik wird beschrieben?",
+     "cats": [
+      "Konstanthalten",
+      "Randomisierung",
+      "Ausbalancieren",
+      "Verblindung"
+     ],
+     "items": [
+      [
+       "Alle werden um 10 Uhr im selben Raum getestet.",
+       0
+      ],
+      [
+       "Ein Los entscheidet über die Gruppe.",
+       1
+      ],
+      [
+       "Die Hälfte macht erst Aufgabe A, dann B – die andere umgekehrt.",
+       2
+      ],
+      [
+       "Die Auswerterin weiß nicht, aus welcher Gruppe ein Test stammt.",
+       3
+      ],
+      [
+       "Alle hören die gleiche Instruktion vom Band.",
+       0
+      ],
+      [
+       "Placebo-Tablette sieht genauso aus wie die echte.",
+       3
+      ]
+     ],
+     "e": "",
+     "id": "mst2"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist ein Versuchsleitereffekt (Rosenthal-Effekt)?",
+     "o": [
+      "Erwartungen der Versuchsleitung beeinflussen unbewusst das Verhalten der Versuchspersonen",
+      "Die Versuchsleitung macht Rechenfehler",
+      "Die Versuchsperson errät die Hypothese",
+      "Die Versuchsleitung bricht den Versuch ab"
+     ],
+     "a": 0,
+     "e": "Klassisch: Rosenthal & Fode (1963) – Studierende glaubten, „kluge“ oder „dumme“ Ratten zu trainieren; die „klugen“ lernten schneller.",
+     "id": "mst3"
+    },
+    {
+     "t": "mc",
+     "q": "Was sind Aufforderungsmerkmale (demand characteristics)?",
+     "o": [
+      "Hinweise in der Situation, aus denen Versuchspersonen die Hypothese erraten und sich danach richten",
+      "Die Anweisungen der Versuchsleitung",
+      "Die Anforderungen der Aufgabe",
+      "Die Merkmale der Stichprobe"
+     ],
+     "a": 0,
+     "e": "Gegenmittel: Coverstory, Blindversuch, unauffällige Messung.",
+     "id": "mst4"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist der Hawthorne-Effekt?",
+     "o": [
+      "Menschen verändern ihr Verhalten, weil sie wissen, dass sie beobachtet werden",
+      "Leistung steigt durch besseres Licht",
+      "Gruppen arbeiten immer besser als Einzelne",
+      "Eine Störvariable der Raumtemperatur"
+     ],
+     "a": 0,
+     "e": "Benannt nach Studien in den Hawthorne-Werken (1924–1932); die klassische Deutung ist heute umstritten.",
+     "id": "mst5"
+    },
+    {
+     "t": "tf",
+     "q": "Eine Coverstory verschleiert den wahren Zweck eines Experiments, damit die Versuchspersonen unbeeinflusst reagieren.",
+     "a": true,
+     "e": "Ethisch nur vertretbar mit anschließender Aufklärung (Debriefing).",
+     "id": "mst6"
+    },
+    {
+     "t": "mc",
+     "q": "In einer Studie lernt die Musikgruppe morgens, die Stillegruppe nachmittags. Was ist das Problem?",
+     "o": [
+      "Die Tageszeit ist eine konfundierte Störvariable",
+      "Die Stichprobe ist zu groß",
+      "Es gibt keine AV",
+      "Die UV hat zu viele Stufen"
+     ],
+     "a": 0,
+     "e": "Wenn UV und Störvariable gemeinsam variieren (konfundiert), weiß man nicht, was den Unterschied erzeugt hat.",
+     "id": "mst7"
+    }
+   ]
+  },
+  {
+   "id": "m-design",
+   "title": "Untersuchungsarten und Designs",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "sort",
+     "q": "Welche Untersuchungsart liegt vor?",
+     "cats": [
+      "Laborexperiment",
+      "Feldexperiment",
+      "Quasi-Experiment",
+      "Korrelationsstudie"
+     ],
+     "items": [
+      [
+       "Zufällig zugeteilte Studierende lernen im Labor mit oder ohne Lärm.",
+       0
+      ],
+      [
+       "In echten Bussen lässt jemand Münzen fallen; Hilfe wird gezählt.",
+       1
+      ],
+      [
+       "Raucher und Nichtraucher werden in einem Gedächtnistest verglichen.",
+       2
+      ],
+      [
+       "Wie hängen Bildschirmzeit und Schlafdauer zusammen?",
+       3
+      ],
+      [
+       "Darley & Batson: Theologiestudierende in Eile (zufällig zugeteilt) auf dem Campus",
+       1
+      ],
+      [
+       "Mädchen und Jungen werden in Mathe verglichen.",
+       2
+      ]
+     ],
+     "e": "Quasi-Experiment: Die Gruppen sind „natürlich“ vorhanden (z. B. Geschlecht) – keine Randomisierung möglich.",
+     "id": "mde1"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist die größte Stärke des Laborexperiments?",
+     "o": [
+      "Hohe interne Validität durch Kontrolle der Störvariablen",
+      "Hohe Alltagsnähe",
+      "Es braucht keine Hypothese",
+      "Man kann alles untersuchen, auch ethisch Bedenkliches"
+     ],
+     "a": 0,
+     "e": "Schwäche: geringere externe (ökologische) Validität – die Situation ist künstlich.",
+     "id": "mde2"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigt dieses Schaubild über Korrelationen?",
+     "fig": "korrel",
+     "o": [
+      "Ein Zusammenhang allein beweist keine Ursache – oft steckt eine Drittvariable dahinter",
+      "Eisessen verursacht Badeunfälle",
+      "Korrelationen sind immer positiv",
+      "Ohne Korrelation gibt es keine Ursache"
+     ],
+     "a": 0,
+     "e": "Kausalität erfordert u. a. zeitliche Reihenfolge und Ausschluss von Alternativerklärungen – am besten durch ein Experiment.",
+     "id": "mde3"
+    },
+    {
+     "t": "mc",
+     "q": "Ein Korrelationskoeffizient von r = −0,7 bedeutet …",
+     "o": [
+      "einen starken negativen Zusammenhang: Je mehr von A, desto weniger von B",
+      "keinen Zusammenhang",
+      "einen schwachen positiven Zusammenhang",
+      "dass A die Ursache für B ist"
+     ],
+     "a": 0,
+     "e": "r reicht von −1 bis +1; das Vorzeichen gibt die Richtung, der Betrag die Stärke an.",
+     "id": "mde4"
+    },
+    {
+     "t": "match",
+     "q": "Ordne die Designs zu.",
+     "pairs": [
+      [
+       "Querschnittstudie",
+       "verschiedene Altersgruppen zu einem Zeitpunkt"
+      ],
+      [
+       "Längsschnittstudie",
+       "dieselben Personen über Jahre mehrfach"
+      ],
+      [
+       "Fallstudie",
+       "eine Person oder Gruppe sehr ausführlich"
+      ],
+      [
+       "retrospektive Methode",
+       "Personen erinnern sich an Vergangenes"
+      ],
+      [
+       "Experience Sampling",
+       "Erleben wird mehrmals täglich per App erfasst"
+      ]
+     ],
+     "e": "Längsschnitte sind aufwendig, zeigen aber echte Entwicklung; Querschnitte vermischen Alter und Generation (Kohorteneffekt).",
+     "id": "mde5"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist ein Nachteil der Längsschnittstudie?",
+     "o": [
+      "Teilnehmende springen über die Jahre ab (Drop-out) und sie ist teuer",
+      "Sie zeigt keine Entwicklung",
+      "Alter und Generation werden vermischt",
+      "Man braucht keine Stichprobe"
+     ],
+     "a": 0,
+     "e": "Der Kohorteneffekt ist dagegen ein typisches Problem der Querschnittstudie.",
+     "id": "mde6"
+    },
+    {
+     "t": "sort",
+     "q": "Welche Methode der Datenerhebung ist gemeint?",
+     "cats": [
+      "Fragebogen",
+      "Beobachtung",
+      "Test",
+      "psychophysiologische Messung"
+     ],
+     "items": [
+      [
+       "NEO-PI-R zur Persönlichkeit",
+       0
+      ],
+      [
+       "Zählen aggressiver Handlungen auf dem Schulhof nach Kategorienplan",
+       1
+      ],
+      [
+       "Intelligenztest mit Normwerten",
+       2
+      ],
+      [
+       "Cortisol im Speichel",
+       3
+      ],
+      [
+       "Hautleitfähigkeit bei Angst",
+       3
+      ],
+      [
+       "Fremde Situation: Verhalten des Kindes wird codiert",
+       1
+      ]
+     ],
+     "e": "",
+     "id": "mde7"
+    },
+    {
+     "t": "mc",
+     "q": "Warum gelten projektive Tests (z. B. Rorschach, TAT) als problematisch?",
+     "o": [
+      "Ihre Auswertung ist wenig objektiv und reliabel",
+      "Sie messen nur die Intelligenz",
+      "Sie sind zu kurz",
+      "Sie dürfen nicht im Labor stattfinden"
+     ],
+     "a": 0,
+     "e": "Man deutet Antworten auf mehrdeutiges Material – verschiedene Auswertende kommen leicht zu verschiedenen Ergebnissen.",
+     "id": "mde8"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist eine repräsentative Stichprobe?",
+     "o": [
+      "Eine Stichprobe, die der Grundgesamtheit in wichtigen Merkmalen entspricht",
+      "Eine besonders große Stichprobe",
+      "Nur Studierende",
+      "Nur Freiwillige"
+     ],
+     "a": 0,
+     "e": "Viele Studien nutzen „WEIRD“-Stichproben (westlich, gebildet, industrialisiert, reich, demokratisch) – das begrenzt die Verallgemeinerbarkeit.",
+     "id": "mde9"
+    },
+    {
+     "t": "tf",
+     "q": "Induktiv bedeutet: von vielen Einzelbeobachtungen auf eine allgemeine Regel schließen.",
+     "a": true,
+     "e": "Deduktiv: Aus einer Theorie wird eine Vorhersage für den Einzelfall abgeleitet und geprüft.",
+     "id": "mde10"
+    }
+   ]
+  },
+  {
+   "id": "m-guete",
+   "title": "Gütekriterien, Statistik & Ethik",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Welche Aussage passt zum Schaubild?",
+     "fig": "guete",
+     "o": [
+      "Ein Test kann reliabel sein, ohne valide zu sein",
+      "Validität ist Voraussetzung für Objektivität",
+      "Ein unreliabler Test kann valide sein",
+      "Alle drei Kriterien sind unabhängig voneinander"
+     ],
+     "a": 0,
+     "e": "Objektivität → Reliabilität → Validität: Jedes ist Voraussetzung für das nächste.",
+     "id": "mgu1"
+    },
+    {
+     "t": "match",
+     "q": "Ordne die Gütekriterien zu.",
+     "pairs": [
+      [
+       "Objektivität",
+       "Ergebnis hängt nicht davon ab, wer testet und auswertet"
+      ],
+      [
+       "Reliabilität",
+       "Messung ist genau und bei Wiederholung stabil"
+      ],
+      [
+       "Validität",
+       "Test misst, was er messen soll"
+      ]
+     ],
+     "e": "",
+     "id": "mgu2"
+    },
+    {
+     "t": "sort",
+     "q": "Interne oder externe Validität?",
+     "cats": [
+      "interne Validität",
+      "externe Validität"
+     ],
+     "items": [
+      [
+       "Nur die UV hat die AV verändert – keine Störvariable.",
+       0
+      ],
+      [
+       "Die Ergebnisse gelten auch außerhalb des Labors.",
+       1
+      ],
+      [
+       "Randomisierung schützt sie.",
+       0
+      ],
+      [
+       "Bei WEIRD-Stichproben fraglich.",
+       1
+      ],
+      [
+       "Ein Laborexperiment hat sie meist hoch.",
+       0
+      ],
+      [
+       "Ein Feldexperiment hat sie meist höher.",
+       1
+      ]
+     ],
+     "e": "",
+     "id": "mgu3"
+    },
+    {
+     "t": "mc",
+     "q": "Ein Persönlichkeitstest ergibt bei derselben Person nach zwei Wochen ganz andere Werte. Was ist verletzt?",
+     "o": [
+      "Reliabilität (Retest-Reliabilität)",
+      "Objektivität",
+      "Validität allein",
+      "Ethik"
+     ],
+     "a": 0,
+     "e": "Die Retest-Reliabilität prüft die Stabilität über die Zeit.",
+     "id": "mgu4"
+    },
+    {
+     "t": "mc",
+     "q": "Was bedeutet „statistisch signifikant“ (p < 0,05)?",
+     "o": [
+      "Das Ergebnis wäre unter der Nullhypothese sehr unwahrscheinlich",
+      "Der Effekt ist groß und wichtig",
+      "Die Hypothese ist bewiesen",
+      "Mindestens 5 % der Versuchspersonen zeigen den Effekt"
+     ],
+     "a": 0,
+     "e": "Signifikanz sagt nichts über die Größe des Effekts. Bei sehr großen Stichproben werden auch winzige Effekte signifikant.",
+     "id": "mgu5"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist der Median?",
+     "o": [
+      "Der Wert in der Mitte, wenn alle Werte der Größe nach geordnet sind",
+      "Der häufigste Wert",
+      "Die Summe geteilt durch die Anzahl",
+      "Der Unterschied zwischen größtem und kleinstem Wert"
+     ],
+     "a": 0,
+     "e": "Der Median ist robust gegen Ausreißer – nützlich bei Schätzungen wie im Ankereffekt-Versuch.",
+     "id": "mgu6"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigt das Schaubild?",
+     "fig": "replik",
+     "o": [
+      "Viele bekannte Befunde ließen sich bei Wiederholung nicht bestätigen",
+      "Fast alle Studien sind gefälscht",
+      "Replikationen sind unnötig",
+      "Originalstudien sind immer richtig"
+     ],
+     "a": 0,
+     "e": "Replikationskrise: Antwort der Forschung sind Präregistrierung, größere Stichproben und offene Daten.",
+     "id": "mgu7"
+    },
+    {
+     "t": "order",
+     "q": "Ordne die ethischen Schritte einer Studie mit Täuschung.",
+     "o": [
+      "Prüfung durch eine Ethikkommission",
+      "informierte Einwilligung (soweit möglich)",
+      "Durchführung mit Recht auf Abbruch",
+      "Aufklärung über die Täuschung (Debriefing)",
+      "Daten anonymisiert auswerten"
+     ],
+     "e": "",
+     "id": "mgu8"
+    },
+    {
+     "t": "sort",
+     "q": "Ethisch vertretbar oder nicht (nach heutigen Standards)?",
+     "cats": [
+      "vertretbar",
+      "nicht vertretbar"
+     ],
+     "items": [
+      [
+       "Freiwillige Teilnahme mit Abbruchrecht",
+       0
+      ],
+      [
+       "Little Albert: Angst konditionieren und nicht löschen",
+       1
+      ],
+      [
+       "Kurzfristige Täuschung mit Aufklärung danach",
+       0
+      ],
+      [
+       "Milgram: Druck, weiterzumachen („Sie haben keine Wahl“)",
+       1
+      ],
+      [
+       "Anonymisierte Daten",
+       0
+      ],
+      [
+       "Kinder ohne Einwilligung der Eltern testen",
+       1
+      ]
+     ],
+     "e": "Heutige Leitlinien (z. B. Deutsche Gesellschaft für Psychologie) fordern Schutz, Freiwilligkeit, Einwilligung, Vertraulichkeit und Aufklärung.",
+     "id": "mgu9"
+    },
+    {
+     "t": "tf",
+     "q": "Eine Ethikkommission kann Studien mit Täuschung erlauben, wenn sie notwendig, harmlos und mit Aufklärung verbunden sind.",
+     "a": true,
+     "e": "",
+     "id": "mgu10"
+    }
+   ]
+  }
+ ]
+}

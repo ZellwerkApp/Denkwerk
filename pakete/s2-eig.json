@@ -1,0 +1,303 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "s2-eig",
+ "title": "S2.3 Eigenschaftstheorien",
+ "bereich": "S2 Entwicklung & Persönlichkeit",
+ "niveau": "grundlegend",
+ "default": false,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "t-grund",
+   "title": "Eigenschaften, Eysenck & Big Five",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was ist eine Eigenschaft (Trait)?",
+     "o": [
+      "Eine relativ stabile Disposition, sich in vielen Situationen ähnlich zu verhalten",
+      "Ein kurzfristiger Gefühlszustand",
+      "Eine Fähigkeit, die man trainiert",
+      "Eine Rolle in einer Gruppe"
+     ],
+     "a": 0,
+     "e": "Gegenstück: State (Zustand), z. B. „gerade ängstlich“ vs. „ängstlich als Eigenschaft“.",
+     "id": "tgr1"
+    },
+    {
+     "t": "mc",
+     "q": "Welche statistische Methode nutzten Eysenck und die Big-Five-Forschung?",
+     "o": [
+      "Faktorenanalyse: Viele Merkmale werden auf wenige Grunddimensionen verdichtet",
+      "Experiment mit Kontrollgruppe",
+      "Fallstudie",
+      "Beobachtung im Feld"
+     ],
+     "a": 0,
+     "e": "Ausgangspunkt der Big Five: die lexikalische Hypothese – wichtige Eigenschaften sind in der Sprache als Wörter enthalten.",
+     "id": "tgr2"
+    },
+    {
+     "t": "label",
+     "q": "Beschrifte die vier Temperamente im Modell von Eysenck.",
+     "fig": "eysenck",
+     "pins": [
+      "mel",
+      "chol",
+      "sang",
+      "phleg"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "tgr3"
+    },
+    {
+     "t": "match",
+     "q": "Ordne Eysencks Dimensionen zu.",
+     "pairs": [
+      [
+       "Extraversion",
+       "gesellig, aktiv vs. zurückhaltend"
+      ],
+      [
+       "Neurotizismus",
+       "emotional labil vs. stabil"
+      ],
+      [
+       "Psychotizismus",
+       "kühl, rücksichtslos, impulsiv (später ergänzt)"
+      ]
+     ],
+     "e": "",
+     "id": "tgr4"
+    },
+    {
+     "t": "mc",
+     "q": "Wie erklärt Eysenck Extraversion biologisch?",
+     "o": [
+      "Introvertierte haben ein höheres Grundaktivierungsniveau und suchen daher weniger Reize",
+      "Extravertierte haben mehr Neuronen",
+      "Durch Erziehung allein",
+      "Durch die Ernährung"
+     ],
+     "a": 0,
+     "e": "Extravertierte suchen Stimulation, um ein angenehmes Aktivierungsniveau zu erreichen.",
+     "id": "tgr5"
+    },
+    {
+     "t": "label",
+     "q": "Beschrifte die Big Five.",
+     "fig": "bigfive",
+     "pins": [
+      "o",
+      "c",
+      "e",
+      "a",
+      "n"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "tgr6"
+    },
+    {
+     "t": "sort",
+     "q": "Welcher Big-Five-Faktor wird beschrieben?",
+     "cats": [
+      "Offenheit",
+      "Gewissenhaftigkeit",
+      "Extraversion",
+      "Verträglichkeit",
+      "Neurotizismus"
+     ],
+     "items": [
+      [
+       "plant sorgfältig, ist zuverlässig",
+       1
+      ],
+      [
+       "liebt neue Ideen und Kunst",
+       0
+      ],
+      [
+       "ist gern unter Menschen",
+       2
+      ],
+      [
+       "ist hilfsbereit und vertrauensvoll",
+       3
+      ],
+      [
+       "macht sich oft Sorgen",
+       4
+      ],
+      [
+       "ist diszipliniert und ordentlich",
+       1
+      ],
+      [
+       "grübelt viel, ist leicht gestresst",
+       4
+      ]
+     ],
+     "e": "",
+     "id": "tgr7"
+    },
+    {
+     "t": "mc",
+     "q": "Welcher Big-Five-Faktor sagt Schul- und Berufserfolg am besten vorher?",
+     "o": [
+      "Gewissenhaftigkeit",
+      "Extraversion",
+      "Neurotizismus",
+      "Offenheit"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "tgr8"
+    },
+    {
+     "t": "mc",
+     "q": "Welcher Fragebogen misst die Big Five?",
+     "o": [
+      "NEO-PI-R",
+      "MMPI",
+      "TAT",
+      "Rorschach-Test"
+     ],
+     "a": 0,
+     "e": "MMPI: klinischer Persönlichkeitstest; TAT und Rorschach: projektive Verfahren; EPQ: Eysencks Fragebogen.",
+     "id": "tgr9"
+    },
+    {
+     "t": "sim",
+     "q": "Mache den Big-Five-Kurztest und lies die Methodenkritik.",
+     "sim": "bigfive",
+     "goal": {
+      "done": true
+     },
+     "init": {},
+     "e": "Zwei Aussagen pro Faktor sind kaum reliabel – deshalb sind wissenschaftliche Tests viel länger und normiert.",
+     "id": "tgr10"
+    }
+   ]
+  },
+  {
+   "id": "t-anlage",
+   "title": "Erblichkeit und Stabilität",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Wie groß ist der genetische Anteil an Big-Five-Unterschieden typischerweise?",
+     "fig": "erblich",
+     "o": [
+      "ca. 40–50 %",
+      "ca. 5 %",
+      "100 %",
+      "0 %"
+     ],
+     "a": 0,
+     "e": "Erstaunlich: Die geteilte Familienumwelt erklärt wenig; wichtiger ist die nicht geteilte Umwelt (eigene Freunde, Erlebnisse).",
+     "id": "tan1"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist die Logik von Zwillingsstudien?",
+     "o": [
+      "Sind eineiige Zwillinge sich ähnlicher als zweieiige, spricht das für einen genetischen Einfluss",
+      "Zwillinge sind immer gleich",
+      "Zwillinge haben keine gemeinsame Umwelt",
+      "Man vergleicht Zwillinge mit Einzelkindern"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "tan2"
+    },
+    {
+     "t": "tf",
+     "q": "Eine Erblichkeit von 50 % bedeutet, dass die Persönlichkeit eines Menschen zur Hälfte von den Genen stammt.",
+     "a": false,
+     "e": "Erblichkeit beschreibt Unterschiede in einer Gruppe – nicht Anteile bei einer einzelnen Person.",
+     "id": "tan3"
+    },
+    {
+     "t": "mc",
+     "q": "Wie verändern sich die Big Five typischerweise im Erwachsenenalter?",
+     "o": [
+      "Verträglichkeit und Gewissenhaftigkeit steigen eher, Neurotizismus sinkt eher (Reifungsprinzip)",
+      "Sie bleiben ab Geburt völlig gleich",
+      "Alle Werte sinken",
+      "Sie verändern sich zufällig"
+     ],
+     "a": 0,
+     "e": "Die Rangfolge zwischen Menschen bleibt relativ stabil, die Mittelwerte verändern sich.",
+     "id": "tan4"
+    },
+    {
+     "t": "sort",
+     "q": "Welche Umwelteinflüsse zählen zur geteilten bzw. nicht geteilten Umwelt?",
+     "cats": [
+      "geteilte Umwelt",
+      "nicht geteilte Umwelt"
+     ],
+     "items": [
+      [
+       "gleiche Eltern, gleiches Haus",
+       0
+      ],
+      [
+       "eigener Freundeskreis",
+       1
+      ],
+      [
+       "sozialer Status der Familie",
+       0
+      ],
+      [
+       "unterschiedliche Lehrkräfte",
+       1
+      ],
+      [
+       "Unfall oder Krankheit nur eines Geschwisters",
+       1
+      ]
+     ],
+     "e": "",
+     "id": "tan5"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigte die Minnesota-Studie an getrennt aufgewachsenen eineiigen Zwillingen?",
+     "o": [
+      "Sie ähnelten sich in der Persönlichkeit etwa so stark wie gemeinsam aufgewachsene",
+      "Sie waren sich nicht ähnlich",
+      "Nur ihr Aussehen war ähnlich",
+      "Getrennte Zwillinge waren sich ähnlicher als zweieiige Zwillinge, aber nicht wegen der Gene"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "tan6"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist die Person-Situation-Debatte (Mischel, 1968)?",
+     "o": [
+      "Die Frage, ob Verhalten stärker von Eigenschaften oder von der Situation bestimmt wird",
+      "Ein Streit über Freud",
+      "Die Frage, ob Gene oder Umwelt wichtiger sind",
+      "Eine Debatte über Bindung"
+     ],
+     "a": 0,
+     "e": "Heute: Interaktionismus – Eigenschaften zeigen sich vor allem in passenden Situationen.",
+     "id": "tan7"
+    }
+   ]
+  }
+ ]
+}

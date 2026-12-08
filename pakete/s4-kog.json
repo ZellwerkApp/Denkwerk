@@ -1,0 +1,291 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "s4-kog",
+ "title": "S4.1 Soziale Kognition",
+ "bereich": "S4 Sozialpsychologie",
+ "niveau": "grundlegend",
+ "default": false,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "k-auto",
+   "title": "Automatische und kontrollierte Prozesse, Schemata",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "label",
+     "q": "Beschrifte die beiden Verarbeitungsarten.",
+     "fig": "dual",
+     "pins": [
+      "auto",
+      "kontr"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "kau1"
+    },
+    {
+     "t": "sort",
+     "q": "Automatisch oder kontrolliert?",
+     "cats": [
+      "automatisch",
+      "kontrolliert"
+     ],
+     "items": [
+      [
+       "ein Wort lesen, ohne es zu wollen",
+       0
+      ],
+      [
+       "eine schwere Matheaufgabe lösen",
+       1
+      ],
+      [
+       "ein Gesicht als wütend erkennen",
+       0
+      ],
+      [
+       "bewusst ein Vorurteil korrigieren",
+       1
+      ],
+      [
+       "Autofahren als geübte Fahrerin",
+       0
+      ],
+      [
+       "eine Fremdsprache als Anfänger sprechen",
+       1
+      ]
+     ],
+     "e": "",
+     "id": "kau2"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigt der Stroop-Effekt?",
+     "o": [
+      "Lesen läuft automatisch ab und stört das Benennen der Schriftfarbe",
+      "Farben werden schneller gelesen als Wörter",
+      "Wir können Lesen willentlich abschalten",
+      "Inkongruente Wörter werden schneller benannt"
+     ],
+     "a": 0,
+     "e": "Selbst ausprobieren: im Labor „Stroop-Test“.",
+     "id": "kau3"
+    },
+    {
+     "t": "sim",
+     "q": "Mache den Stroop-Test im Selbstversuch.",
+     "sim": "stroop",
+     "goal": {
+      "done": true
+     },
+     "init": {},
+     "e": "Der Stroop-Effekt (inkongruent langsamer) zeigt automatische Verarbeitung.",
+     "id": "kau4"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist ein Schema?",
+     "o": [
+      "Eine im Gedächtnis organisierte Wissensstruktur über Personen, Situationen oder Objekte",
+      "Ein Bild im Kopf",
+      "Eine Krankheit",
+      "Eine Regel der Logik"
+     ],
+     "a": 0,
+     "e": "Schemata lenken Aufmerksamkeit und Erinnerung und füllen Lücken (z. B. Restaurant-Skript).",
+     "id": "kau5"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist ein Skript?",
+     "o": [
+      "Ein Schema über den typischen Ablauf von Ereignissen",
+      "Ein Theaterstück",
+      "Eine Liste von Eigenschaften einer Person",
+      "Ein Fragebogen"
+     ],
+     "a": 0,
+     "e": "„Restaurantbesuch“: Platz nehmen, bestellen, essen, bezahlen.",
+     "id": "kau6"
+    },
+    {
+     "t": "mc",
+     "q": "Was bedeutet Kategorisierung in der sozialen Kognition?",
+     "o": [
+      "Personen werden aufgrund gemeinsamer Merkmale Gruppen zugeordnet",
+      "Das Sortieren von Akten",
+      "Das Bilden von Hypothesen",
+      "Das Messen von Variablen"
+     ],
+     "a": 0,
+     "e": "Spart kognitive Ressourcen – ist aber Grundlage von Stereotypen.",
+     "id": "kau7"
+    },
+    {
+     "t": "tf",
+     "q": "Schemata können dazu führen, dass wir Dinge „erinnern“, die gar nicht passiert sind.",
+     "a": true,
+     "e": "Schemakonsistente Lücken werden beim Abruf ergänzt (rekonstruktives Gedächtnis).",
+     "id": "kau8"
+    }
+   ]
+  },
+  {
+   "id": "k-heur",
+   "title": "Heuristiken und Priming",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "match",
+     "q": "Ordne die Heuristiken zu.",
+     "pairs": [
+      [
+       "Repräsentativitätsheuristik",
+       "Urteil nach Ähnlichkeit mit einem Prototyp"
+      ],
+      [
+       "Verfügbarkeitsheuristik",
+       "Urteil danach, wie leicht Beispiele einfallen"
+      ],
+      [
+       "Anker- und Anpassungsheuristik",
+       "Schätzung orientiert sich an einem Ausgangswert"
+      ]
+     ],
+     "e": "",
+     "id": "khe1"
+    },
+    {
+     "t": "sort",
+     "q": "Welche Heuristik wirkt?",
+     "cats": [
+      "Repräsentativität",
+      "Verfügbarkeit",
+      "Anker"
+     ],
+     "items": [
+      [
+       "Nach Berichten über Flugzeugabstürze hält man Fliegen für gefährlicher als Autofahren.",
+       1
+      ],
+      [
+       "„Linda ist Bankangestellte und Feministin“ wirkt wahrscheinlicher als „Linda ist Bankangestellte“.",
+       0
+      ],
+      [
+       "Der zuerst genannte Preis beeinflusst die Verhandlung.",
+       2
+      ],
+      [
+       "Man hält „Kopf-Kopf-Kopf-Zahl-Kopf“ für weniger zufällig als „Kopf-Zahl-Zahl-Kopf-Zahl“.",
+       0
+      ],
+      [
+       "Haie wirken gefährlicher als Kühe, weil Haiangriffe in den Medien sind.",
+       1
+      ],
+      [
+       "Erst nach dem Preis von 900 € wirkt die Jacke für 300 € günstig.",
+       2
+      ]
+     ],
+     "e": "",
+     "id": "khe2"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigt das Glücksrad-Experiment?",
+     "fig": "anker",
+     "o": [
+      "Auch eine zufällige Zahl beeinflusst Schätzungen (Ankereffekt)",
+      "Glücksräder sind manipuliert",
+      "Afrikanische Staaten wurden überschätzt, weil die Zahl 65 richtig war",
+      "Schätzungen sind unabhängig vom Kontext"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "khe3"
+    },
+    {
+     "t": "sim",
+     "q": "Mache den Schätz-Selbstversuch. Du wirst zufällig einer Gruppe zugeteilt.",
+     "sim": "anchor",
+     "goal": {
+      "done": true
+     },
+     "init": {},
+     "e": "Der Anker wirkt auch dann, wenn er offensichtlich zufällig ist.",
+     "id": "khe4"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigt das Framing-Experiment?",
+     "fig": "framing",
+     "o": [
+      "Gleiche Inhalte führen je nach Formulierung (Gewinn/Verlust) zu anderen Entscheidungen",
+      "Menschen entscheiden immer rational",
+      "Verluste sind weniger wichtig als Gewinne",
+      "Risiko wird immer gemieden"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "khe5"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist der Konjunktionsfehler?",
+     "o": [
+      "Die Kombination zweier Ereignisse wird für wahrscheinlicher gehalten als ein einzelnes",
+      "Die Unterschätzung von Risiken",
+      "Das Vergessen von Zahlen",
+      "Die Überschätzung des eigenen Wissens"
+     ],
+     "a": 0,
+     "e": "Logisch kann „A und B“ nie wahrscheinlicher sein als „A“ allein – Linda-Problem (Tversky & Kahneman, 1983).",
+     "id": "khe6"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist Priming in der sozialen Kognition?",
+     "o": [
+      "Die Aktivierung von Gedächtnisinhalten durch einen vorangegangenen Reiz, die spätere Urteile beeinflusst",
+      "Das erste Urteil über eine Person",
+      "Eine Form der Konditionierung",
+      "Eine Erziehungsmethode"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "khe7"
+    },
+    {
+     "t": "mc",
+     "q": "Was lernen wir aus der „Senioren-Studie“?",
+     "fig": "priming",
+     "o": [
+      "Spektakuläre Priming-Effekte auf Verhalten müssen repliziert werden, bevor man ihnen traut",
+      "Menschen gehen nach Wortpuzzles immer langsamer",
+      "Priming gibt es nicht",
+      "Doyen u. a. haben gefälscht"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "khe8"
+    },
+    {
+     "t": "tf",
+     "q": "Heuristiken sind immer schlecht und führen zu falschen Urteilen.",
+     "a": false,
+     "e": "Sie sind schnelle Faustregeln, die oft gut funktionieren – aber systematische Fehler (Biases) erzeugen können.",
+     "id": "khe9"
+    }
+   ]
+  }
+ ]
+}

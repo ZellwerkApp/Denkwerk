@@ -1,0 +1,301 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "s4-einfl",
+ "title": "Sozialer Einfluss: Konformität, Gehorsam, Hilfe",
+ "bereich": "S4 Sozialpsychologie",
+ "niveau": "Zusatz",
+ "default": false,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "so-konf",
+   "title": "Konformität (Asch, Sherif)",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was passiert bei Sherifs autokinetischem Effekt?",
+     "fig": "sherif",
+     "o": [
+      "Die Urteile der Gruppenmitglieder nähern sich einer gemeinsamen Norm an",
+      "Die Lichtpunkt-Bewegung ist echt",
+      "Jeder bleibt bei seiner Schätzung",
+      "Die Gruppe streitet sich"
+     ],
+     "a": 0,
+     "e": "Informativer Einfluss: In unklaren Situationen orientiert man sich an anderen.",
+     "id": "sok1"
+    },
+    {
+     "t": "sim",
+     "q": "Stelle in Aschs Versuch eine Bedingung ein, bei der die Konformität über 30 % liegt.",
+     "sim": "asch",
+     "goal": {
+      "nMin": 3
+     },
+     "init": {},
+     "e": "Ab etwa drei einstimmigen Komplizen erreicht die Konformität ihr Maximum.",
+     "id": "sok2"
+    },
+    {
+     "t": "sim",
+     "q": "Welche Veränderung senkt die Konformität am stärksten? Stelle sie ein.",
+     "sim": "asch",
+     "goal": {
+      "ally": true
+     },
+     "init": {},
+     "e": "Ein einziger Verbündeter bricht die Einstimmigkeit.",
+     "id": "sok3"
+    },
+    {
+     "t": "match",
+     "q": "Informativer oder normativer Einfluss?",
+     "pairs": [
+      [
+       "informativer Einfluss",
+       "Man übernimmt die Meinung, weil man glaubt, die anderen wissen es besser."
+      ],
+      [
+       "normativer Einfluss",
+       "Man passt sich an, um dazuzugehören und nicht abgelehnt zu werden."
+      ]
+     ],
+     "e": "",
+     "id": "sok4"
+    },
+    {
+     "t": "sort",
+     "q": "Welche Art des sozialen Einflusses?",
+     "cats": [
+      "informativ",
+      "normativ"
+     ],
+     "items": [
+      [
+       "Sherifs Lichtpunkt (unklare Situation)",
+       0
+      ],
+      [
+       "Aschs Linien (eindeutige Aufgabe)",
+       1
+      ],
+      [
+       "Im neuen Land isst man, was die anderen essen.",
+       0
+      ],
+      [
+       "Man lacht über einen Witz, den man nicht lustig findet.",
+       1
+      ]
+     ],
+     "e": "",
+     "id": "sok5"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigt sich, wenn die Versuchsperson bei Asch schriftlich antworten durfte?",
+     "o": [
+      "Die Konformität sank deutlich",
+      "Sie stieg",
+      "Sie blieb gleich",
+      "Alle antworteten falsch"
+     ],
+     "a": 0,
+     "e": "Schriftlich fällt der normative Druck weg – ein Beleg für normativen Einfluss.",
+     "id": "sok6"
+    }
+   ]
+  },
+  {
+   "id": "so-geh",
+   "title": "Gehorsam (Milgram) und Rollen (Zimbardo)",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Welche Variante senkte den Gehorsam am stärksten?",
+     "fig": "milgram",
+     "o": [
+      "zwei Mit-Lehrer verweigern",
+      "Schüler im selben Raum",
+      "Bürogebäude statt Yale",
+      "Frauen als Lehrer"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "sog1"
+    },
+    {
+     "t": "sim",
+     "q": "Wähle in Milgrams Varianten die Bedingung mit dem geringsten Gehorsam.",
+     "sim": "milgram",
+     "goal": {
+      "min": true
+     },
+     "init": {},
+     "e": "Ungehorsame Vorbilder befreien von sozialem Druck – stärker als jede andere Variante.",
+     "id": "sog2"
+    },
+    {
+     "t": "mc",
+     "q": "Welche Erklärung gab Milgram für den Gehorsam?",
+     "o": [
+      "Agentischer Zustand: Man sieht sich als ausführendes Werkzeug einer Autorität",
+      "Die Versuchspersonen waren sadistisch",
+      "Es gab hohe Geldprämien",
+      "Die Stromstöße waren echt"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "sog3"
+    },
+    {
+     "t": "order",
+     "q": "Ordne den Ablauf des Milgram-Experiments.",
+     "o": [
+      "Auslosung (manipuliert): Versuchsperson wird „Lehrer“",
+      "„Schüler“ wird festgeschnallt",
+      "Lehrer stellt Wortpaar-Fragen",
+      "bei Fehlern: Stromstoß, jedes Mal 15 Volt stärker",
+      "Versuchsleiter drängt mit standardisierten Sätzen zum Weitermachen"
+     ],
+     "e": "",
+     "id": "sog4"
+    },
+    {
+     "t": "mc",
+     "q": "Was war ethisch an Milgrams Studie problematisch?",
+     "o": [
+      "starker Stress und Druck zum Weitermachen; Täuschung",
+      "Es wurde Geld gezahlt",
+      "Die Teilnehmenden waren Studierende",
+      "Sie dauerte zu lange"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "sog5"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigte die BBC-Gefängnisstudie (Reicher & Haslam, 2002) im Vergleich zu Zimbardo?",
+     "o": [
+      "Rollen allein machen nicht grausam – Gruppenidentität und Führung sind entscheidend",
+      "genau dieselben Ergebnisse",
+      "dass Gefangene immer rebellieren",
+      "dass Wärter immer grausam werden"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "sog6"
+    },
+    {
+     "t": "tf",
+     "q": "Im Stanford-Prison-Experiment wurden die Rollen zufällig zugeteilt.",
+     "a": true,
+     "e": "Trotzdem ist die Studie stark kritisiert: Einflussnahme der Leitung, keine Kontrollgruppe, Teilnehmende spielten teils Erwartungen nach.",
+     "id": "sog7"
+    }
+   ]
+  },
+  {
+   "id": "so-hilfe",
+   "title": "Hilfeverhalten (Darley & Latané)",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was zeigt der Zuschauereffekt?",
+     "fig": "bystander",
+     "o": [
+      "Je mehr potenzielle Helfer, desto seltener und später hilft der Einzelne",
+      "Menschen helfen in Gruppen häufiger",
+      "Nur Fremde helfen",
+      "Gruppen reagieren schneller"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "soh1"
+    },
+    {
+     "t": "sim",
+     "q": "Stelle die Bedingung ein, in der am wenigsten geholfen wurde.",
+     "sim": "bystander",
+     "goal": {
+      "n": 5
+     },
+     "init": {},
+     "e": "Verantwortungsdiffusion: Bei vier weiteren Zuhörenden half nur ein Drittel, bevor der Anfall vorbei war.",
+     "id": "soh2"
+    },
+    {
+     "t": "order",
+     "q": "Ordne Latané & Darleys Entscheidungsmodell des Helfens.",
+     "o": [
+      "Notfall bemerken",
+      "als Notfall deuten",
+      "Verantwortung übernehmen",
+      "wissen, wie man hilft",
+      "Hilfe leisten"
+     ],
+     "e": "",
+     "id": "soh3"
+    },
+    {
+     "t": "match",
+     "q": "Ordne die Prozesse zu.",
+     "pairs": [
+      [
+       "Verantwortungsdiffusion",
+       "„Es wird schon jemand anderes helfen.“"
+      ],
+      [
+       "pluralistische Ignoranz",
+       "„Die anderen bleiben ruhig – also ist es wohl kein Notfall.“"
+      ],
+      [
+       "Bewertungsangst",
+       "„Wenn ich falsch helfe, blamiere ich mich.“"
+      ]
+     ],
+     "e": "",
+     "id": "soh4"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigt die Samariter-Studie?",
+     "fig": "samaritan",
+     "o": [
+      "Zeitdruck verringert Hilfe stärker als die Persönlichkeit",
+      "Theologen helfen immer",
+      "Wer über Hilfe predigt, hilft mehr",
+      "Eile hat keinen Einfluss"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "soh5"
+    },
+    {
+     "t": "mc",
+     "q": "Was hilft gegen den Zuschauereffekt?",
+     "o": [
+      "eine Person direkt ansprechen: „Sie in der blauen Jacke, rufen Sie den Notruf!“",
+      "laut um Hilfe für alle rufen",
+      "abwarten",
+      "weggehen"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "soh6"
+    }
+   ]
+  }
+ ]
+}

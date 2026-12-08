@@ -1,0 +1,457 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "s1-wahr",
+ "title": "S1.2 Wahrnehmung",
+ "bereich": "S1 Allgemeine Psychologie",
+ "niveau": "grundlegend",
+ "default": false,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "w-grund",
+   "title": "Grundlagen der Wahrnehmung",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Wahrnehmung ist …",
+     "o": [
+      "ein aktiver Prozess, bei dem Sinnesreize ausgewählt, organisiert und gedeutet werden",
+      "ein exaktes Abbild der Wirklichkeit",
+      "dasselbe wie Empfindung",
+      "nur das Sehen"
+     ],
+     "a": 0,
+     "e": "Empfindung = Reizaufnahme durch Sinnesorgane; Wahrnehmung = Verarbeitung und Interpretation.",
+     "id": "wgr1"
+    },
+    {
+     "t": "match",
+     "q": "Ordne Sinnessysteme zu.",
+     "pairs": [
+      [
+       "visuell",
+       "Sehen"
+      ],
+      [
+       "auditiv",
+       "Hören"
+      ],
+      [
+       "olfaktorisch",
+       "Riechen"
+      ],
+      [
+       "gustatorisch",
+       "Schmecken"
+      ],
+      [
+       "haptisch/taktil",
+       "Tasten"
+      ],
+      [
+       "vestibulär",
+       "Gleichgewicht"
+      ]
+     ],
+     "e": "",
+     "id": "wgr2"
+    },
+    {
+     "t": "sort",
+     "q": "Bottom-up oder top-down?",
+     "cats": [
+      "bottom-up",
+      "top-down"
+     ],
+     "items": [
+      [
+       "Merkmale eines Reizes (Linien, Farben) werden zusammengesetzt.",
+       0
+      ],
+      [
+       "Erwartungen bestimmen, was wir sehen.",
+       1
+      ],
+      [
+       "„12 – 13 – 14“ lässt dich das Zeichen als 13 lesen.",
+       1
+      ],
+      [
+       "Ein unbekanntes Muster wird Stück für Stück analysiert.",
+       0
+      ],
+      [
+       "Man liest Tippfehler einfach über.",
+       1
+      ]
+     ],
+     "e": "Wahrnehmung ist immer beides: datengesteuert (bottom-up) und konzeptgesteuert (top-down).",
+     "id": "wgr3"
+    },
+    {
+     "t": "mc",
+     "q": "Welcher Prozess wird gezeigt?",
+     "fig": "topdown",
+     "o": [
+      "Top-down-Verarbeitung: Der Kontext bestimmt die Deutung",
+      "Bottom-up-Verarbeitung",
+      "Größenkonstanz",
+      "Geschlossenheit"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "wgr4"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist selektive Aufmerksamkeit?",
+     "o": [
+      "Die Auswahl weniger Reize aus der Fülle der Informationen",
+      "Die Fähigkeit, alles gleichzeitig wahrzunehmen",
+      "Eine Wahrnehmungstäuschung",
+      "Die Unfähigkeit, sich zu konzentrieren"
+     ],
+     "a": 0,
+     "e": "Beispiel: Cocktailparty-Effekt – im Lärm hört man trotzdem den eigenen Namen.",
+     "id": "wgr5"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigt die Gorilla-Studie von Simons & Chabris?",
+     "fig": "gorilla",
+     "o": [
+      "Unerwartetes wird übersehen, wenn die Aufmerksamkeit gebunden ist",
+      "Menschen sehen nur Bewegungen",
+      "Gorillas sind schwer zu erkennen",
+      "Zählen verbessert die Wahrnehmung"
+     ],
+     "a": 0,
+     "e": "Unaufmerksamkeitsblindheit (inattentional blindness).",
+     "id": "wgr6"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist Größenkonstanz?",
+     "o": [
+      "Ein Objekt wird trotz kleinerem Netzhautbild als gleich groß wahrgenommen, wenn es weiter weg ist",
+      "Alle Objekte erscheinen gleich groß",
+      "Große Objekte wirken näher",
+      "Die Größe ändert sich mit der Farbe"
+     ],
+     "a": 0,
+     "e": "Das Gehirn verrechnet Netzhautgröße und Entfernung. Wird die Entfernung falsch eingeschätzt, entstehen Täuschungen (z. B. Mondtäuschung).",
+     "id": "wgr7"
+    },
+    {
+     "t": "mc",
+     "q": "Welche Täuschung zeigt das Bild?",
+     "fig": "muellerlyer",
+     "o": [
+      "Müller-Lyer-Täuschung",
+      "Ponzo-Täuschung",
+      "Rubins Vase",
+      "Ames-Raum"
+     ],
+     "a": 0,
+     "e": "Eine Erklärung: Die Pfeilenden werden als Tiefenhinweise (Raumecken) gedeutet – Größenkonstanz wird fehlerhaft angewendet.",
+     "id": "wgr8"
+    },
+    {
+     "t": "tf",
+     "q": "Wahrnehmungstäuschungen verschwinden, sobald man weiß, dass es eine Täuschung ist.",
+     "a": false,
+     "e": "Sie bleiben bestehen – ein Hinweis auf automatische, nicht willentlich steuerbare Prozesse.",
+     "id": "wgr9"
+    }
+   ]
+  },
+  {
+   "id": "w-gestalt",
+   "title": "Gestaltgesetze",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Welches Gestaltgesetz lässt die Punkte links als zwei Spalten-Paare erscheinen?",
+     "fig": "gestalt",
+     "o": [
+      "Gesetz der Nähe",
+      "Gesetz der Ähnlichkeit",
+      "Gesetz der Geschlossenheit",
+      "Gesetz der guten Fortsetzung"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "wge1"
+    },
+    {
+     "t": "match",
+     "q": "Ordne die Gestaltgesetze zu.",
+     "pairs": [
+      [
+       "Nähe",
+       "Nahe beieinanderliegende Elemente gehören zusammen."
+      ],
+      [
+       "Ähnlichkeit",
+       "Gleich aussehende Elemente bilden eine Gruppe."
+      ],
+      [
+       "Geschlossenheit",
+       "Lücken in einer Figur werden ergänzt."
+      ],
+      [
+       "gute Fortsetzung",
+       "Linien werden als durchgehend gesehen."
+      ],
+      [
+       "Prägnanz",
+       "Wir sehen die einfachste, klarste Form."
+      ],
+      [
+       "Figur-Grund",
+       "Eine Form hebt sich vom Hintergrund ab."
+      ]
+     ],
+     "e": "",
+     "id": "wge2"
+    },
+    {
+     "t": "mc",
+     "q": "Was besagt der Grundsatz der Gestaltpsychologie?",
+     "o": [
+      "Das Ganze ist mehr (bzw. anders) als die Summe seiner Teile",
+      "Wahrnehmung setzt sich aus einzelnen Empfindungen zusammen",
+      "Nur Bewegtes wird wahrgenommen",
+      "Wahrnehmung ist gelernt"
+     ],
+     "a": 0,
+     "e": "Vertreter: Wertheimer, Köhler, Koffka (Anfang 20. Jh.).",
+     "id": "wge3"
+    },
+    {
+     "t": "sort",
+     "q": "Welches Gestaltgesetz nutzt das Design?",
+     "cats": [
+      "Nähe",
+      "Ähnlichkeit",
+      "Geschlossenheit"
+     ],
+     "items": [
+      [
+       "Logo aus unterbrochenen Linien, das trotzdem als Kreis erscheint",
+       2
+      ],
+      [
+       "Gleichfarbige Buttons für zusammengehörige Funktionen",
+       1
+      ],
+      [
+       "Bildunterschrift direkt unter dem Foto",
+       0
+      ],
+      [
+       "Gleiche Trikotfarbe einer Mannschaft",
+       1
+      ],
+      [
+       "Panda-Logo des WWF mit fehlenden Umrissen",
+       2
+      ]
+     ],
+     "e": "",
+     "id": "wge4"
+    }
+   ]
+  },
+  {
+   "id": "w-sozial",
+   "title": "Soziale Wahrnehmung: Bruner & Postman",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was besagt die Hypothesentheorie der Wahrnehmung (Bruner & Postman)?",
+     "o": [
+      "Wir nehmen mit Erwartungen (Hypothesen) wahr, die durch Reize bestätigt oder widerlegt werden",
+      "Wahrnehmung ist völlig objektiv",
+      "Nur Gene bestimmen die Wahrnehmung",
+      "Erwartungen spielen keine Rolle"
+     ],
+     "a": 0,
+     "e": "Starke Hypothesen brauchen wenig Bestätigung – und setzen sich auch gegen widersprechende Reize durch.",
+     "id": "wso1"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigt der Kartenversuch?",
+     "fig": "bruner",
+     "o": [
+      "Unerwartete Reize brauchen länger, bis sie erkannt werden",
+      "Rote Karten werden schneller erkannt",
+      "Normale Karten sind schwerer zu erkennen",
+      "Farben spielen keine Rolle"
+     ],
+     "a": 0,
+     "e": "Rote Pik-Karten wurden oft als „Herz“ oder „braun“ gesehen – an die Erwartung angepasst.",
+     "id": "wso2"
+    },
+    {
+     "t": "mc",
+     "q": "Wovon hängt die Stärke einer Hypothese ab (Bruner & Postman)?",
+     "o": [
+      "Von Häufigkeit der Bestätigung, Zahl der Alternativen, sozialer Unterstützung und motivationaler Bedeutung",
+      "Nur von der Helligkeit des Reizes",
+      "Vom Alter",
+      "Von der Uhrzeit"
+     ],
+     "a": 0,
+     "e": "Je stärker die Hypothese, desto weniger passende Reizinformation braucht es zur Bestätigung.",
+     "id": "wso3"
+    },
+    {
+     "t": "mc",
+     "q": "Bruner & Goodman (1947) ließen Kinder die Größe von Münzen schätzen. Was zeigte sich?",
+     "o": [
+      "Ärmere Kinder überschätzten die Größe stärker",
+      "Alle schätzten genau",
+      "Reiche Kinder überschätzten stärker",
+      "Münzen wurden unterschätzt"
+     ],
+     "a": 0,
+     "e": "Bedürfnisse und Werte beeinflussen die Wahrnehmung („New Look“). Die Studie ist methodisch umstritten.",
+     "id": "wso4"
+    },
+    {
+     "t": "sort",
+     "q": "Wahrnehmungsfehler – ordne zu.",
+     "cats": [
+      "Halo-Effekt",
+      "Stereotyp",
+      "selbsterfüllende Prophezeiung"
+     ],
+     "items": [
+      [
+       "Eine attraktive Person wird auch für klug gehalten.",
+       0
+      ],
+      [
+       "„Alle Brillenträger sind Streber.“",
+       1
+      ],
+      [
+       "Die Lehrerin erwartet viel – der Schüler wird tatsächlich besser.",
+       2
+      ],
+      [
+       "Ein Merkmal überstrahlt die Gesamtbeurteilung.",
+       0
+      ],
+      [
+       "vereinfachtes Bild einer ganzen Gruppe",
+       1
+      ],
+      [
+       "Erwartung verändert Verhalten und bestätigt sich dadurch",
+       2
+      ]
+     ],
+     "e": "",
+     "id": "wso5"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigt der Pygmalion-Effekt?",
+     "fig": "rosenthal",
+     "o": [
+      "Erwartungen von Lehrkräften können die Leistung von Schüler·innen beeinflussen",
+      "Intelligenz ist unveränderlich",
+      "Ältere Kinder lernen schneller",
+      "Tests sind unzuverlässig"
+     ],
+     "a": 0,
+     "e": "Selbsterfüllende Prophezeiung im Klassenzimmer. Der Effekt ist kleiner als oft dargestellt.",
+     "id": "wso6"
+    },
+    {
+     "t": "mc",
+     "q": "Asch (1946) beschrieb eine Person mit denselben Eigenschaften, nur einmal mit „warm“, einmal mit „kalt“. Was zeigte sich?",
+     "o": [
+      "Ein zentrales Merkmal veränderte den gesamten Eindruck",
+      "Die Beschreibung wurde gleich beurteilt",
+      "„Kalt“ wirkte sympathischer",
+      "Nur die Reihenfolge war wichtig"
+     ],
+     "a": 0,
+     "e": "Zentrale Merkmale prägen die Eindrucksbildung – verwandt mit dem Halo-Effekt.",
+     "id": "wso7"
+    }
+   ]
+  },
+  {
+   "id": "w-sozial-ea",
+   "title": "Selbstwahrnehmung & Attributionsfehler (eA)",
+   "level": "vertief",
+   "requires": [
+    "w-sozial"
+   ],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was besagt Bems Selbstwahrnehmungstheorie?",
+     "o": [
+      "Wir erschließen eigene Einstellungen aus der Beobachtung unseres eigenen Verhaltens",
+      "Wir kennen unsere Einstellungen immer genau",
+      "Einstellungen entstehen nur durch Belohnung",
+      "Wir übernehmen Einstellungen anderer"
+     ],
+     "a": 0,
+     "e": "„Ich fahre immer Fahrrad – also mag ich Radfahren wohl.“ Besonders bei unklaren Einstellungen.",
+     "id": "wse1"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist der fundamentale Attributionsfehler?",
+     "o": [
+      "Verhalten anderer wird überwiegend der Person statt der Situation zugeschrieben",
+      "Eigenes Verhalten wird der Person zugeschrieben",
+      "Erfolge werden dem Zufall zugeschrieben",
+      "Situationen werden überschätzt"
+     ],
+     "a": 0,
+     "e": "Jones & Harris (1967): Selbst wenn ein Aufsatz zugeteilt war, schloss man auf die Meinung des Schreibers.",
+     "id": "wse2"
+    },
+    {
+     "t": "mc",
+     "q": "Ross, Amabile & Steinmetz (1977): Zufällig zugeteilte „Quizmaster“ stellten schwere Fragen. Wie wurden sie danach beurteilt?",
+     "o": [
+      "Als klüger als die Kandidaten – obwohl ihre Rolle sie begünstigte",
+      "Als gleich klug",
+      "Als weniger klug",
+      "Gar nicht"
+     ],
+     "a": 0,
+     "e": "Die Rollenvorteile wurden übersehen – klassischer Beleg für den fundamentalen Attributionsfehler.",
+     "id": "wse3"
+    },
+    {
+     "t": "tf",
+     "q": "Bei eigenem Verhalten neigen wir eher dazu, die Situation als Ursache zu sehen (Akteur-Beobachter-Unterschied).",
+     "a": true,
+     "e": "",
+     "id": "wse4"
+    }
+   ]
+  }
+ ]
+}

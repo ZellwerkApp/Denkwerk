@@ -1,0 +1,581 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "s1-ged",
+ "title": "S1.5 Gedächtnis",
+ "bereich": "S1 Allgemeine Psychologie",
+ "niveau": "grundlegend",
+ "default": true,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "g-formen",
+   "title": "Gedächtnisformen und -prozesse",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "order",
+     "q": "Bringe die drei Gedächtnisprozesse in die richtige Reihenfolge.",
+     "o": [
+      "Enkodierung (Einspeichern)",
+      "Speicherung (Behalten)",
+      "Abruf (Erinnern)"
+     ],
+     "e": "",
+     "id": "gfo1"
+    },
+    {
+     "t": "label",
+     "q": "Beschrifte die Formen des Langzeitgedächtnisses.",
+     "fig": "lzg",
+     "pins": [
+      "dekl",
+      "nondekl",
+      "epi",
+      "sem",
+      "proz",
+      "prim"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "gfo2"
+    },
+    {
+     "t": "sort",
+     "q": "Welches Gedächtnissystem ist beteiligt?",
+     "cats": [
+      "episodisch",
+      "semantisch",
+      "prozedural",
+      "Priming"
+     ],
+     "items": [
+      [
+       "an den letzten Urlaub denken",
+       0
+      ],
+      [
+       "wissen, dass Paris die Hauptstadt Frankreichs ist",
+       1
+      ],
+      [
+       "Fahrrad fahren",
+       2
+      ],
+      [
+       "nach dem Wort „Arzt“ „Krankenschwester“ schneller erkennen",
+       3
+      ],
+      [
+       "Schuhe binden",
+       2
+      ],
+      [
+       "die Bedeutung von „Hypothese“ kennen",
+       1
+      ],
+      [
+       "sich an die Einschulung erinnern",
+       0
+      ]
+     ],
+     "e": "",
+     "id": "gfo3"
+    },
+    {
+     "t": "mc",
+     "q": "Was unterscheidet explizites und implizites Gedächtnis?",
+     "o": [
+      "Explizit: bewusst abrufbar; implizit: wirkt ohne bewusste Erinnerung",
+      "Explizit: kurz; implizit: lang",
+      "Explizit: Bewegungen; implizit: Fakten",
+      "Es gibt keinen Unterschied"
+     ],
+     "a": 0,
+     "e": "Patient H. M. lernte Spiegelzeichnen (implizit), ohne sich ans Üben zu erinnern (explizit).",
+     "id": "gfo4"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist Priming?",
+     "o": [
+      "Ein vorheriger Reiz erleichtert unbewusst die Verarbeitung eines späteren Reizes",
+      "Das bewusste Wiederholen einer Liste",
+      "Eine Gedächtnisstörung",
+      "Das erste Wort einer Liste"
+     ],
+     "a": 0,
+     "e": "Priming ist eine Form des impliziten Gedächtnisses.",
+     "id": "gfo5"
+    },
+    {
+     "t": "tf",
+     "q": "Das semantische Gedächtnis speichert persönliche Erlebnisse mit Ort und Zeit.",
+     "a": false,
+     "e": "Das ist das episodische Gedächtnis (Tulving).",
+     "id": "gfo6"
+    }
+   ]
+  },
+  {
+   "id": "g-modelle",
+   "title": "Mehrspeichermodell und Arbeitsgedächtnis",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "label",
+     "q": "Beschrifte das Mehrspeichermodell.",
+     "fig": "mehrspeicher",
+     "pins": [
+      "sr",
+      "kzg",
+      "lzg",
+      "aufm",
+      "wied",
+      "abr"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "gmo1"
+    },
+    {
+     "t": "match",
+     "q": "Ordne den Speichern ihre Merkmale zu.",
+     "pairs": [
+      [
+       "sensorisches Register",
+       "sehr groß, unter 1 Sekunde"
+      ],
+      [
+       "Kurzzeitgedächtnis",
+       "etwa 7 ± 2 Einheiten, ca. 15–30 Sekunden"
+      ],
+      [
+       "Langzeitgedächtnis",
+       "praktisch unbegrenzt, dauerhaft"
+      ]
+     ],
+     "e": "",
+     "id": "gmo2"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigt der Versuch von Sperling?",
+     "fig": "sperling",
+     "o": [
+      "Das ikonische Gedächtnis enthält kurz fast alles, zerfällt aber schnell",
+      "Man kann sich höchstens 4 Buchstaben merken",
+      "Töne stören das Sehen",
+      "Buchstaben werden schlechter erinnert als Zahlen"
+     ],
+     "a": 0,
+     "e": "Teilbericht: Durch einen Ton nach dem Bild wurde nur eine Zeile abgefragt – fast alle waren noch verfügbar.",
+     "id": "gmo3"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigt dieser Befund?",
+     "fig": "peterson",
+     "o": [
+      "Ohne Wiederholen gehen Informationen im Kurzzeitgedächtnis in Sekunden verloren",
+      "Konsonanten werden nie vergessen",
+      "Zählen verbessert das Gedächtnis",
+      "Das Langzeitgedächtnis ist begrenzt"
+     ],
+     "a": 0,
+     "e": "Das Rückwärtszählen verhinderte das Memorieren (Peterson & Peterson, 1959).",
+     "id": "gmo4"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist ein „Chunk“?",
+     "o": [
+      "Eine sinnvolle Informationseinheit, die mehrere Elemente bündelt",
+      "Ein vergessenes Wort",
+      "Ein Teil des Gehirns",
+      "Eine Störung des Gedächtnisses"
+     ],
+     "a": 0,
+     "e": "„BMW-ADAC-USA“ sind 3 Chunks statt 10 Buchstaben – so passt mehr ins KZG (Miller, 1956).",
+     "id": "gmo5"
+    },
+    {
+     "t": "mc",
+     "q": "Welcher Teil der Kurve wird nach Ablenkung schwächer?",
+     "fig": "glanzer",
+     "o": [
+      "der Recency-Effekt (Ende der Liste)",
+      "der Primacy-Effekt (Anfang der Liste)",
+      "die Mitte der Liste",
+      "gar keiner"
+     ],
+     "a": 0,
+     "e": "Primacy: früh gelernte Wörter wurden häufiger wiederholt und gelangten ins LZG.",
+     "id": "gmo6"
+    },
+    {
+     "t": "mc",
+     "q": "Wie erklärt das Mehrspeichermodell den Primacy-Effekt?",
+     "o": [
+      "Die ersten Wörter wurden öfter wiederholt und ins Langzeitgedächtnis übertragen",
+      "Die ersten Wörter sind noch im Kurzzeitgedächtnis",
+      "Die ersten Wörter sind einfacher",
+      "Die ersten Wörter werden gar nicht verarbeitet"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "gmo7"
+    },
+    {
+     "t": "label",
+     "q": "Beschrifte das Arbeitsgedächtnismodell.",
+     "fig": "baddeley",
+     "pins": [
+      "ze",
+      "ps",
+      "ep",
+      "vn"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "gmo8"
+    },
+    {
+     "t": "mc",
+     "q": "Warum kann man gleichzeitig ein Bild ansehen und eine Telefonnummer wiederholen, aber kaum zwei Gesprächen folgen?",
+     "o": [
+      "Bild und Zahl nutzen verschiedene Komponenten, zwei Gespräche beide die phonologische Schleife",
+      "Das Kurzzeitgedächtnis ist bei Bildern unbegrenzt",
+      "Telefonnummern sind kürzer",
+      "Gespräche brauchen das Langzeitgedächtnis nicht"
+     ],
+     "a": 0,
+     "e": "Doppelaufgaben-Paradigma: Interferenz entsteht innerhalb derselben Komponente.",
+     "id": "gmo9"
+    },
+    {
+     "t": "mc",
+     "q": "Welche Kritik am Mehrspeichermodell führte zum Arbeitsgedächtnismodell?",
+     "o": [
+      "Das KZG ist kein einheitlicher, passiver Speicher, sondern ein aktives System mit Teilkomponenten",
+      "Das LZG ist zu klein",
+      "Es gibt kein sensorisches Register",
+      "Wiederholen hilft nicht beim Lernen"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "gmo10"
+    }
+   ]
+  },
+  {
+   "id": "g-tiefe",
+   "title": "Verarbeitungstiefe (Craik & Lockhart)",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was besagt der Ansatz der Verarbeitungstiefe?",
+     "o": [
+      "Je tiefer (bedeutungsbezogener) Informationen verarbeitet werden, desto besser werden sie behalten",
+      "Je öfter man wiederholt, desto besser",
+      "Je kürzer die Information, desto besser",
+      "Nur visuelle Informationen werden behalten"
+     ],
+     "a": 0,
+     "e": "Craik & Lockhart (1972): Behalten ist ein Nebenprodukt der Verarbeitung – nicht des Speicherorts.",
+     "id": "gti1"
+    },
+    {
+     "t": "order",
+     "q": "Ordne die Verarbeitungsebenen von flach nach tief.",
+     "o": [
+      "strukturell (Aussehen, Schrift)",
+      "phonemisch (Klang)",
+      "semantisch (Bedeutung)"
+     ],
+     "e": "",
+     "id": "gti2"
+    },
+    {
+     "t": "sort",
+     "q": "Welche Verarbeitungsebene?",
+     "cats": [
+      "strukturell",
+      "phonemisch",
+      "semantisch"
+     ],
+     "items": [
+      [
+       "Ist das Wort fett gedruckt?",
+       0
+      ],
+      [
+       "Reimt sich das Wort auf „Baum“?",
+       1
+      ],
+      [
+       "Ist es ein Tier?",
+       2
+      ],
+      [
+       "Wie viele Buchstaben hat es?",
+       0
+      ],
+      [
+       "Beginnt es mit dem gleichen Laut wie „Sonne“?",
+       1
+      ],
+      [
+       "Passt es in den Satz „Sie aß einen ___“?",
+       2
+      ]
+     ],
+     "e": "",
+     "id": "gti3"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigt das Ergebnis von Craik & Tulving?",
+     "fig": "craik",
+     "o": [
+      "Semantisch verarbeitete Wörter werden am besten wiedererkannt",
+      "Strukturell verarbeitete Wörter werden am besten erinnert",
+      "Alle Ebenen sind gleich",
+      "Reime sind am einprägsamsten"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "gti4"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist elaborierendes Wiederholen?",
+     "o": [
+      "Neue Informationen mit Vorwissen verknüpfen und mit Bedeutung anreichern",
+      "Etwas mechanisch immer wieder aufsagen",
+      "Etwas abschreiben",
+      "Eine Pause machen"
+     ],
+     "a": 0,
+     "e": "Reines Memorieren (maintenance rehearsal) hält Informationen nur im KZG.",
+     "id": "gti5"
+    },
+    {
+     "t": "mc",
+     "q": "Welcher Kritikpunkt trifft den Ansatz der Verarbeitungstiefe?",
+     "o": [
+      "„Tiefe“ ist schwer unabhängig vom Behalten zu messen (Zirkelschluss)",
+      "Er erklärt keine Gedächtnisleistung",
+      "Er ist nie überprüft worden",
+      "Er gilt nur für Tiere"
+     ],
+     "a": 0,
+     "e": "Was gut behalten wird, wird oft im Nachhinein als „tief verarbeitet“ bezeichnet.",
+     "id": "gti6"
+    },
+    {
+     "t": "tf",
+     "q": "Lerntipp aus der Verarbeitungstiefe: Fachbegriffe mit eigenen Beispielen erklären, statt sie nur abzuschreiben.",
+     "a": true,
+     "e": "",
+     "id": "gti7"
+    }
+   ]
+  },
+  {
+   "id": "g-vergessen",
+   "title": "Vergessen und Interferenz",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was zeigt die Vergessenskurve?",
+     "fig": "ebbinghaus",
+     "o": [
+      "Am Anfang wird am meisten vergessen, später flacht die Kurve ab",
+      "Man vergisst gleichmäßig",
+      "Nach einem Tag ist alles vergessen",
+      "Vergessen beginnt erst nach einer Woche"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "gve1"
+    },
+    {
+     "t": "sim",
+     "q": "Plane deine Wiederholungen so, dass du nach 30 Tagen noch mindestens 60 % behältst – mit höchstens 4 Wiederholungen.",
+     "sim": "forget",
+     "goal": {
+      "r30": 60,
+      "maxRev": 4
+     },
+     "init": {},
+     "e": "Verteiltes Lernen (spacing): Wiederholungen mit wachsenden Abständen sind effektiver als alles auf einmal.",
+     "id": "gve2"
+    },
+    {
+     "t": "match",
+     "q": "Ordne die Vergessenstheorien zu.",
+     "pairs": [
+      [
+       "Spurenzerfall",
+       "Gedächtnisspuren verblassen mit der Zeit"
+      ],
+      [
+       "proaktive Interferenz",
+       "Altes Wissen stört das Lernen von Neuem"
+      ],
+      [
+       "retroaktive Interferenz",
+       "Neues Wissen stört den Abruf von Altem"
+      ],
+      [
+       "Abrufversagen",
+       "Die Information ist da, aber es fehlt der passende Hinweisreiz"
+      ],
+      [
+       "Verdrängung (Freud)",
+       "Bedrohliche Inhalte werden unbewusst ferngehalten"
+      ]
+     ],
+     "e": "",
+     "id": "gve3"
+    },
+    {
+     "t": "sort",
+     "q": "Pro- oder retroaktive Interferenz?",
+     "cats": [
+      "proaktiv",
+      "retroaktiv"
+     ],
+     "items": [
+      [
+       "Du schreibst im Januar noch das alte Jahr.",
+       0
+      ],
+      [
+       "Nach dem Spanischkurs fallen dir Französisch-Vokabeln schlechter ein.",
+       1
+      ],
+      [
+       "Die alte PIN funkt bei der neuen dazwischen.",
+       0
+      ],
+      [
+       "Nach dem Umzug weißt du die alte Adresse nicht mehr.",
+       1
+      ]
+     ],
+     "e": "",
+     "id": "gve4"
+    },
+    {
+     "t": "mc",
+     "q": "Jenkins & Dallenbach (1924) ließen Versuchspersonen nach dem Lernen schlafen oder wach bleiben. Was zeigte sich?",
+     "o": [
+      "Nach Schlaf wurde mehr behalten – weniger Interferenz durch neue Eindrücke",
+      "Schlaf löscht Gedächtnisinhalte",
+      "Wach bleiben verbessert das Gedächtnis",
+      "Kein Unterschied"
+     ],
+     "a": 0,
+     "e": "Ein früher Beleg für Interferenz statt reinen Zerfalls. Heute weiß man außerdem: Schlaf fördert die Konsolidierung.",
+     "id": "gve5"
+    },
+    {
+     "t": "mc",
+     "q": "Welches Prinzip erklärt den Befund bei den Tauchern?",
+     "fig": "godden",
+     "o": [
+      "Kontextabhängiges Erinnern (Enkodierspezifität)",
+      "Spurenzerfall",
+      "Verdrängung",
+      "Primacy-Effekt"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "gve6"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist das „Es liegt mir auf der Zunge“-Phänomen?",
+     "o": [
+      "Abrufversagen: Information ist gespeichert, aber gerade nicht zugänglich",
+      "Spurenzerfall",
+      "Eine Störung des Kurzzeitgedächtnisses",
+      "Priming"
+     ],
+     "a": 0,
+     "e": "Oft fallen einem Anfangsbuchstabe oder Silbenzahl ein – ein Hinweis, dass die Spur vorhanden ist.",
+     "id": "gve7"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigte Bartlett (1932) mit der Geschichte „Der Krieg der Geister“?",
+     "o": [
+      "Erinnerungen werden rekonstruiert und an eigene Schemata angepasst",
+      "Geschichten werden wortgetreu erinnert",
+      "Fremde Geschichten werden besser erinnert",
+      "Kinder erinnern besser als Erwachsene"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "gve8"
+    }
+   ]
+  },
+  {
+   "id": "g-ea",
+   "title": "Transferangemessene Verarbeitung (eA)",
+   "level": "vertief",
+   "requires": [
+    "g-tiefe"
+   ],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was besagt die transferangemessene Verarbeitung (Morris, Bransford & Franks, 1977)?",
+     "o": [
+      "Behalten ist am besten, wenn die Verarbeitung beim Lernen zur Art des Tests passt",
+      "Semantische Verarbeitung ist immer am besten",
+      "Nur Wiederholen hilft",
+      "Der Kontext ist unwichtig"
+     ],
+     "a": 0,
+     "e": "Wer phonemisch lernt (Reime), schneidet in einem Reim-Test besser ab als nach semantischem Lernen.",
+     "id": "gea1"
+    },
+    {
+     "t": "mc",
+     "q": "Welche Kritik an Craik & Lockhart stützt sie?",
+     "o": [
+      "„Tiefe“ ist nicht immer überlegen – es kommt auf die Passung zum Abruf an",
+      "Tiefe ist unmessbar",
+      "Es gibt keine Verarbeitungsebenen",
+      "Wiederholung ist unwichtig"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "gea2"
+    },
+    {
+     "t": "tf",
+     "q": "Für eine Vokabelprüfung mit Aussprache lohnt es sich, die Wörter auch laut zu üben.",
+     "a": true,
+     "e": "Lern- und Prüfsituation sollten in der Verarbeitungsart übereinstimmen.",
+     "id": "gea3"
+    }
+   ]
+  }
+ ]
+}

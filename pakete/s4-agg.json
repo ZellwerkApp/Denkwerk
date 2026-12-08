@@ -1,0 +1,330 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "s4-agg",
+ "title": "S4.5 Antisoziales Verhalten: Aggression",
+ "bereich": "S4 Sozialpsychologie",
+ "niveau": "grundlegend",
+ "default": false,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "ag-grund",
+   "title": "Begriffe und Formen",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "match",
+     "q": "Ordne die Begriffe zu.",
+     "pairs": [
+      [
+       "Aggression",
+       "Verhalten mit der Absicht, jemandem zu schaden"
+      ],
+      [
+       "Aggressivität",
+       "überdauernde Neigung zu aggressivem Verhalten"
+      ],
+      [
+       "Gewalt",
+       "extreme Form der Aggression mit (drohendem) schwerem Schaden"
+      ]
+     ],
+     "e": "",
+     "id": "agg1"
+    },
+    {
+     "t": "sort",
+     "q": "Welche Form der Aggression?",
+     "cats": [
+      "instrumentell",
+      "feindselig"
+     ],
+     "items": [
+      [
+       "Einem Kind das Handy wegnehmen, um es zu besitzen",
+       0
+      ],
+      [
+       "Aus Wut nach einer Beleidigung zuschlagen",
+       1
+      ],
+      [
+       "Ein Raub, um an Geld zu kommen",
+       0
+      ],
+      [
+       "Rache nach einer Kränkung",
+       1
+      ]
+     ],
+     "e": "",
+     "id": "agg2"
+    },
+    {
+     "t": "sort",
+     "q": "Direkt oder indirekt?",
+     "cats": [
+      "direkt",
+      "indirekt"
+     ],
+     "items": [
+      [
+       "jemanden schubsen",
+       0
+      ],
+      [
+       "Gerüchte verbreiten",
+       1
+      ],
+      [
+       "jemanden beleidigen",
+       0
+      ],
+      [
+       "jemanden aus der Gruppe ausschließen",
+       1
+      ]
+     ],
+     "e": "",
+     "id": "agg3"
+    },
+    {
+     "t": "tf",
+     "q": "Nach der Definition ist ein versehentlicher Zusammenstoß im Sport keine Aggression.",
+     "a": true,
+     "e": "Entscheidend ist die Schädigungsabsicht.",
+     "id": "agg4"
+    }
+   ]
+  },
+  {
+   "id": "ag-theo",
+   "title": "Erklärungen: Trieb, Frustration, Lernen",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "match",
+     "q": "Ordne die Theorien zu.",
+     "pairs": [
+      [
+       "Freud",
+       "Todestrieb (Thanatos) muss abgeführt werden – Katharsis"
+      ],
+      [
+       "Lorenz",
+       "angeborener Aggressionstrieb wie ein Dampfkessel"
+      ],
+      [
+       "Dollard u. a.",
+       "Frustration führt immer zu Aggression"
+      ],
+      [
+       "Berkowitz",
+       "Frustration erzeugt Ärger; Hinweisreize lösen Aggression aus"
+      ],
+      [
+       "Zillmann",
+       "Resterregung verstärkt Ärger (Erregungstransfer)"
+      ],
+      [
+       "Bandura",
+       "Aggression wird am Modell gelernt"
+      ]
+     ],
+     "e": "",
+     "id": "agt1"
+    },
+    {
+     "t": "mc",
+     "q": "Was besagt die Katharsis-Hypothese?",
+     "o": [
+      "Aggressives Abreagieren (z. B. auf einen Sandsack einschlagen) baut Aggression ab",
+      "Aggression wird durch Beobachtung gelernt",
+      "Frustration führt immer zu Aggression",
+      "Aggression ist ererbt"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "agt2"
+    },
+    {
+     "t": "tf",
+     "q": "Empirische Studien bestätigen die Katharsis-Hypothese gut.",
+     "a": false,
+     "e": "Bushman (2002): Wer nach Ärger auf einen Boxsack einschlug, war danach eher aggressiver.",
+     "id": "agt3"
+    },
+    {
+     "t": "mc",
+     "q": "Was ergänzt Berkowitz an der Frustrations-Aggressions-Hypothese?",
+     "fig": "frust",
+     "o": [
+      "aggressive Hinweisreize wie Waffen erhöhen die Wahrscheinlichkeit von Aggression",
+      "Frustration ist nicht nötig",
+      "Aggression ist immer angeboren",
+      "Strafe verhindert Aggression"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "agt4"
+    },
+    {
+     "t": "mc",
+     "q": "Berkowitz & LePage (1967) – Waffeneffekt: Was war die UV?",
+     "o": [
+      "ob ein Gewehr und ein Revolver oder Federballschläger bzw. nichts im Raum lagen",
+      "die Anzahl der Stromstöße",
+      "die Persönlichkeit der Versuchspersonen",
+      "das Alter"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "agt5"
+    },
+    {
+     "t": "mc",
+     "q": "Wie erklärt Zillmann, dass Fans nach einem spannenden Spiel schneller ausrasten?",
+     "fig": "zillmann",
+     "o": [
+      "Erregung aus dem Spiel wird bei einer Provokation dem Ärger zugeschrieben (Erregungstransfer)",
+      "Fußball macht immer aggressiv",
+      "Fans sind eher aggressiv veranlagt",
+      "Niederlagen erzeugen Katharsis"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "agt6"
+    },
+    {
+     "t": "mc",
+     "q": "Bandura (1961): Welche Kinder zeigten am meisten körperliche Aggression gegen die Bobo-Puppe?",
+     "o": [
+      "Jungen, die ein aggressives männliches Modell gesehen hatten",
+      "Mädchen mit weiblichem Modell",
+      "die Kontrollgruppe",
+      "Kinder mit ruhigem Modell"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "agt7"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist ein Kritikpunkt an der Bobo-Doll-Studie?",
+     "o": [
+      "Eine Puppe zu schlagen, die zurückschnellt, ist eher Spiel als echte Aggression gegen Menschen",
+      "Es gab zu viele Versuchspersonen",
+      "Es fehlte eine Versuchsgruppe",
+      "Die Kinder waren zu alt"
+     ],
+     "a": 0,
+     "e": "Geringe ökologische Validität; außerdem wurden die Kinder vorher leicht frustriert.",
+     "id": "agt8"
+    },
+    {
+     "t": "order",
+     "q": "Ordne die Schritte von Banduras Bobo-Doll-Versuch (1961).",
+     "o": [
+      "Kinder sehen ein aggressives, ein ruhiges oder kein Modell",
+      "Kinder werden leicht frustriert (Spielzeug weggenommen)",
+      "Kinder kommen in einen Raum mit Spielzeug und der Bobo-Puppe",
+      "Beobachter zählen nachgeahmte und neue aggressive Handlungen"
+     ],
+     "e": "",
+     "id": "agt9"
+    }
+   ]
+  },
+  {
+   "id": "ag-ea",
+   "title": "Neurobiologie, Skripte und das GAM (eA)",
+   "level": "vertief",
+   "requires": [
+    "ag-theo"
+   ],
+   "links": [],
+   "items": [
+    {
+     "t": "label",
+     "q": "Beschrifte das General Aggression Model.",
+     "fig": "gam",
+     "pins": [
+      "pers",
+      "sit",
+      "zust",
+      "bew"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "aea5"
+    },
+    {
+     "t": "mc",
+     "q": "Was sind aggressive Skripte nach Huesmann?",
+     "o": [
+      "gelernte Handlungsdrehbücher, die in Konflikten automatisch abgerufen werden",
+      "angeborene Reflexe",
+      "Gesetze gegen Gewalt",
+      "Gruppenregeln"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "aea6"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigte die Längsschnittstudie von Eron & Huesmann?",
+     "o": [
+      "Häufiger Konsum von Gewalt im Fernsehen in der Kindheit hing mit späterer Aggression zusammen",
+      "Fernsehen verringert Aggression",
+      "Es gab keinen Zusammenhang",
+      "Nur Mädchen waren betroffen"
+     ],
+     "a": 0,
+     "e": "Achtung: Längsschnitt-Korrelation – Kausalität ist plausibel, aber nicht bewiesen.",
+     "id": "aea7"
+    },
+    {
+     "t": "sort",
+     "q": "Neurobiologische Faktoren der Aggression – Wirkung?",
+     "cats": [
+      "eher erhöhend",
+      "eher hemmend"
+     ],
+     "items": [
+      [
+       "niedriger Serotoninspiegel",
+       0
+      ],
+      [
+       "aktiver präfrontaler Kortex",
+       1
+      ],
+      [
+       "hohes Testosteron (in bestimmten Situationen)",
+       0
+      ],
+      [
+       "überaktive Amygdala bei Bedrohung",
+       0
+      ]
+     ],
+     "e": "",
+     "id": "aea8"
+    },
+    {
+     "t": "tf",
+     "q": "Das GAM verbindet Person- und Situationsfaktoren mit dem inneren Zustand und Bewertungsprozessen.",
+     "a": true,
+     "e": "",
+     "id": "aea9"
+    }
+   ]
+  }
+ ]
+}

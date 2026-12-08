@@ -1,0 +1,490 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "s3-klin",
+ "title": "S3.1 Klinische Psychologie",
+ "bereich": "S3 Diagnostik & Intervention",
+ "niveau": "grundlegend",
+ "default": false,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "c-norm",
+   "title": "Normalität, Klassifikation und Diagnose",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Welcher Normbegriff fragt, ob jemand sein Leben bewältigen kann?",
+     "fig": "normen",
+     "o": [
+      "funktionale Norm",
+      "statistische Norm",
+      "Idealnorm",
+      "soziale Norm"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "cno1"
+    },
+    {
+     "t": "sort",
+     "q": "Welcher Normbegriff wird angewendet?",
+     "cats": [
+      "statistisch",
+      "ideal",
+      "sozial",
+      "funktional"
+     ],
+     "items": [
+      [
+       "Ein IQ von 140 ist auffällig, weil selten.",
+       0
+      ],
+      [
+       "Vollkommene seelische Gesundheit ohne jede Sorge",
+       1
+      ],
+      [
+       "In der Öffentlichkeit laut Selbstgespräche führen gilt als seltsam.",
+       2
+      ],
+      [
+       "Die Angst verhindert, dass jemand zur Arbeit geht.",
+       3
+      ],
+      [
+       "Hochbegabung ist selten – aber nicht krank.",
+       0
+      ]
+     ],
+     "e": "Jeder Normbegriff hat Schwächen; Diagnosen kombinieren Kriterien wie Leidensdruck, Beeinträchtigung, Abweichung und Gefährdung.",
+     "id": "cno2"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist das DSM-5?",
+     "o": [
+      "Ein Klassifikationssystem psychischer Störungen der amerikanischen Psychiatrie-Gesellschaft",
+      "Ein Persönlichkeitstest",
+      "Eine Therapieform",
+      "Ein Gesetzbuch"
+     ],
+     "a": 0,
+     "e": "In Deutschland wird in der Versorgung vor allem die ICD (ICD-10, jetzt ICD-11) der WHO verwendet.",
+     "id": "cno3"
+    },
+    {
+     "t": "match",
+     "q": "Kategorial oder dimensional?",
+     "pairs": [
+      [
+       "kategoriale Diagnostik",
+       "Störung liegt vor oder nicht (Ja/Nein)"
+      ],
+      [
+       "dimensionale Diagnostik",
+       "Ausprägung auf einem Kontinuum (mehr oder weniger)"
+      ]
+     ],
+     "e": "",
+     "id": "cno4"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist Komorbidität?",
+     "o": [
+      "Das gleichzeitige Auftreten mehrerer Störungen",
+      "Die Heilung einer Störung",
+      "Eine falsche Diagnose",
+      "Die Häufigkeit einer Störung in der Bevölkerung"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "cno5"
+    },
+    {
+     "t": "mc",
+     "q": "Rosenhan (1973) ließ gesunde Personen in Psychiatrien aufnehmen. Welche Kritik wurde später geübt?",
+     "o": [
+      "Recherchen weckten Zweifel, ob die Studie so ablief wie berichtet",
+      "Es nahmen zu viele Kliniken teil",
+      "Die Pseudopatienten waren wirklich krank",
+      "Es gab keine Kritik"
+     ],
+     "a": 0,
+     "e": "Die Studie prägte die Kritik an Diagnosen und Etikettierung; Cahalan (2019) fand Ungereimtheiten in den Unterlagen.",
+     "id": "cno6"
+    },
+    {
+     "t": "tf",
+     "q": "Eine Diagnose beschreibt ein Störungsbild – sie erklärt nicht automatisch dessen Ursache.",
+     "a": true,
+     "e": "",
+     "id": "cno7"
+    }
+   ]
+  },
+  {
+   "id": "c-stoer",
+   "title": "Phobie, Panikstörung, Depression",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was kennzeichnet eine spezifische Phobie?",
+     "o": [
+      "Starke, unverhältnismäßige Angst vor einem bestimmten Objekt oder einer Situation mit Vermeidung",
+      "Ständige grundlose Sorgen",
+      "Plötzliche Angstanfälle ohne Auslöser",
+      "Traurigkeit über Wochen"
+     ],
+     "a": 0,
+     "e": "Beispiele: Spinnen, Höhe, Spritzen. Betroffene wissen oft, dass die Angst übertrieben ist.",
+     "id": "cst1"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist eine Panikattacke?",
+     "o": [
+      "Ein plötzlicher Anfall intensiver Angst mit starken Körpersymptomen wie Herzrasen und Atemnot",
+      "Eine länger andauernde Traurigkeit",
+      "Angst vor Spinnen",
+      "Ein epileptischer Anfall"
+     ],
+     "a": 0,
+     "e": "Bei einer Panikstörung treten Attacken wiederholt und unerwartet auf; es entsteht „Angst vor der Angst“.",
+     "id": "cst2"
+    },
+    {
+     "t": "sort",
+     "q": "Welche Störung passt?",
+     "cats": [
+      "spezifische Phobie",
+      "Panikstörung",
+      "Major Depression"
+     ],
+     "items": [
+      [
+       "wiederholte, unerwartete Angstanfälle",
+       1
+      ],
+      [
+       "gedrückte Stimmung, Interessenverlust über mindestens zwei Wochen",
+       2
+      ],
+      [
+       "Angst vor Hunden, Hundewiesen werden gemieden",
+       0
+      ],
+      [
+       "Schlafstörungen, Antriebslosigkeit, Schuldgefühle",
+       2
+      ],
+      [
+       "„Angst vor der Angst“",
+       1
+      ],
+      [
+       "Höhenangst auf Brücken",
+       0
+      ]
+     ],
+     "e": "",
+     "id": "cst3"
+    },
+    {
+     "t": "label",
+     "q": "Beschrifte die Zwei-Faktoren-Theorie der Angst.",
+     "fig": "mowrer",
+     "pins": [
+      "kl",
+      "op",
+      "nv"
+     ],
+     "extra": [],
+     "e": "",
+     "id": "cst4"
+    },
+    {
+     "t": "mc",
+     "q": "Warum verschwindet eine Phobie nach Mowrer nicht von selbst?",
+     "o": [
+      "Die Vermeidung wird negativ verstärkt und verhindert, dass man die Harmlosigkeit erlebt",
+      "Weil sie angeboren ist",
+      "Weil die Angst positiv verstärkt wird",
+      "Weil der UCS immer wieder auftritt"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "cst5"
+    },
+    {
+     "t": "mc",
+     "q": "Was steht im Zentrum dieses Depressionsmodells?",
+     "fig": "lewinsohn",
+     "o": [
+      "zu wenig positive Verstärkung und ein Teufelskreis aus Rückzug",
+      "unbewusste Konflikte",
+      "zu viele Belohnungen",
+      "genetische Ursachen allein"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "cst6"
+    },
+    {
+     "t": "mc",
+     "q": "Was erklärt das Diathese-Stress-Modell?",
+     "fig": "diathese",
+     "o": [
+      "Warum bei gleicher Belastung nicht alle Menschen erkranken",
+      "Warum Stress immer krank macht",
+      "Warum Gene allein eine Störung auslösen",
+      "Warum Therapien nicht wirken"
+     ],
+     "a": 0,
+     "e": "Vulnerabilität (Diathese) und Belastung (Stress) wirken zusammen.",
+     "id": "cst7"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigte Seligmans Hilflosigkeitsforschung?",
+     "o": [
+      "Die Erfahrung, keine Kontrolle zu haben, kann zu Passivität führen – ein Modell für Depression",
+      "Hunde fliehen immer vor Schmerz",
+      "Bestrafung verbessert Lernen",
+      "Depression ist rein genetisch"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "cst8"
+    }
+   ]
+  },
+  {
+   "id": "c-therapie",
+   "title": "Verhaltenstherapeutische Verfahren",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Welches Verfahren wird gezeigt?",
+     "fig": "desens",
+     "o": [
+      "systematische Desensibilisierung",
+      "Flooding (Reizüberflutung)",
+      "Token-Economy",
+      "Psychoanalyse"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "cth1"
+    },
+    {
+     "t": "order",
+     "q": "Ordne die Schritte der systematischen Desensibilisierung.",
+     "o": [
+      "Entspannungsverfahren erlernen",
+      "Angsthierarchie erstellen",
+      "schwächsten Reiz in Entspannung vorstellen oder erleben",
+      "Stufe für Stufe steigern, bis die Angst nachlässt"
+     ],
+     "e": "",
+     "id": "cth2"
+    },
+    {
+     "t": "mc",
+     "q": "Auf welchem Lernprinzip beruht die systematische Desensibilisierung?",
+     "o": [
+      "Gegenkonditionierung: Entspannung ist mit Angst unvereinbar",
+      "operante Verstärkung",
+      "Lernen am Modell",
+      "Einsicht"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "cth3"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist Flooding (Reizüberflutung)?",
+     "o": [
+      "Konfrontation mit dem stärksten Angstreiz, bis die Angst von selbst abklingt",
+      "schrittweise Annäherung in Entspannung",
+      "Belohnung mit Punkten",
+      "Gespräch über Kindheitserfahrungen"
+     ],
+     "a": 0,
+     "e": "Prinzip: Löschung (Extinktion) – die Vermeidung wird verhindert, man erlebt, dass nichts passiert.",
+     "id": "cth4"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist eine Token-Economy?",
+     "o": [
+      "Ein Verstärkersystem, bei dem erwünschtes Verhalten mit Tokens belohnt wird, die gegen Belohnungen getauscht werden",
+      "ein Bezahlsystem in Kliniken",
+      "ein Bestrafungssystem",
+      "eine Gruppentherapie"
+     ],
+     "a": 0,
+     "e": "Klassisch: Ayllon & Azrin (1968) in einer psychiatrischen Klinik.",
+     "id": "cth5"
+    },
+    {
+     "t": "mc",
+     "q": "Ein Kind soll lernen, allein zu lesen. Erst wird jedes Buch-Öffnen, dann ein gelesener Satz, dann eine Seite gelobt. Welches Verfahren?",
+     "o": [
+      "Shaping",
+      "Flooding",
+      "Desensibilisierung",
+      "Gegenkonditionierung"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "cth6"
+    },
+    {
+     "t": "sort",
+     "q": "Welches Verfahren passt?",
+     "cats": [
+      "systematische Desensibilisierung",
+      "Flooding",
+      "Token-Economy",
+      "Shaping"
+     ],
+     "items": [
+      [
+       "Angsthierarchie und Entspannung",
+       0
+      ],
+      [
+       "sofort in den vollen Fahrstuhl",
+       1
+      ],
+      [
+       "Sternchen für gemachte Hausaufgaben",
+       2
+      ],
+      [
+       "kleinste Fortschritte werden verstärkt",
+       3
+      ],
+      [
+       "Konfrontation ohne Fluchtmöglichkeit",
+       1
+      ],
+      [
+       "Punkte gegen Freizeit tauschen",
+       2
+      ]
+     ],
+     "e": "",
+     "id": "cth7"
+    }
+   ]
+  },
+  {
+   "id": "c-ea",
+   "title": "Weitere Störungen und Therapieschulen (eA)",
+   "level": "vertief",
+   "requires": [
+    "c-stoer",
+    "c-therapie"
+   ],
+   "links": [],
+   "items": [
+    {
+     "t": "sort",
+     "q": "Welche Störung?",
+     "cats": [
+      "Agoraphobie",
+      "generalisierte Angststörung",
+      "bipolare Störung"
+     ],
+     "items": [
+      [
+       "Angst vor Orten, an denen Flucht schwierig wäre",
+       0
+      ],
+      [
+       "dauerhafte Sorgen über viele Lebensbereiche",
+       1
+      ],
+      [
+       "Wechsel von depressiven und manischen Phasen",
+       2
+      ],
+      [
+       "Meiden von Menschenmengen und öffentlichen Verkehrsmitteln",
+       0
+      ],
+      [
+       "Ruhelosigkeit, Anspannung über Monate",
+       1
+      ]
+     ],
+     "e": "",
+     "id": "cea1"
+    },
+    {
+     "t": "match",
+     "q": "Ordne die Therapieschulen zu.",
+     "pairs": [
+      [
+       "psychodynamische Therapie",
+       "unbewusste Konflikte bewusst machen"
+      ],
+      [
+       "kognitive Verhaltenstherapie",
+       "ungünstige Gedanken und Verhaltensweisen verändern"
+      ],
+      [
+       "klientenzentrierte Therapie",
+       "Empathie, Wertschätzung, Echtheit"
+      ],
+      [
+       "Pharmakotherapie",
+       "Behandlung mit Medikamenten, z. B. Antidepressiva"
+      ]
+     ],
+     "e": "",
+     "id": "cea2"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist ein Kernelement der kognitiven Therapie nach Beck?",
+     "o": [
+      "automatische negative Gedanken erkennen und überprüfen",
+      "freies Assoziieren",
+      "nur Medikamente",
+      "Belohnung mit Tokens"
+     ],
+     "a": 0,
+     "e": "Kognitive Triade bei Depression: negative Sicht auf sich, die Welt und die Zukunft.",
+     "id": "cea3"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist eine Wirksamkeitsstudie in der Psychotherapieforschung?",
+     "o": [
+      "Patient·innen werden zufällig einer Therapie oder einer Kontrollbedingung (z. B. Warteliste) zugeteilt",
+      "Eine Umfrage unter Therapeut·innen",
+      "Eine Fallstudie",
+      "Ein Selbstversuch"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "cea4"
+    }
+   ]
+  }
+ ]
+}

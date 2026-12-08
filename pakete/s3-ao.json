@@ -1,0 +1,232 @@
+{
+ "format": "biostreak-pack",
+ "version": 1,
+ "id": "s3-ao",
+ "title": "S3.3 Arbeits- und Organisationspsychologie",
+ "bereich": "S3 Diagnostik & Intervention",
+ "niveau": "grundlegend",
+ "default": false,
+ "updated": "2026-12-08",
+ "topics": [
+  {
+   "id": "a-grund",
+   "title": "Forschungsfelder der A&O-Psychologie",
+   "level": "grund",
+   "requires": [],
+   "links": [],
+   "items": [
+    {
+     "t": "match",
+     "q": "Ordne die Ebenen der A&O-Psychologie zu.",
+     "pairs": [
+      [
+       "Organisation",
+       "Organisationskultur, Veränderungsprozesse"
+      ],
+      [
+       "Gruppe / interindividuell",
+       "Führung, Teamarbeit, Kommunikation"
+      ],
+      [
+       "Individuum",
+       "Personalauswahl, Arbeitszufriedenheit, Belastung"
+      ]
+     ],
+     "e": "",
+     "id": "agr1"
+    },
+    {
+     "t": "mc",
+     "q": "Was sagt das Job-Characteristics-Modell?",
+     "fig": "hackman",
+     "o": [
+      "Bestimmte Merkmale der Tätigkeit fördern Motivation und Zufriedenheit",
+      "Geld ist der einzige Motivator",
+      "Arbeit macht immer unzufrieden",
+      "Nur die Führungskraft bestimmt die Motivation"
+     ],
+     "a": 0,
+     "e": "Hackman & Oldham: Vielfalt, Ganzheitlichkeit, Bedeutsamkeit, Autonomie, Rückmeldung.",
+     "id": "agr2"
+    },
+    {
+     "t": "mc",
+     "q": "Welcher Führungsstil führte bei Lewin zu guter Arbeit auch ohne Anwesenheit des Leiters?",
+     "fig": "lewin",
+     "o": [
+      "demokratisch",
+      "autoritär",
+      "laissez-faire",
+      "keiner"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "agr3"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist der Hawthorne-Effekt in der A&O-Psychologie?",
+     "o": [
+      "Leistung verändert sich allein durch Beobachtung und Aufmerksamkeit",
+      "Licht steigert immer die Leistung",
+      "Lohn steigert die Leistung",
+      "Pausen senken die Leistung"
+     ],
+     "a": 0,
+     "e": "Die Originaldaten werden heute kritisch gesehen – aber der Effekt ist als Störvariable wichtig.",
+     "id": "agr4"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeigt das Assessment-Center?",
+     "o": [
+      "Ein mehrtägiges Auswahlverfahren mit Übungen, Rollenspielen und Gruppendiskussionen",
+      "Ein Intelligenztest allein",
+      "Ein Vorstellungsgespräch per Telefon",
+      "Eine Gehaltsverhandlung"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "agr5"
+    },
+    {
+     "t": "mc",
+     "q": "Welches Auswahlverfahren hat nach Metaanalysen eine hohe Vorhersagekraft für Berufserfolg?",
+     "o": [
+      "strukturierte Interviews und Tests allgemeiner kognitiver Fähigkeiten",
+      "Graphologie (Handschriftdeutung)",
+      "unstrukturierte Gespräche nach Bauchgefühl",
+      "Horoskope"
+     ],
+     "a": 0,
+     "e": "Strukturierte Interviews sind objektiver und reliabler als freie Gespräche.",
+     "id": "agr6"
+    },
+    {
+     "t": "sort",
+     "q": "Herzbergs Zwei-Faktoren-Theorie: Hygienefaktor oder Motivator?",
+     "cats": [
+      "Hygienefaktor (verhindert Unzufriedenheit)",
+      "Motivator (erzeugt Zufriedenheit)"
+     ],
+     "items": [
+      [
+       "Gehalt",
+       0
+      ],
+      [
+       "Anerkennung",
+       1
+      ],
+      [
+       "Arbeitsbedingungen",
+       0
+      ],
+      [
+       "Verantwortung",
+       1
+      ],
+      [
+       "Arbeitsplatzsicherheit",
+       0
+      ],
+      [
+       "Entfaltungsmöglichkeiten",
+       1
+      ]
+     ],
+     "e": "",
+     "id": "agr7"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist Burnout?",
+     "o": [
+      "Ein Zustand emotionaler Erschöpfung, Distanzierung von der Arbeit und verringerter Leistungsfähigkeit",
+      "eine kurze Müdigkeit",
+      "ein Motivator",
+      "eine Form von Eustress"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "agr8"
+    }
+   ]
+  },
+  {
+   "id": "a-ea",
+   "title": "Gruppen, Führung und Arbeitsgestaltung (eA)",
+   "level": "vertief",
+   "requires": [
+    "a-grund"
+   ],
+   "links": [],
+   "items": [
+    {
+     "t": "mc",
+     "q": "Was ist sozialer Müßiggang (social loafing)?",
+     "o": [
+      "In Gruppen strengen sich Einzelne weniger an, wenn ihre Leistung nicht erkennbar ist",
+      "Gruppen arbeiten immer besser",
+      "Faulheit als Eigenschaft",
+      "Pausen am Arbeitsplatz"
+     ],
+     "a": 0,
+     "e": "Ringelmann-Effekt: Beim Seilziehen zog jeder in der Gruppe weniger stark als allein.",
+     "id": "aea1"
+    },
+    {
+     "t": "mc",
+     "q": "Was ist Gruppendenken (groupthink, Janis)?",
+     "o": [
+      "Starker Einigkeitsdruck führt zu schlechten Entscheidungen, Kritik wird unterdrückt",
+      "kreatives Brainstorming",
+      "gerechte Aufgabenverteilung",
+      "eine Führungsmethode"
+     ],
+     "a": 0,
+     "e": "Beispiel: Fehlentscheidung zur Schweinebucht-Invasion 1961.",
+     "id": "aea2"
+    },
+    {
+     "t": "mc",
+     "q": "Was zeichnet transformationale Führung aus?",
+     "o": [
+      "Führungskraft inspiriert durch Vision, Vorbild und individuelle Förderung",
+      "Belohnung gegen Leistung",
+      "Führen durch Kontrolle",
+      "Keine Führung"
+     ],
+     "a": 0,
+     "e": "",
+     "id": "aea3"
+    },
+    {
+     "t": "sort",
+     "q": "Was gehört zu Arbeitsgestaltung?",
+     "cats": [
+      "Job Enlargement",
+      "Job Enrichment",
+      "Job Rotation"
+     ],
+     "items": [
+      [
+       "mehr gleichartige Aufgaben (horizontal)",
+       0
+      ],
+      [
+       "mehr Verantwortung und Planung (vertikal)",
+       1
+      ],
+      [
+       "regelmäßiger Wechsel des Arbeitsplatzes",
+       2
+      ]
+     ],
+     "e": "",
+     "id": "aea4"
+    }
+   ]
+  }
+ ]
+}
