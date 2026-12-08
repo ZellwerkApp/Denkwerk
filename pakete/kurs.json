@@ -1,0 +1,23 @@
+{
+ "format": "biostreak-course",
+ "v": 2,
+ "title": "Psychologie S1",
+ "upload": "https://www.dropbox.com/request/ukomlgvtcjkrd8x2jp1d",
+ "packs": [
+  {
+   "id": "g-wiss",
+   "file": "g-wiss.json",
+   "daily": true
+  },
+  {
+   "id": "g-meth",
+   "file": "g-meth.json",
+   "daily": true
+  },
+  {
+   "id": "g-klass",
+   "file": "g-klass.json",
+   "daily": true
+  }
+ ]
+}
