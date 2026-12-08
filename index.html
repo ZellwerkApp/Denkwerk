@@ -301,7 +301,20 @@ nav.tabs svg{display:block;margin:0 auto 2px;width:24px;height:24px}
     <p class="muted" id="pkSum" aria-live="polite"></p>
     <div id="pkMgr"><p class="muted">Lade Paketliste …</p></div>
     <label class="muted" for="cPacks" style="display:block;margin-top:12px">Weitere eigene Pakete aus Dropbox: geteilte Links, einer pro Zeile (immer aktiv, in der Tagesrunde)</label><textarea id="cPacks" rows="3"></textarea>
-    <button class="btn" id="cMake" type="button" style="margin-top:10px">kurs.json speichern</button>
+    <button class="btn" id="cPub" type="button" style="margin-top:10px">Für die Klasse speichern</button>
+    <p class="muted" id="ghMsg" aria-live="polite" style="margin-top:6px"></p>
+    <details style="margin-top:6px"><summary style="cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600">Einmalig einrichten: Zugang zum GitHub-Repo</summary>
+      <ol class="muted" style="padding-left:20px;margin:6px 0">
+        <li>Auf github.com: Profilbild → <b>Settings</b> → <b>Developer settings</b> → <b>Personal access tokens</b> → <b>Fine-grained tokens</b> → <b>Generate new token</b>.</li>
+        <li>Name z. B. „Denkwerk Lehrkraft“, Ablaufdatum wählen (z. B. 1 Jahr). Bei <b>Resource owner</b> das Konto bzw. die Organisation wählen, der das Repo gehört.</li>
+        <li><b>Repository access</b>: „Only select repositories“ → nur <b>denkwerk</b>.</li>
+        <li><b>Permissions</b> → Repository permissions → <b>Contents</b>: „Read and write“. Sonst nichts.</li>
+        <li>Token erzeugen, kopieren und hier einfügen.</li>
+      </ol>
+      <div class="row"><input id="ghTok" type="password" placeholder="github_pat_…" autocomplete="off" style="flex:1"><button class="btn" id="ghSave" type="button">Speichern</button></div>
+      <p class="muted" style="font-size:13px;margin-top:6px">Der Zugang bleibt nur auf diesem Gerät und darf nur dieses eine Repo ändern.</p>
+    </details>
+    <button class="btn ghost sm" id="cMake" type="button" style="margin-top:10px">Alternativ: kurs.json als Datei speichern</button>
   </div>
   <div class="card" style="margin-top:12px">
     <h3>Neues Fragenpaket schreiben</h3>
@@ -1531,9 +1544,9 @@ function direct(u){try{const x=new URL(u.trim());if(/(^|\.)dropbox\.com$/.test(x
 function packURL(f){if(/^https:\/\//.test(f))return f;try{return new URL('pakete/'+f.replace(/^\/+|^pakete\//g,''),location.href).toString()}catch(e){return ''}}
 async function loadDefaults(manual){if(manual)$('#syncMsg').textContent='Lade Inhalte …';try{const ix=await getJSON(packURL('index.json'));const np={},cfg={};for(const e of ix.packs||[]){if(!e.default)continue;try{const p=await getJSON(packURL(e.file));if(validPack(p)){np[p.id]=p;cfg[p.id]={from:'',to:'',daily:true}}}catch(_){}}if(Object.keys(np).length){S.packs=np;S.packCfg=cfg;S.lastSync=today();save();render();if(manual)$('#syncMsg').textContent=`Inhalte aktualisiert: ${packs().length} Pakete, ${topics().length} Themen.`}}catch(e){if(manual)$('#syncMsg').textContent='Inhalte konnten nicht geladen werden. Prüfe deine Internetverbindung.'}}
 async function getJSON(u){const d=direct(u);if(!/^https:\/\//.test(d)&&!d.startsWith(location.origin+'/'))throw new Error('Kein https-Link');const ctl=new AbortController();const tm=setTimeout(()=>ctl.abort(),10000);try{const r=await fetch(d,{cache:'no-store',signal:ctl.signal});if(!r.ok)throw new Error('HTTP '+r.status);return await r.json()}finally{clearTimeout(tm)}}
-async function sync(manual){if(!S.course){await loadDefaults(manual);return}
+async function sync(manual){const own=!S.course;if(own&&location.protocol==='file:'){await loadDefaults(manual);return}
  $('#syncMsg').textContent='Lade Inhalte …';
- try{const c=await getJSON(S.course);if(c.format!=='biostreak-course')throw new Error('Keine Kurs-Datei');
+ try{let c;try{c=await getJSON(own?packURL('kurs.json')+'?t='+Date.now():S.course)}catch(err){if(own){await loadDefaults(manual);return}throw err}if(c.format!=='biostreak-course'){if(own){await loadDefaults(manual);return}throw new Error('Keine Kurs-Datei')}
   if(typeof c.upload==='string'&&/^https:\/\//.test(c.upload)&&!/dropbox\.com\/scl\/(fo|fi)\//.test(c.upload))S.upload=c.upload;if(typeof c.title==='string')S.courseTitle=c.title.slice(0,60);
   if(Array.isArray(c.active))S.active=c.active.filter(x=>typeof x==='string');
   const old=S.packSrc||{},np={},src={},cfg={};let ok=0,bad=0;
@@ -1566,6 +1579,25 @@ function pkSum(){const L=pkCollect();const on=L.filter(e=>e.on),now=on.filter(e=
  document.querySelectorAll('#pkMgr .pkr').forEach(r=>r.classList.toggle('off',!r.querySelector('[data-k=on]').checked))}
 $('#pkMgr').addEventListener('change',pkSum);
 $('#pkMgr').addEventListener('click',e=>{const b=e.target.closest('[data-all]');if(!b)return;document.querySelectorAll(`#pkMgr .pkr[data-g="${CSS.escape(b.dataset.all)}"] [data-k=on]`).forEach(x=>x.checked=b.dataset.v==='1');pkSum()});
+const GH_K='denkwerk.gh';const ghTok=()=>{try{return localStorage.getItem(GH_K)||''}catch(e){return ''}};
+function ghTarget(){return ghRepo()||{o:'ZellwerkApp',r:'denkwerk'}}
+function ghUI(){$('#ghMsg').textContent=ghTok()?`Speichert direkt ins Repo ${ghTarget().o}/${ghTarget().r}. Schüler·innen sehen die Änderung beim nächsten Öffnen der App (GitHub braucht dafür bis zu 10 Minuten).`:'Zum direkten Speichern einmalig den GitHub-Zugang einrichten (unten).'}
+$('#ghSave').onclick=()=>{const t=$('#ghTok').value.trim();if(!/^(github_pat_|ghp_)/.test(t)){$('#ghMsg').textContent='Das sieht nicht wie ein GitHub-Token aus (beginnt mit github_pat_).';return}try{localStorage.setItem(GH_K,t)}catch(e){}$('#ghTok').value='';ghUI();toast('GitHub verbunden','Du kannst jetzt direkt für die Klasse speichern.')};
+function courseObj(){const L=pkCollect().filter(e=>e.on);if(L.some(e=>e.from&&e.to&&e.from>e.to)){toast('Zeitraum prüfen','Bei mindestens einem Paket liegt das Startdatum nach dem Enddatum.');return null}
+ const extra=$('#cPacks').value.split(/\n+/).map(s=>s.trim()).filter(s=>/^https:\/\//.test(s)).map(u=>({file:u,daily:true}));
+ const packsL=L.map(e=>{const o={id:e.id,file:e.file,daily:e.daily};if(e.from)o.from=e.from;if(e.to)o.to=e.to;return o}).concat(extra);
+ return {format:'biostreak-course',v:2,title:$('#cTitle').value.trim(),upload:$('#cUp').value.trim(),packs:packsL}}
+$('#cPub').onclick=async()=>{const tok=ghTok();if(!tok){$('#ghMsg').textContent='Bitte zuerst unten den GitHub-Zugang einrichten.';return}const c=courseObj();if(!c)return;
+ if(!c.packs.length){$('#ghMsg').textContent='Mindestens ein Paket muss aktiv sein.';return}
+ const {o,r}=ghTarget();const api=`https://api.github.com/repos/${o}/${r}/contents/pakete/kurs.json`;const H={Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'};
+ $('#cPub').disabled=true;$('#ghMsg').textContent='Speichere …';
+ try{let sha;const g=await fetch(api+'?ref=main',{headers:H,cache:'no-store'});if(g.status===401||g.status===403)throw new Error('Zugang abgelehnt – Token abgelaufen oder ohne Schreibrecht?');if(g.ok)sha=(await g.json()).sha;
+  const txt=JSON.stringify(c,null,1);const b64=btoa(String.fromCharCode(...new TextEncoder().encode(txt)));
+  const p=await fetch(api,{method:'PUT',headers:H,body:JSON.stringify({message:'Kurs aktualisiert ('+today()+')',content:b64,branch:'main',...(sha?{sha}:{})})});
+  if(!p.ok){const j=await p.json().catch(()=>({}));throw new Error(j.message||('HTTP '+p.status))}
+  $('#ghMsg').textContent=`Gespeichert: ${c.packs.length} Pakete für die Klasse. In bis zu 10 Minuten sehen alle die Änderung beim nächsten Öffnen.`;toast('Für die Klasse gespeichert','Die Schüler·innen bekommen die Änderung automatisch.')}
+ catch(e){$('#ghMsg').textContent='Speichern fehlgeschlagen: '+e.message}finally{$('#cPub').disabled=false}};
+ghUI();
 $('#cMake').onclick=()=>{const L=pkCollect().filter(e=>e.on);if(L.some(e=>e.from&&e.to&&e.from>e.to)){toast('Zeitraum prüfen','Bei mindestens einem Paket liegt das Startdatum nach dem Enddatum.');return}
  const extra=$('#cPacks').value.split(/\n+/).map(s=>s.trim()).filter(s=>/^https:\/\//.test(s)).map(u=>({file:u,daily:true}));
  const packsL=L.map(e=>{const o={id:e.id,file:e.file,daily:e.daily};if(e.from)o.from=e.from;if(e.to)o.to=e.to;return o}).concat(extra);
@@ -1619,7 +1651,7 @@ try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}
 checkStreak();route();
 if(!S.kz)setTimeout(()=>showModal(`<h2>Willkommen bei Denkwerk</h2><p style="margin-top:8px">Jeden Tag eine kurze Runde – so steigst du von der Black Box bis zum Mastermind auf.</p><label class="muted" for="kz0">Dein Kürzel (kein voller Name)</label><input id="kz0" maxlength="16" autocomplete="off" style="margin:6px 0 12px"><button class="btn wide" type="button" id="kz0b">Los geht's</button>`),300);
 document.addEventListener('click',e=>{if(e.target.id==='kz0b'){S.kz=$('#kz0').value.trim().slice(0,16);save();$('#modal').classList.remove('on');render()}});
-if(S.lastSync!==today()&&location.protocol!=='file:')sync(false);
+if(location.protocol!=='file:')sync(false);
 }
 </script>
 <style id="theme-violett-gold">
