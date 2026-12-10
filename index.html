@@ -133,24 +133,19 @@ nav.tabs svg{display:block;margin:0 auto 2px;width:24px;height:24px}
 </section>
 
 <section class="view wrap" id="themen" aria-labelledby="tT">
-  <h1 id="tT" style="margin-bottom:6px">Themen</h1>
-  <p class="muted">Ein Thema gilt als gemeistert, wenn du 80 % seiner Fragen mehrmals hintereinander richtig beantwortet hast. Gemeisterte Grundlagen schalten Vertiefungen (eA) frei. <a href="#fertig" style="color:var(--leaf);font-weight:600">Abgeschlossene Themen ansehen</a></p>
+  <h1 id="tT" style="margin-bottom:6px">Lernen</h1>
+  <p class="muted">Tippe ein Thema an: Erst <b>lernen</b> (Erklärung, Schaubilder mit echten Studiendaten, Selbstversuche), dann <b>abfragen</b>. Ein Thema gilt als gemeistert, wenn du 80 % seiner Fragen mehrmals richtig hast. Gemeisterte Grundlagen schalten Vertiefungen (eA) frei. <a href="#fertig" style="color:var(--leaf);font-weight:600">Abgeschlossene Themen ansehen</a></p>
+  <input type="search" id="lq" placeholder="Thema suchen, z. B. Konditionierung, Bindung, Stress …" autocomplete="off" aria-label="Thema suchen" style="margin:10px 0 0">
   <div id="topicList"></div>
 </section>
 <style>
-.tp{margin-top:12px}.tp h3{margin:2px 0 6px}.tp.locked{opacity:.62}
+.tp{margin-top:12px}.tp h3{margin:2px 0 6px}.tp.locked>summary{opacity:.7}.tp.done{border-color:var(--amber)}.tp>summary{list-style:none;cursor:pointer}.tp>summary::-webkit-details-marker{display:none}.tp>summary h3::after{content:' ▾';color:var(--soft);font-size:.8em}.tp[open]>summary h3::after{content:' ▴'}.tpb{margin-top:10px;border-top:1px solid var(--line);padding-top:8px}.tpb details.lk{border:1px solid var(--line);border-radius:12px;padding:8px 10px;margin-top:8px}.tpb details.lk>summary{display:flex;gap:10px;cursor:pointer;list-style:none}.step{display:flex;align-items:center;gap:8px;margin:14px 0 4px}.step span{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--gold,#e3b04b);color:#3a2a00;font-size:13px}.need{font-size:13.5px;margin-top:6px;line-height:1.6}.need a{display:inline-block;margin-right:10px;text-decoration:none}.need .y{color:var(--leaf)}.need .n{color:var(--soft)}
 .tpl{display:flex;gap:10px;justify-content:space-between;align-items:flex-start}
 .lv{font-size:12px;font-weight:600;color:var(--soft)}
 .links a{color:var(--leaf);font-weight:600;display:inline-block;margin:6px 12px 0 0}
 </style>
 
-<section class="view wrap" id="lernen" aria-labelledby="lT2">
-  <h1 id="lT2">Lernen</h1>
-  <p class="muted" id="lCount"></p>
-  <input type="search" id="lq" placeholder="Thema suchen, z. B. Konditionierung, Bindung, Stress …" autocomplete="off" aria-label="Thema suchen" style="margin:8px 0">
-  <div class="row" id="lCat" role="group" aria-label="Bereich wählen" style="gap:6px"></div>
-  <div id="lList"></div>
-</section>
+
 <style>
 .pkg{margin-top:14px;border:1px solid var(--line);border-radius:14px;padding:8px 12px}
 .pkgh{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.pkgh h4{margin:4px 0;font-family:Fraunces,Georgia,serif;font-size:17px}
@@ -297,7 +292,7 @@ nav.tabs svg{display:block;margin:0 auto 2px;width:24px;height:24px}
     <p class="muted">Hier legst du fest, welche Pakete deine Klasse sieht, in welchem Zeitraum, und welche in der täglichen Übungsrunde vorkommen. Danach „kurs.json speichern“ und in Dropbox die alte kurs.json durch die neue ersetzen (gleicher Name). Die Apps übernehmen das beim nächsten Öffnen.</p>
     <label class="muted" for="cTitle">Kursname</label><input id="cTitle" value="Psychologie S1">
     <label class="muted" for="cUp" style="display:block;margin-top:8px">Abgabe-Link (Dropbox-Dateianfrage oder LMS-Abgabe)</label><input id="cUp" placeholder="https://www.dropbox.com/request/…">
-    <p class="muted" style="margin:12px 0 4px"><b>Aktiv</b> = sichtbar unter „Themen“ und zum freien Üben. <b>Tagesrunde</b> = kommt in die tägliche Rotation. Ohne Datum gilt ein Paket ab sofort und unbefristet. Abwählen blendet aus; der Fortschritt der Schüler bleibt erhalten.</p>
+    <p class="muted" style="margin:12px 0 4px"><b>Aktiv</b> = sichtbar unter „Lernen“ und zum freien Üben. <b>Tagesrunde</b> = kommt in die tägliche Rotation. Ohne Datum gilt ein Paket ab sofort und unbefristet. Abwählen blendet aus; der Fortschritt der Schüler bleibt erhalten.</p>
     <p class="muted" id="pkSum" aria-live="polite"></p>
     <div id="pkMgr"><p class="muted">Lade Paketliste …</p></div>
     <label class="muted" for="cPacks" style="display:block;margin-top:12px">Weitere eigene Pakete aus Dropbox: geteilte Links, einer pro Zeile (immer aktiv, in der Tagesrunde)</label><textarea id="cPacks" rows="3"></textarea>
@@ -429,8 +424,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:6px 6px;b
 
 <nav class="tabs" aria-label="Bereiche">
   <a href="#heute"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3c2 5 7 7 7 13a7 7 0 0 1-14 0c0-4 2-6 4-8 0 3 1 4 3 5-1-4 0-7 0-10z"/></svg>Heute</a>
-  <a href="#themen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>Themen</a>
-  <a href="#lernen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg>Lernen</a>
+  <a href="#themen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg>Lernen</a>
   <a href="#labor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7 15h10"/></svg>Labor</a>
   <a href="#glossar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h10a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4z"/><path d="M9 8h6M9 12h6"/></svg>Glossar</a>
   <a href="#erfolge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 4h8v5a4 4 0 0 1-8 0zM12 13v4M8 20h8M16 6h3a3 3 0 0 1-3 4M8 6H5a3 3 0 0 0 3 4"/></svg>Erfolge</a>
@@ -571,8 +565,8 @@ function checkStreak(){if(!S.last)return;const gap=diffDays(S.last,today());if(g
  else if(S.streak>0){S.streak=0;S.broken=true}save()}
 
 /* ---------- views ---------- */
-const VIEWS=['heute','themen','lernen','fertig','labor','glossar','erfolge','ich','lehrkraft'];
-function route(){const h=location.hash.slice(1);const v=VIEWS.includes(h)?h:'heute';VIEWS.forEach(x=>$('#'+x).classList.toggle('on',x===v));document.querySelectorAll('nav.tabs a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+v?'page':'false'));render();scrollTo(0,0)}
+const VIEWS=['heute','themen','fertig','labor','glossar','erfolge','ich','lehrkraft'];
+function route(){let h=location.hash.slice(1);if(h==='lernen'){h='themen';history.replaceState(null,'','#themen')}const v=VIEWS.includes(h)?h:'heute';VIEWS.forEach(x=>$('#'+x).classList.toggle('on',x===v));document.querySelectorAll('nav.tabs a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+v?'page':'false'));render();scrollTo(0,0)}
 addEventListener('hashchange',route);
 
 function render(){
@@ -589,11 +583,11 @@ function render(){
  // Abgeschlossen
  const doneT=topics().filter(t=>mastery(t)>=.8);
  $('#doneList').innerHTML=doneT.length?doneT.map(t=>`<details class="card dn"><summary>${badge('m1',true,40)}<div style="flex:1"><span class="lv">${esc(t.pack)} · ${t.level==='vertief'?'Vertiefung':'Grundlagen'}</span><h3>${esc(t.title)}</h3><span class="muted">${Math.round(mastery(t)*100)} % gemeistert · ${t.items.length} Aufgaben</span></div></summary>`+t.items.map(it=>`<div class="qa"><p><b>${esc(it.q)}</b></p>${itemAnswerHtml(it)}<p class="muted">${esc(it.e||'')}</p></div>`).join('')+`<button class="btn ghost" type="button" data-practice="${esc(t.id)}" style="margin-top:8px">Nochmal üben</button>${(t.links||[]).filter(l=>/^https:\/\//.test(l.url)).length?`<div class="links">${t.links.filter(l=>/^https:\/\//.test(l.url)).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)} ↗</a>`).join('')}</div>`:''}</details>`).join(''):'<div class="card" style="margin-top:12px"><h3>Noch nichts abgeschlossen</h3><p class="muted" style="margin-top:6px">Sobald du ein Thema zu 80 % gemeistert hast, erscheint es hier. Mach jeden Tag deine Tagesrunde – nach ein paar Tagen ist das erste Thema da.</p></div>';
- renderGloss();renderLern();if(!$('#xList').children.length||$('#labor').classList.contains('on'))renderLabor();sprintInfo();
+ renderGloss();if(!$('#xList').children.length||$('#labor').classList.contains('on'))renderLabor();sprintInfo();
  $('#hello').textContent=(S.kz?`Hallo ${S.kz}`:'Hallo')+(S.courseTitle?` · ${S.courseTitle}`:'');
  const done=S.last===today();
  $('#dayT').textContent=done?'Tagesrunde geschafft':'Deine Tagesrunde';
- $('#dayTxt').textContent=done?'Morgen geht es weiter. Du kannst unter „Themen“ frei weiterüben (halbe XP).':'5 Fragen: fällige Wiederholungen zuerst, dann neue Fragen aus deinen freigeschalteten Themen.';
+ $('#dayTxt').textContent=done?'Morgen geht es weiter. Du kannst unter „Lernen“ frei weiterüben (halbe XP).':'5 Fragen: fällige Wiederholungen zuerst, dann neue Fragen aus deinen freigeschalteten Themen.';
  $('#startDay').textContent=done?'Noch eine Runde (Bonusrunde)':'Tagesrunde starten';
  const all=topics();const nextV=all.find(t=>t.level==='vertief'&&!unlocked(t,all));
  const weak=all.filter(t=>unlocked(t,all)).sort((a,b)=>mastery(a)-mastery(b))[0];
@@ -602,7 +596,7 @@ function render(){
  $('#nextHint').innerHTML=hint;
  $('#syncTxt').textContent=(storageOk?'':'Achtung: Dieser Browser speichert keinen Fortschritt (privater Modus?). ')+(S.lastSync?`Inhalte zuletzt aktualisiert: ${S.lastSync}`:'');
  // topics
- $('#topicList').innerHTML=packs().map(p=>`<h2 style="margin-top:18px">${esc(p.title)}</h2>`+p.topics.map(t=>{const lk=!unlocked(t,all),m=mastery(t);return `<div class="card tp ${lk?'locked':''}"><div class="tpl"><div><span class="lv">${t.level==='vertief'?'Vertiefung':'Grundlagen'} · ${t.items.length} Aufgaben${t.items.some(i=>TY[i.t])?' · interaktiv':''}</span><h3>${esc(t.title)}</h3></div>${lk?'<span class="chip" style="background:var(--line);color:var(--soft)">gesperrt</span>':m>=.8?'<span class="chip amber">gemeistert</span>':''}</div><div class="bar"><i style="width:${m*100}%"></i></div><p class="muted" style="margin-top:6px">${Math.round(m*100)} % gemeistert · ${Math.round(seenShare(t)*100)} % gesehen${lk?` · frei ab 80 % in: ${t.requires.map(r=>esc((all.find(x=>x.id===r)||{title:r}).title)).join(', ')}`:''}</p>${lk?'':`<button class="btn ghost" type="button" data-practice="${esc(t.id)}">Üben</button>`}${!lk&&m>=.8&&t.links&&t.links.length?`<div class="links">${t.links.filter(l=>/^https:\/\//.test(l.url)).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)} ↗</a>`).join('')}</div>`:''}</div>`}).join('')).join('');
+ stopLk();$('#topicList').innerHTML=topicListHtml(all);
  // achievements
  const got=ACH.filter(a=>S.ach[a[0]]);$('#achCount').textContent=`${got.length} von ${ACH.length} freigeschaltet`;
  $('#achList').innerHTML=ACH.map(a=>{const on=S.ach[a[0]];return `<div class="ac ${on?'':'off'}">${badge(a[0],!!on)}<b>${esc(a[1])}</b><span>${esc(a[2])}${on?` · ${esc(on)}`:''}</span></div>`}).join('');
@@ -1289,24 +1283,39 @@ const TYPENAME={label:'Beschriften',gap:'Lückentext',match:'Paare finden',sort:
 
 /* ---------- Lernen ---------- */
 function lead(t){const f=t.split(/(?<=[.])\s/)[0];if(f.length<=95)return f;const c=f.slice(0,92);return c.slice(0,c.lastIndexOf(' '))+' …'}
-let lSel='Alle';LERN.forEach(b=>{b.tf=b.tf||'Grundlagen & Methoden'});const LB=[...new Set(LERN.map(b=>b.tf))];const LMOUNT={};
-$('#lCat').innerHTML=['Alle',...LB].map(c=>`<button class="gc" type="button" data-l="${esc(c)}" aria-pressed="${c==='Alle'}">${esc(c)}</button>`).join('');
-$('#lCat').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;lSel=b.dataset.l;$('#lCat').querySelectorAll('[data-l]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderLern()});
-$('#lq').addEventListener('input',renderLern);
-function renderLern(){for(const k in LMOUNT){LMOUNT[k].stop();delete LMOUNT[k]}const q=$('#lq').value.trim().toLowerCase();const tids=new Set(topics().map(t=>t.id));let n=0;
- $('#lList').innerHTML=LERN.filter(b=>lSel==='Alle'||b.tf===lSel).map(b=>{const cs=b.cards.filter(c=>!q||(c.title+' '+c.def+' '+c.erk.join(' ')+' '+c.bsp).toLowerCase().includes(q));n+=cs.length;if(!cs.length)return '';
-  return `<h2 class="lb">${esc(b.bereich)}${lSel==='Alle'?` <span class="muted" style="font-size:13px;font-family:Lexend,sans-serif;font-weight:400">· ${esc(b.tf)}</span>`:''}</h2>`+cs.map(c=>{const tp=c.topics.find(t=>tids.has(t));return `<details class="card lk" data-card="${esc(c.id)}"><summary><span class="lkic" aria-hidden="true">${c.sim?'▶':'◆'}</span><span style="flex:1"><h3>${esc(c.title)}</h3><span class="muted">${esc(lead(c.def))}</span></span></summary>
+LERN.forEach(b=>{b.tf=b.tf||'Grundlagen & Methoden'});const LMOUNT={};const LCARDS=LERN.flatMap(b=>b.cards);let OPEN_T={};
+function lernCardHtml(c,open){return `<details class="lk" data-card="${esc(c.id)}"${open?' open':''}><summary><span class="lkic" aria-hidden="true">${c.sim?'▶':'◆'}</span><span style="flex:1"><h4 style="margin:0">${esc(c.title)}</h4><span class="muted">${esc(lead(c.def))}</span></span></summary>
    <div class="lkb"><div class="def"><b>Definition</b><p>${esc(c.def)}</p></div>
    ${c.fig.map(figLearn).join('')}
    <h4>Erklärung</h4><ul class="erk">${c.erk.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>
    <div class="bsp"><b>Beispiel</b><p>${esc(c.bsp)}</p></div>
    ${c.sim?`<h4>${SIMS[c.sim]&&SIMS[c.sim].self?'Selbstversuch':'Modell zum Ausprobieren'}</h4><div class="lsim" data-sim="${esc(c.sim)}" data-init="${esc(JSON.stringify(c.init||{}))}"></div>`:''}
-   <div class="merke"><b>Merke:</b> ${esc(c.merke)}</div>
-   ${tp?`<button class="btn ghost" type="button" data-practice="${esc(tp)}" style="margin-top:10px">Dazu üben</button>`:''}</div></details>`}).join('')}).join('')||'<p class="muted" style="margin-top:12px">Nichts gefunden.</p>';
- $('#lCount').textContent=`${LERN.reduce((a,b)=>a+b.cards.length,0)} Erklärkarten mit Definition, Erklärung, Beispiel, Schaubildern mit echten Studiendaten und Experimenten.`+(q||lSel!=='Alle'?` Gefunden: ${n}.`:'')}
-$('#lList').addEventListener('toggle',e=>{const d=e.target;if(!d.matches||!d.matches('details.lk'))return;const id=d.dataset.card;const host=d.querySelector('.lsim');
- if(d.open){S.lern=S.lern||{};if(!S.lern[id]){S.lern[id]=today();save();checkAch()}if(host&&!LMOUNT[id])LMOUNT[id]=SIMS[host.dataset.sim].mount(host,{learn:true,init:JSON.parse(host.dataset.init)})}
- else if(LMOUNT[id]){LMOUNT[id].stop();delete LMOUNT[id];host.innerHTML=''}},true);
+   <div class="merke"><b>Merke:</b> ${esc(c.merke)}</div></div></details>`}
+function lernFor(tid,all){const d=LCARDS.filter(c=>(c.topics||[]).includes(tid));if(d.length)return d;all=all||topics();const t=all.find(x=>x.id===tid);const pre=(t&&t.requires||[]).flatMap(r=>LCARDS.filter(c=>(c.topics||[]).includes(r)));if(pre.length)return pre.slice(0,3);const p=t&&packs().find(p=>p.id===t.packId);const sib=p?p.topics.flatMap(x=>LCARDS.filter(c=>(c.topics||[]).includes(x.id))):[];return sib.slice(0,2)}
+function lernDirect(tid){return LCARDS.some(c=>(c.topics||[]).includes(tid))}
+function mountLk(d){const id=d.dataset.card;const host=d.querySelector('.lsim');
+ if(d.open){S.lern=S.lern||{};if(!S.lern[id]){S.lern[id]=today();save();checkAch()}if(host&&!LMOUNT[id]&&d.offsetParent)LMOUNT[id]=SIMS[host.dataset.sim].mount(host,{learn:true,init:JSON.parse(host.dataset.init)})}
+ else if(LMOUNT[id]){LMOUNT[id].stop();delete LMOUNT[id];if(host)host.innerHTML=''}}
+function stopLk(){for(const k in LMOUNT){LMOUNT[k].stop();delete LMOUNT[k]}}
+document.addEventListener('toggle',e=>{const d=e.target;if(!d.matches)return;if(d.matches('details.lk'))mountLk(d);else if(d.matches('details.tp')){OPEN_T[d.dataset.t]=d.open;if(d.open){const o=d.querySelectorAll('details.lk[open]');if(o.length)o.forEach(mountLk);else{const f=d.querySelector('details.lk');if(f)f.open=true}}else d.querySelectorAll('details.lk').forEach(x=>{const id=x.dataset.card;if(LMOUNT[id]){LMOUNT[id].stop();delete LMOUNT[id];const h=x.querySelector('.lsim');if(h)h.innerHTML=''}})}},true);
+function tpCard(t,all,forceOpen){const lk=!unlocked(t,all),m=mastery(t),ok=m>=.8;const req=(t.requires||[]).map(r=>all.find(x=>x.id===r)).filter(Boolean);const lc=lernFor(t.id,all);const dir=lernDirect(t.id);const op=forceOpen||OPEN_T[t.id];
+ return `<details class="card tp ${lk?'locked':''} ${ok?'done':''}" id="tp-${esc(t.id)}" data-t="${esc(t.id)}"${op?' open':''}><summary><div class="tpl"><div><span class="lv">${lk?'🔒 ':''}${t.level==='vertief'?'Vertiefung':'Grundlagen'} · ${t.items.length} Aufgaben${t.items.some(i=>TY[i.t])?' · interaktiv':''}${lc.length?' · '+lc.length+' Erklärkarte'+(lc.length>1?'n':''):''}</span><h3>${esc(t.title)}</h3></div>${lk?'<span class="chip" style="background:var(--line);color:var(--soft)">gesperrt</span>':ok?'<span class="chip amber">gemeistert</span>':'<span class="chip">offen</span>'}</div><div class="bar"><i style="width:${m*100}%"></i></div>
+ <p class="muted" style="margin-top:6px">${Math.round(m*100)} % gemeistert · ${Math.round(seenShare(t)*100)} % gesehen</p></summary>
+ <div class="tpb">
+ ${req.length?`<div class="need"><b>${lk?'Das brauchst du dafür':'Baut auf'}:</b> ${req.map(q=>`<a href="#themen" data-jump="${esc(q.id)}" class="${mastery(q)>=.8?'y':'n'}">${mastery(q)>=.8?'✓':'○'} ${esc(q.title)}${mastery(q)>=.8?'':` ${Math.round(mastery(q)*100)} %`}</a>`).join(' ')}</div>`:''}
+ <h4 class="step"><span>1</span> Lernen${dir||!lc.length?'':' <span class="muted" style="font-weight:400;font-size:13px">– Erklärkarten zu den Grundlagen dieses Themas</span>'}</h4>
+ ${lc.length?lc.map(c=>lernCardHtml(c,false)).join(''):'<p class="muted">Zu diesem Thema gibt es Bild- und Modellaufgaben direkt in der Abfrage.</p>'}
+ <h4 class="step"><span>2</span> Abfrage</h4>
+ ${lk?`<p class="muted">Die Abfrage wird frei, sobald du die Themen oben zu 80 % gemeistert hast. Lesen kannst du jetzt schon.</p>`:`<p class="muted">${t.items.length} Aufgaben${ok?' · schon gemeistert, Wiederholen hält es frisch':''}.</p>`}
+ ${lk?'':`<div class="row" style="gap:8px;margin-top:6px"><button class="btn ${ok?'ghost':''}" type="button" data-practice="${esc(t.id)}">${ok?'Wiederholen':'Abfrage starten'}</button></div>`}
+ ${!lk&&ok&&t.links&&t.links.length?`<div class="links">${t.links.filter(l=>/^https:\/\//.test(l.url)).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)} ↗</a>`).join('')}</div>`:''}</div></details>`}
+function topicListHtml(all){const q=(($('#lq')||{}).value||'').trim().toLowerCase();
+ if(q){const hit=all.filter(t=>(t.title+' '+LCARDS.filter(c=>(c.topics||[]).includes(t.id)).map(c=>c.title+' '+c.def+' '+c.erk.join(' ')+' '+c.bsp).join(' ')).toLowerCase().includes(q));hit.sort((a,b)=>(b.title.toLowerCase().includes(q))-(a.title.toLowerCase().includes(q)));
+  return `<p class="muted" style="margin-top:10px">${hit.length} Treffer für „${esc(q)}“</p>`+hit.map(t=>tpCard(t,all,hit.length<=3)).join('')}
+ return packs().map(p=>`<h2 style="margin-top:18px">${esc(p.title)}</h2>`+p.topics.map(t=>tpCard(all.find(x=>x.id===t.id)||t,all)).join('')).join('')||'<p class="muted" style="margin-top:12px">Noch keine Inhalte geladen. Tippe unter „Ich“ auf „Inhalte aktualisieren“.</p>'}
+function openTopic(tid){OPEN_T[tid]=true;if(location.hash!=='#themen')location.hash='#themen';setTimeout(()=>{const d=document.getElementById('tp-'+tid);if(!d)return;d.open=true;d.scrollIntoView({block:'start'});window.scrollBy(0,-80)},80)}
+document.addEventListener('click',e=>{const j=e.target.closest('[data-jump]');if(j){e.preventDefault();openTopic(j.dataset.jump)}});
+setTimeout(()=>{const q=$('#lq');if(q)q.addEventListener('input',()=>{stopLk();$('#topicList').innerHTML=topicListHtml(topics())})},0);
 function checkAch(){const n=[];for(const a of ACH)if(!S.ach[a[0]]&&a[3](S)){S.ach[a[0]]=today();n.push(a[1])}if(n.length){save();toast('Neuer Erfolg',n.join(', '))}}
 
 /* ---------- Minispiel: Blitz-Sortierer ---------- */
