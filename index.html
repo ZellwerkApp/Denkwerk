@@ -166,6 +166,13 @@ nav.tabs svg{display:block;margin:0 auto 2px;width:24px;height:24px}
 .merke{border-left:4px solid var(--leaf);padding:6px 12px;margin-top:12px;font-weight:500}
 .fig{margin:12px 0 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px;color:#1f2d22}
 .fig figcaption{font-size:13px;color:#5a6b5d;text-align:center;margin-top:2px}
+.tp[open]{padding:14px 6px}.tp[open]>summary{padding:0 8px}.tpb details.lk{padding:6px 2px}.tpb .lkb{padding:10px 2px 12px}.tpb .fig{padding:2px;border-radius:10px}.tpb .lsim{margin-left:-2px;margin-right:-2px}
+.fig[data-fig]{cursor:zoom-in;position:relative}.fig[data-fig]::after{content:'⤢ groß';position:absolute;top:6px;right:6px;font-size:12px;font-weight:600;background:rgba(255,255,255,.9);border:1px solid #d6cfe6;border-radius:8px;padding:2px 7px;color:#3b2470}
+#zoomOv{position:fixed;inset:0;z-index:200;background:rgba(20,12,34,.92);display:none;flex-direction:column}#zoomOv.on{display:flex}
+#zoomOv .zb{display:flex;gap:8px;align-items:center;padding:10px 12px;padding-top:calc(10px + env(safe-area-inset-top,0px));color:#fff}
+#zoomOv .zb b{flex:1;font-size:15px}#zoomOv .zb button{min-width:44px;min-height:44px;border-radius:12px;border:0;background:#fff;color:#241a3a;font-size:20px;font-weight:700}
+#zoomOv .zs{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;padding:8px}#zoomOv .zp{background:#fff;border-radius:12px;padding:8px;margin:0 auto}#zoomOv .zp svg{width:100%;height:auto;display:block}
+#zoomOv .zh{color:#d6cfe6;font-size:13px;text-align:center;padding:0 12px 12px}
 .figsvg{width:100%;height:auto;display:block}
 .legend{margin:6px 0 0;padding-left:26px;font-size:14px;columns:2;column-gap:18px}.legend li{break-inside:avoid;margin:2px 0}
 @media(max-width:420px){.legend{columns:1}}
@@ -967,7 +974,7 @@ const FIGS={
 function figSvg(key,o={}){const f=FIGS[key];if(!f)return '';const u=++FUID;const blank=new Set(o.blank||[]);LP={};const body=f.draw(blank,u);let s=`<svg viewBox="${f.vb}" role="img" aria-label="${esc(f.title)}" class="figsvg">${body}`;
  (o.pins||[]).forEach((p,i)=>{const P=LP[p.id];if(!P)return;const lab=p.lab!=null?p.lab:String(i+1);s+=`<g class="pin"><circle cx="${P[0]}" cy="${P[1]}" r="9" fill="${p.col||FC.amb}" stroke="#fff" stroke-width="2"/><text x="${P[0]}" y="${P[1]+4}" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle" font-family="Lexend,system-ui,sans-serif">${esc(lab)}</text></g>`});
  return s+'</svg>'}
-function figLearn(key){const f=FIGS[key];if(!f)return '';return `<figure class="fig">${figSvg(key)}<figcaption>${esc(f.title)}</figcaption></figure>`}
+function figLearn(key){const f=FIGS[key];if(!f)return '';return `<figure class="fig" data-fig="${esc(key)}" tabindex="0" aria-label="Schaubild antippen zum Vergrößern">${figSvg(key)}<figcaption>${esc(f.title)}</figcaption></figure>`}
 
 /* ---------- Selbstversuche & Modelle ----------
    SIMS[key] = {title, self?, mount(el,{learn,init}) -> {state(), stop()}, goal(state,g) -> bool} */
@@ -1543,6 +1550,18 @@ const lkey=d=>{const t=d.closest('details.tp');return d.dataset.card+'@'+(t?t.da
 function mountLk(d){const id=d.dataset.card,mk=lkey(d);const host=d.querySelector('.lsim');
  if(d.open){S.lern=S.lern||{};if(!S.lern[id]){S.lern[id]=today();save();checkAch()}if(host&&!LMOUNT[mk]&&d.offsetParent)LMOUNT[mk]=SIMS[host.dataset.sim].mount(host,{learn:true,init:JSON.parse(host.dataset.init)})}
  else if(LMOUNT[mk]){LMOUNT[mk].stop();delete LMOUNT[mk];if(host)host.innerHTML=''}}
+
+/* Schaubild groß */
+(()=>{let Z=1;if(!document.getElementById('zoomOv'))document.body.insertAdjacentHTML('beforeend','<div id="zoomOv" role="dialog" aria-modal="true" aria-label="Schaubild groß"><div class="zb"><b id="zoomT"></b><button type="button" id="zoomM" aria-label="Kleiner">−</button><button type="button" id="zoomP" aria-label="Größer">+</button><button type="button" id="zoomX" aria-label="Schließen">✕</button></div><div class="zs"><div class="zp" id="zoomP2"></div></div><p class="zh">Tipp: Handy quer drehen oder mit + vergrößern und verschieben.</p></div>');const ov=document.getElementById('zoomOv'),pn=document.getElementById('zoomP2');
+ const fit=()=>{const w=Math.min(window.innerWidth-16,1100);pn.style.width=Math.round(w*Z)+'px'};
+ const open=(k,el)=>{try{const f=FIGS[k];pn.innerHTML=figSvg(k);document.getElementById('zoomT').textContent=f&&f.title||'Schaubild';Z=window.innerWidth<600?1.4:1;fit();ov.classList.add('on');document.body.style.overflow='hidden';const sc=ov.querySelector('.zs');sc.scrollLeft=0;sc.scrollTop=0}catch(e){}};
+ const close=()=>{ov.classList.remove('on');pn.innerHTML='';document.body.style.overflow=''};
+ document.addEventListener('click',e=>{const f=e.target.closest('.fig[data-fig]');if(f&&!e.target.closest('#zoomOv'))open(f.dataset.fig,f)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.classList.contains('on'))close();const f=e.target.closest&&e.target.closest('.fig[data-fig]');if(f&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(f.dataset.fig,f)}});
+ document.getElementById('zoomX').onclick=close;document.getElementById('zoomP').onclick=()=>{Z=Math.min(3,Z+.4);fit()};document.getElementById('zoomM').onclick=()=>{Z=Math.max(.6,Z-.4);fit()};
+ window.addEventListener('resize',()=>{if(ov.classList.contains('on'))fit()});window.addEventListener('hashchange',close)})();
+
+
 function stopLk(){for(const k in LMOUNT){LMOUNT[k].stop();delete LMOUNT[k]}}
 document.addEventListener('toggle',e=>{const d=e.target;if(!d.matches)return;if(d.matches('details.lk'))mountLk(d);else if(d.matches('details.tp')){OPEN_T[d.dataset.t]=d.open;if(d.open){const o=d.querySelectorAll('details.lk[open]');if(o.length)o.forEach(mountLk);else{const f=d.querySelector('details.lk');if(f)f.open=true}}else d.querySelectorAll('details.lk').forEach(x=>{const id=lkey(x);if(LMOUNT[id]){LMOUNT[id].stop();delete LMOUNT[id];const h=x.querySelector('.lsim');if(h)h.innerHTML=''}})}},true);
 function tpCard(t,all,forceOpen){const lk=!unlocked(t,all),m=mastery(t),ok=m>=.8;const req=(t.requires||[]).map(r=>all.find(x=>x.id===r)).filter(Boolean);const lc=lernFor(t.id,all);const dir=lernDirect(t.id);const op=forceOpen||OPEN_T[t.id];
